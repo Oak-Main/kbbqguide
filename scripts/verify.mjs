@@ -8,6 +8,7 @@ import { load } from 'cheerio';
 import sharp from 'sharp';
 import { correctDuckRecipe } from './duck-safety-correction.mjs';
 import { addThermometerLines } from './thermometer-lines.mjs';
+import { fillRequiredRecipeFields } from './recipe-required-fields.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=file=>readFile(path.join(root,file),'utf8');
 const recipes=JSON.parse(await read('src/content/recipes.json'));
@@ -20,7 +21,7 @@ for(const recipe of recipes){
  const source=await readFile(path.join(root,`source/original-recipes/${recipe.slug}/index.html`));
  check(createHash('sha256').update(source).digest('hex')===recipe.sourceSha256,`${recipe.slug}: source hash changed`);
  const original=load(source.toString());const originalSchema=JSON.parse(original('script[type="application/ld+json"]').first().text());
- const corrected=addThermometerLines(correctSeafoodLamb(correctDuckRecipe(recipe)));
+ const corrected=fillRequiredRecipeFields(addThermometerLines(correctSeafoodLamb(correctDuckRecipe(recipe))));
  const html=await read(`dist/recipes/${recipe.slug}/index.html`);const $=load(html);const schema=JSON.parse($('script[type="application/ld+json"]').first().text());
  for(const key of ['name','recipeIngredient','recipeInstructions','recipeYield','prepTime','cookTime','totalTime']) {
   check(JSON.stringify(recipe.schema[key])===JSON.stringify(originalSchema[key]),`${recipe.slug}: imported recipe ${key} differs from archive`);
@@ -61,6 +62,13 @@ for (const slug of ['doenjang-glazed-grilled-black-cod','gochujang-glazed-grille
  check(!schema.cookTime && !schema.totalTime && text.includes('Cook: Varies'),`${slug}: untested duration remains`);
  if(slug.includes('lamb'))check(schema.recipeInstructions[2].text.includes('3 minutes'),`${slug}: three-minute rest missing`);
 }
+const zeroCook=structuredClone(recipes.find(r=>r.slug==='pajeori-korean-scallion-salad'));
+zeroCook.times=zeroCook.times.replace('Cook: 0 minutes','Cook: 5 minutes');
+assert.throws(()=>fillRequiredRecipeFields(zeroCook), /Recipe time source changed/, 'Zero-cook overlay must fail closed on changed source');
+const scallion=load(await read('dist/recipes/pajeori-korean-scallion-salad/index.html'));
+const scallionSchema=JSON.parse(scallion('script[type="application/ld+json"]').first().text());
+check(scallionSchema.cookTime==='PT0M' && !scallionSchema.aggregateRating && !scallionSchema.review && !scallionSchema.video, 'Stated zero cook time missing from schema');
+check(!JSON.parse(load(await read('dist/recipes/classic-ssamjang/index.html'))('script[type="application/ld+json"]').first().text()).cookTime, 'Ambiguous ssamjang cook time was filled');
 const collection=load(await read('dist/recipes/index.html'));
 check(collection('[data-recipe]').length===80,'Collection must expose all 80 recipes without JavaScript');
 check(new Set(collection('[data-recipe]').map((_,el)=>collection(el).attr('data-slug')).get()).size===80,'Duplicate collection recipe');
