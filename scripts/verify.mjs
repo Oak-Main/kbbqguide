@@ -66,6 +66,17 @@ const zeroCook=structuredClone(recipes.find(r=>r.slug==='pajeori-korean-scallion
 zeroCook.times=zeroCook.times.replace('Cook: 0 minutes','Cook: 5 minutes');
 assert.throws(()=>fillRequiredRecipeFields(zeroCook), /Recipe time source changed/, 'Zero-cook overlay must fail closed on changed source');
 const scallion=load(await read('dist/recipes/pajeori-korean-scallion-salad/index.html'));
+for (const [slug, prep, fermentation] of [
+  ['baechu-kimchi', 'PT2H', '1–3 days fermenting'],
+  ['kkakdugi-radish-kimchi', 'PT45M', '1–2 days fermenting'],
+]) {
+  const page = load(await read('dist/recipes/' + slug + '/index.html'));
+  const ld = JSON.parse(page('script[type="application/ld+json"]').first().text());
+  check(!ld.totalTime && ld.prepTime === prep && ld.cookTime === 'PT0M', slug + ': active prep must not be reported as elapsed time');
+  check(page('.recipe-page').text().includes(fermentation), slug + ': visible fermentation range missing');
+}
+const freshKimchi = fillRequiredRecipeFields(recipes.find(r => r.slug === 'baechu-geotjeori-fresh-kimchi'));
+check(freshKimchi.schema.totalTime === 'PT20M', 'Same-day fresh kimchi lost its verified total');
 const scallionSchema=JSON.parse(scallion('script[type="application/ld+json"]').first().text());
 check(scallionSchema.cookTime==='PT0M' && !scallionSchema.aggregateRating && !scallionSchema.review && !scallionSchema.video, 'Stated zero cook time missing from schema');
 check(!JSON.parse(load(await read('dist/recipes/classic-ssamjang/index.html'))('script[type="application/ld+json"]').first().text()).cookTime, 'Ambiguous ssamjang cook time was filled');
