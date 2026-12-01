@@ -28,6 +28,18 @@ const STATED_COOK = 'Cook: 0 minutes';
 const COOK_TIME = 'PT0M';
 
 export function fillRequiredRecipeFields(source) {
+  const recipe = fillStatedCookTime(source);
+  // A single ISO duration cannot express the fermentation window on the recipe card.
+  if (recipe.schema.totalTime && recipe.schema.totalTime === recipe.schema.prepTime &&
+      /\bthen \d+[–-]\d+ days fermenting\b/i.test(recipe.times)) {
+    const schema = { ...recipe.schema };
+    delete schema.totalTime;
+    return { ...recipe, schema };
+  }
+  return recipe;
+}
+
+function fillStatedCookTime(source) {
   if (!ZERO_COOK.has(source.slug)) return source;
   const segments = typeof source.times === 'string' ? source.times.split(SEGMENT) : [];
   const stated = segments.filter((part) => part === STATED_COOK);
