@@ -35,6 +35,14 @@ The build emits 90 indexable pages, a custom 404, sitemap, canonical metadata, o
 
 The verification script checks every source checksum, recipe schema cooking field, rendered ingredient and content block against the originals, all internal references, responsive image dimensions, metadata, and sitemap membership.
 
+## Analytics and measurement
+
+Every page loads Google Analytics 4 for the site's own property (`G-PD2CXJ4Z0C`). The measurement ID and the event names live in `scripts/analytics.mjs`; `scripts/verify-analytics.mjs` fails the build when the built pages, the site script and the privacy page disagree with it.
+
+The site script configures GA4 only when the page is served on `kbbqguide.com`, so local previews, CI and Vercel previews send nothing to the property. To test the wiring anywhere, open a page with `?debug_mode=true`: hits are then flagged as developer traffic, which GA4 keeps out of its reports while the Developer Traffic filter stays active (Admin > Data settings > Data filters). Watch them arrive in Admin > DebugView.
+
+Events sent: `save_recipe` (with `recipe_slug` and an `action` of `save` or `unsave`), `print_recipe`, `copy_link`, `external_link_click`, and `affiliate_click` for links marked `rel="sponsored"`. Events on a recipe page carry `recipe_slug`. GA4 counts an event as a key event only after it is marked as one in Admin > Events.
+
 ## Hosting and recovery
 
 - Existing Git repository: `kevynsgrin-a11y/kbbqguide`.

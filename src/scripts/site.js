@@ -6,8 +6,16 @@ function read(key, fallback) { try { const value=JSON.parse(localStorage.getItem
 function write(key, value) { try {localStorage.setItem(key,JSON.stringify(value));return true;} catch {toast('Your browser could not save this. You can still use the recipe.');return false;} }
 const savedKey='kbbqguide-saved-v1';
 function savedRecipes() {const value=read(savedKey,[]);return Array.isArray(value)?value:[];}
+// Measurement. The build writes the GA4 measurement ID on the loader tag, so this file never carries a second copy. GA4 is configured only on the public site, or anywhere when ?debug_mode=true is present; debug hits are flagged as developer traffic so GA4 keeps them out of its reports. Link clicks are sent as beacons because the page may navigate away before an ordinary request leaves.
+const measurementId=$('script[data-analytics="ga4"]')?.dataset.measurementId;
+const testMode=new URLSearchParams(location.search).get('debug_mode')==='true';
+const measuring=!!measurementId&&(testMode||/(^|\.)kbbqguide\.com$/.test(location.hostname));
+function send(...args) {if(typeof window.gtag==='function')window.gtag(...args);}
+function track(name,params={}) {if(!measuring)return;const slug=$('[data-recipe-slug]')?.dataset.recipeSlug;send('event',name,{...(slug?{recipe_slug:slug}:{}),...params});}
+if(measuring){send('js',new Date());send('config',measurementId,{send_page_view:true,allow_ad_personalization_signals:false,allow_google_signals:false,...(testMode?{debug_mode:true}:{})});}
+document.addEventListener('click',event=>{const link=event.target instanceof Element?event.target.closest('a[href]'):null;if(!link||!/^https?:$/.test(link.protocol)||link.origin===location.origin)return;const sponsored=link.relList.contains('sponsored');track(sponsored?'affiliate_click':'external_link_click',{transport_type:'beacon',link_domain:link.hostname,link_url:link.href,link_text:(link.textContent||'').trim().replace(/\s+/g,' ').slice(0,100)});});
 function updateSaveButtons() {const saved=savedRecipes(); $$('[data-save]').forEach(button=>{const active=saved.includes(button.dataset.save);button.setAttribute('aria-pressed',String(active));$('[data-save-label]',button).textContent=active?'Recipe saved':'Save recipe';});$$('[data-saved-count],[data-saved-total]').forEach(el=>el.textContent=saved.length);}
-$$('[data-save]').forEach(button=>button.addEventListener('click',()=>{const saved=savedRecipes();const slug=button.dataset.save;const active=saved.includes(slug);if(write(savedKey,active?saved.filter(s=>s!==slug):[...saved,slug])){updateSaveButtons();toast(active?'Recipe removed from your saved collection.':'Recipe saved in this browser.');}}));
+$$('[data-save]').forEach(button=>button.addEventListener('click',()=>{const saved=savedRecipes();const slug=button.dataset.save;const active=saved.includes(slug);if(write(savedKey,active?saved.filter(s=>s!==slug):[...saved,slug])){updateSaveButtons();toast(active?'Recipe removed from your saved collection.':'Recipe saved in this browser.');track('save_recipe',{recipe_slug:slug,action:active?'unsave':'save'});}}));
 updateSaveButtons();
 const search=$('#search-dialog');
 $$('.search-open').forEach(button=>button.addEventListener('click',()=>{closeMenu();search.showModal();$('#global-search').focus();}));
@@ -25,8 +33,8 @@ function positionMenu(){mobile.style.setProperty('--menu-top',`${Math.max(0,head
 function updateHeader(){header.classList.toggle('is-scrolled',scrollY>12);if(!mobile.hidden){if(matchMedia('(max-width:760px)').matches)positionMenu();else closeMenu();}scrollPending=false;}
 function scheduleHeaderUpdate(){if(!scrollPending){scrollPending=true;requestAnimationFrame(updateHeader);}}
 addEventListener('scroll',scheduleHeaderUpdate,{passive:true});addEventListener('resize',scheduleHeaderUpdate);updateHeader();
-$$('[data-print]').forEach(button=>button.addEventListener('click',()=>window.print()));
-$$('[data-copy-link]').forEach(button=>button.addEventListener('click',async()=>{button.disabled=true;try{if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText($('link[rel="canonical"]')?.href||location.href);toast('Recipe link copied. Ready to share.');}catch{toast('Could not copy the link. Copy this page’s address from your browser.');}finally{button.disabled=false;}}));
+$$('[data-print]').forEach(button=>button.addEventListener('click',()=>{track('print_recipe');window.print();}));
+$$('[data-copy-link]').forEach(button=>button.addEventListener('click',async()=>{button.disabled=true;try{if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText($('link[rel="canonical"]')?.href||location.href);track('copy_link');toast('Recipe link copied. Ready to share.');}catch{toast('Could not copy the link. Copy this page’s address from your browser.');}finally{button.disabled=false;}}));
 addEventListener('storage',event=>{if(event.key===savedKey||event.key===null)updateSaveButtons();});
 addEventListener('pageshow',updateSaveButtons);
 const collection=$('[data-collection]');
