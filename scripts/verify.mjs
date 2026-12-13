@@ -85,3 +85,14 @@ check(collection('[data-recipe]').length===80,'Collection must expose all 80 rec
 check(new Set(collection('[data-recipe]').map((_,el)=>collection(el).attr('data-slug')).get()).size===80,'Duplicate collection recipe');
 check(!(await readdir(path.join(root,'dist/images/recipes'))).some(n=>n.includes('-master.')),'Archival master included in published assets');
 if(failures.length){console.error(failures.join('\n'));process.exitCode=1;}else console.log(`PASS: 80 source hashes and imported schemas unchanged; guarded duck, fish and lamb corrections rendered; ${ingredients} ingredients; ${blocks} content blocks; ${htmlFiles.length} HTML files; ${links} local references; 80 matching responsive images; canonical URLs and sitemap.`);
+
+// Keep kimchi prep and fermentation distinct in the summary above the story.
+{
+  const { readFileSync } = await import("node:fs");
+  const kimchi = readFileSync(new URL("../dist/recipes/baechu-kimchi/index.html", import.meta.url), "utf8");
+  const top = kimchi.split("Behind the dish")[0];
+  for (const marker of ["Makes 1 large jar", "2 hours of salting", "1–3 days for fermentation", 'href="#rpc-method"', 'href="#rpc-card"']) {
+    if (!top.includes(marker)) throw Error("Missing kimchi detail " + marker);
+  }
+  if (kimchi.split('id="rpc-method"').length !== 2) throw Error("Expected a single kimchi method");
+}
