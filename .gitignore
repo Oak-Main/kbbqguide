@@ -5,3 +5,7 @@ work/
 test-results/
 playwright-report/
 qa-output/
+dist/_aeo_kv/
+__pycache__/
+*.pyc
+

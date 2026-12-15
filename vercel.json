@@ -72,6 +72,1202 @@
           "value": "noindex, follow"
         }
       ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/the-table{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/the-table.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/about{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/about.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/grilled-meat{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/collections/grilled-meat.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/seafood{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/collections/seafood.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/banchan{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/collections/banchan.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/fresh{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/collections/fresh.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/sauces{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/collections/sauces.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/desserts{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/collections/desserts.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/asian-pear-and-cucumber-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/asian-pear-and-cucumber-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/baechu-geotjeori-fresh-kimchi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/baechu-geotjeori-fresh-kimchi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/baechu-kimchi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/baechu-kimchi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/chadolbaegi-with-scallion-soy-dipping-sauce{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/chadolbaegi-with-scallion-soy-dipping-sauce.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/cho-gochujang-sweet-tangy-chili-sauce{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/cho-gochujang-sweet-tangy-chili-sauce.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/classic-korean-pear-beef-bulgogi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/classic-korean-pear-beef-bulgogi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/classic-samgyeopsal-with-sesame-salt-seasoning{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/classic-samgyeopsal-with-sesame-salt-seasoning.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/classic-ssamjang{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/classic-ssamjang.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/contemporary-doenjang-gochujang-lamb-shoulder{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/contemporary-doenjang-gochujang-lamb-shoulder.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/contemporary-sesame-broccoli-and-bell-pepper-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/contemporary-sesame-broccoli-and-bell-pepper-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/doenjang-butter-grilled-scallops{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/doenjang-butter-grilled-scallops.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/doenjang-garlic-moksal-gui{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/doenjang-garlic-moksal-gui.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/doenjang-glazed-grilled-black-cod{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/doenjang-glazed-grilled-black-cod.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/doraji-muchim-spicy-bellflower-root{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/doraji-muchim-spicy-bellflower-root.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/dubu-jorim-braised-tofu{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/dubu-jorim-braised-tofu.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/eomuk-bokkeum-stir-fried-fish-cake{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/eomuk-bokkeum-stir-fried-fish-cake.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/galchi-gui-grilled-hairtail{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/galchi-gui-grilled-hairtail.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gamja-jorim-soy-braised-potatoes{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gamja-jorim-soy-braised-potatoes.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/ganjang-pork-bulgogi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/ganjang-pork-bulgogi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/garlic-scallion-chicken-skewers{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/garlic-scallion-chicken-skewers.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/garlic-scallion-grilled-mussels{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/garlic-scallion-grilled-mussels.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/garlic-sesame-galbisal{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/garlic-sesame-galbisal.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gim-muchim-seasoned-seaweed{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gim-muchim-seasoned-seaweed.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gireumjang-sesame-oil-salt-dip{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochugaru-yuja-cabbage-slaw{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gochugaru-yuja-cabbage-slaw.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-glazed-grilled-salmon{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gochujang-glazed-grilled-salmon.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-grilled-shrimp{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gochujang-grilled-shrimp.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-samgyeopsal{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gochujang-samgyeopsal.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/godeungeo-gui-grilled-mackerel{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/godeungeo-gui-grilled-mackerel.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gosari-namul-seasoned-fernbrake{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gosari-namul-seasoned-fernbrake.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gyeran-jjim-steamed-eggs{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gyeran-jjim-steamed-eggs.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gyeran-mari-rolled-omelet{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/gyeran-mari-rolled-omelet.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/hobak-bokkeum-stir-fried-zucchini{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/hobak-bokkeum-stir-fried-zucchini.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/hotteok-brown-sugar-seed-pancakes{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/hotteok-brown-sugar-seed-pancakes.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/injeolmi-toast-with-ice-cream{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/injeolmi-toast-with-ice-cream.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/jangjorim-soy-braised-beef{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/jangjorim-soy-braised-beef.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/jeonbok-gui-grilled-abalone{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/jeonbok-gui-grilled-abalone.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/jjukkumi-gui-grilled-baby-octopus{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/jjukkumi-gui-grilled-baby-octopus.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/jogae-gui-grilled-clams{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/jogae-gui-grilled-clams.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/jogi-gui-grilled-yellow-croaker{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/jogi-gui-grilled-yellow-croaker.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/jumulleok-sesame-garlic-steak-bites{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/jumulleok-sesame-garlic-steak-bites.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/kkaennip-jangajji-pickled-perilla-leaves{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/kkaennip-jangajji-pickled-perilla-leaves.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/kkakdugi-radish-kimchi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/kkakdugi-radish-kimchi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/kongnamul-muchim-seasoned-soybean-sprouts{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/kongnamul-muchim-seasoned-soybean-sprouts.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/korean-bbq-onion-soy-vinegar-dipping-sauce{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/korean-bbq-onion-soy-vinegar-dipping-sauce.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/korean-bbq-restaurant-style-macaroni-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/korean-bbq-restaurant-style-macaroni-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/korean-potato-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/korean-potato-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/korean-style-gochujang-grilled-pork-ribs{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/korean-style-gochujang-grilled-pork-ribs.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/korean-style-grilled-duck-breast{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/korean-style-grilled-duck-breast.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/la-style-galbi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/la-style-galbi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/maneul-jangajji-soy-pickled-garlic{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/maneul-jangajji-soy-pickled-garlic.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/mechurial-jangjorim-soy-braised-quail-eggs{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/mechurial-jangjorim-soy-braised-quail-eggs.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/minari-muchim-water-parsley-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/minari-muchim-water-parsley-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/musaengchae-spicy-radish-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/musaengchae-spicy-radish-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/mushroom-soy-beef-bulgogi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/mushroom-soy-beef-bulgogi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/myeolchi-bokkeum-stir-fried-anchovies{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/myeolchi-bokkeum-stir-fried-anchovies.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/neobiani-royal-style-grilled-beef{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/neobiani-royal-style-grilled-beef.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/oi-muchim-spicy-cucumber-banchan{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/oi-muchim-spicy-cucumber-banchan.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/oi-sobagi-cucumber-kimchi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/oi-sobagi-cucumber-kimchi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/ojingeo-gui-spicy-grilled-squid{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/ojingeo-gui-spicy-grilled-squid.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/pajeori-korean-scallion-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/pajeori-korean-scallion-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/patbingsu-red-bean-shaved-ice{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/patbingsu-red-bean-shaved-ice.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/radish-sprout-and-perilla-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/radish-sprout-and-perilla-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/sangchu-geotjeori-fresh-lettuce-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/sangchu-geotjeori-fresh-lettuce-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/scallion-gochujang-grilled-oysters{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/scallion-gochujang-grilled-oysters.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/sigeumchi-namul-seasoned-spinach{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/sigeumchi-namul-seasoned-spinach.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/sikhye-sweet-rice-punch{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/sikhye-sweet-rice-punch.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/soy-garlic-grilled-shrimp{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/soy-garlic-grilled-shrimp.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/soy-pear-dak-bulgogi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/soy-pear-dak-bulgogi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/spicy-dwaeji-bulgogi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/spicy-dwaeji-bulgogi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/spicy-gochujang-galbi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/spicy-gochujang-galbi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/spicy-gochujang-grilled-chicken-thighs{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/spicy-gochujang-grilled-chicken-thighs.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/spicy-grilled-nakji-octopus{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/spicy-grilled-nakji-octopus.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/ssam-lettuce-and-herb-platter{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/ssam-lettuce-and-herb-platter.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/tomato-onion-sesame-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/tomato-onion-sesame-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/tteokgalbi-grilled-beef-and-pork-patties{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/tteokgalbi-grilled-beef-and-pork-patties.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/watercress-apple-yuja-salad{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/watercress-apple-yuja-salad.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/yakgwa-honey-ginger-cookies{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/yakgwa-honey-ginger-cookies.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/yangnyeom-ganjang-scallion-soy-dipping-sauce{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/yangnyeom-ganjang-scallion-soy-dipping-sauce.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/yeongeun-jorim-soy-braised-lotus-root{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://kbbqguide.com/recipes/yeongeun-jorim-soy-braised-lotus-root.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }

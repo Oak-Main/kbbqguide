@@ -1,0 +1,743 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "domain": "kbbqguide.com",
+  "site_url": "https://kbbqguide.com",
+  "origin": "https://kbbqguide.com",
+  "dist_dir": "dist",
+  "name": "KBBQGuide — Ember & Ink",
+  "description": "80 Korean BBQ recipes across six chapters by Oak and Main Developers LLC, with grilling order, USDA FSIS safe temperatures, and zero analytics or affiliate links.",
+  "stale_blacklist": [
+    "aggregateRating",
+    "NutritionInformation",
+    "toolautosubmit",
+    "googletagmanager.com/gtag"
+  ],
+  "canonical_facts": [
+    {
+      "id": "kbbqguide-published-recipes",
+      "value": "80",
+      "jurisdiction": "US",
+      "applies_to": "Published Korean BBQ recipes across Meat & fire (20), From the sea (15), Banchan (25), Fresh & crisp (10), Sauces & dips (5), and Something sweet (5)",
+      "effective_on": "2026-12-14",
+      "source_title": "KBBQGuide Recipe Collection",
+      "source_url": "https://kbbqguide.com/recipes/",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "kbbq-cuts-grilling-order-safety",
+      "value": "145°F (63°C)",
+      "jurisdiction": "KR-US",
+      "applies_to": "USDA FSIS safe minimum internal temperature for whole beef, pork, and lamb cuts (+ 3-minute rest) and finfish (160°F ground patties, 165°F poultry)",
+      "effective_on": "2026-01-01",
+      "source_title": "USDA FSIS Safe Minimum Internal Temperature Chart",
+      "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "fda-food-allergens",
+      "value": "soy, wheat, sesame, or shellfish",
+      "jurisdiction": "US",
+      "applies_to": "Major food allergens commonly present in packaged Korean soy sauces, gochujang, doenjang, sesame oils, and seafood condiments",
+      "effective_on": "2026-01-01",
+      "source_title": "FDA Food Allergies Guidance",
+      "source_url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "ftc-255-zero-affiliate-zero-analytics",
+      "value": "zero affiliate links",
+      "jurisdiction": "US",
+      "applies_to": "Strict zero-analytics and zero-affiliate posture for KBBQGuide (kbbqguide.com) under 16 CFR Part 255",
+      "effective_on": "2026-11-10",
+      "source_title": "16 CFR Part 255 — Guides Concerning Use of Endorsements and Testimonials in Advertising",
+      "source_url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255",
+      "verified_on": "2026-12-14"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "file": "index.html",
+      "title": "KBBQGuide — Korean Barbecue & 80 Recipes",
+      "description": "80 Korean BBQ recipes across 6 chapters with grilling sequence, USDA FSIS safe temperatures, and zero-telemetry privacy."
+    },
+    {
+      "id": "recipes",
+      "path": "/recipes/",
+      "file": "recipes/index.html",
+      "title": "All 80 Korean BBQ Recipes",
+      "description": "Searchable index of all 80 published grilled meat, seafood, banchan, fresh salad, sauce, and dessert recipes."
+    },
+    {
+      "id": "the-table",
+      "path": "/the-table/",
+      "file": "the-table/index.html",
+      "title": "Build Your Korean BBQ Table",
+      "description": "Four-part Korean barbecue table planner pairing grilled mains with banchan, ssam leaves, dipping sauces, and sweets."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "Our Approach & Zero-Telemetry Standards",
+      "description": "Oak and Main Developers LLC editorial methodology, four culinary traditions, AI imagery notice, and zero-telemetry policy."
+    },
+    {
+      "id": "collection-grilled-meat",
+      "path": "/collections/grilled-meat/",
+      "file": "collections/grilled-meat/index.html",
+      "title": "Korean BBQ Meat Recipes: Galbi, Pork & Chicken",
+      "description": "Explore 20 Korean BBQ meat recipes, from LA-style galbi and beef bulgogi to samgyeopsal and gochujang chicken."
+    },
+    {
+      "id": "collection-seafood",
+      "path": "/collections/seafood/",
+      "file": "collections/seafood/index.html",
+      "title": "Korean BBQ Seafood Recipes",
+      "description": "Explore 15 Korean BBQ seafood recipes, including grilled black cod, scallops, shrimp, squid, octopus, and clams."
+    },
+    {
+      "id": "collection-banchan",
+      "path": "/collections/banchan/",
+      "file": "collections/banchan/index.html",
+      "title": "Korean Banchan & Side Dish Recipes",
+      "description": "Browse 25 Korean banchan recipes, from baechu kimchi and braised tofu to steamed eggs and seasoned spinach."
+    },
+    {
+      "id": "collection-fresh",
+      "path": "/collections/fresh/",
+      "file": "collections/fresh/index.html",
+      "title": "Korean Salads, Ssam & Fresh Side Dishes",
+      "description": "Explore 10 Korean salads and fresh side dishes, including pajeori, ssam leaves, cucumber salad, and yuja slaw."
+    },
+    {
+      "id": "collection-sauces",
+      "path": "/collections/sauces/",
+      "file": "collections/sauces/index.html",
+      "title": "Korean BBQ Sauce & Dipping Sauce Recipes",
+      "description": "Make 5 Korean BBQ dipping sauces, including classic ssamjang, sesame-oil salt dip, cho-gochujang, and scallion-soy."
+    },
+    {
+      "id": "collection-desserts",
+      "path": "/collections/desserts/",
+      "file": "collections/desserts/index.html",
+      "title": "Korean Dessert & Sweet Drink Recipes",
+      "description": "Explore 5 Korean desserts and sweet drinks: hotteok, patbingsu, sikhye, yakgwa, and injeolmi toast."
+    },
+    {
+      "id": "recipe-asian-pear-and-cucumber-salad",
+      "path": "/recipes/asian-pear-and-cucumber-salad/",
+      "file": "recipes/asian-pear-and-cucumber-salad/index.html",
+      "title": "Asian Pear and Cucumber Salad Recipe",
+      "description": "Asian Pear and Cucumber Salad"
+    },
+    {
+      "id": "recipe-baechu-geotjeori-fresh-kimchi",
+      "path": "/recipes/baechu-geotjeori-fresh-kimchi/",
+      "file": "recipes/baechu-geotjeori-fresh-kimchi/index.html",
+      "title": "Baechu Geotjeori Fresh Kimchi Recipe",
+      "description": "Baechu Geotjeori Fresh Kimchi"
+    },
+    {
+      "id": "recipe-baechu-kimchi",
+      "path": "/recipes/baechu-kimchi/",
+      "file": "recipes/baechu-kimchi/index.html",
+      "title": "Baechu Kimchi Recipe",
+      "description": "The fermented napa cabbage that brings crunch, acidity, and depth to the Korean grill table."
+    },
+    {
+      "id": "recipe-chadolbaegi-with-scallion-soy-dipping-sauce",
+      "path": "/recipes/chadolbaegi-with-scallion-soy-dipping-sauce/",
+      "file": "recipes/chadolbaegi-with-scallion-soy-dipping-sauce/index.html",
+      "title": "Chadolbaegi with Scallion-Soy Dipping Sauce Recipe",
+      "description": "Chadolbaegi with Scallion-Soy Dipping Sauce"
+    },
+    {
+      "id": "recipe-cho-gochujang-sweet-tangy-chili-sauce",
+      "path": "/recipes/cho-gochujang-sweet-tangy-chili-sauce/",
+      "file": "recipes/cho-gochujang-sweet-tangy-chili-sauce/index.html",
+      "title": "Cho-Gochujang Sweet-Tangy Chili Sauce Recipe",
+      "description": "Cho-Gochujang Sweet-Tangy Chili Sauce"
+    },
+    {
+      "id": "recipe-classic-korean-pear-beef-bulgogi",
+      "path": "/recipes/classic-korean-pear-beef-bulgogi/",
+      "file": "recipes/classic-korean-pear-beef-bulgogi/index.html",
+      "title": "Classic Korean Pear Beef Bulgogi Recipe",
+      "description": "Thinly sliced beef meets a sweet-savory pear marinade. A familiar centerpiece for a generous table."
+    },
+    {
+      "id": "recipe-classic-samgyeopsal-with-sesame-salt-seasoning",
+      "path": "/recipes/classic-samgyeopsal-with-sesame-salt-seasoning/",
+      "file": "recipes/classic-samgyeopsal-with-sesame-salt-seasoning/index.html",
+      "title": "Classic Samgyeopsal with Sesame-Salt Seasoning Recipe",
+      "description": "Pork belly, sesame-salt seasoning, and the pleasure of building each bite at the table."
+    },
+    {
+      "id": "recipe-classic-ssamjang",
+      "path": "/recipes/classic-ssamjang/",
+      "file": "recipes/classic-ssamjang/index.html",
+      "title": "Classic Ssamjang Recipe",
+      "description": "The savory fermented-paste dip that belongs within reach of every lettuce wrap."
+    },
+    {
+      "id": "recipe-contemporary-doenjang-gochujang-lamb-shoulder",
+      "path": "/recipes/contemporary-doenjang-gochujang-lamb-shoulder/",
+      "file": "recipes/contemporary-doenjang-gochujang-lamb-shoulder/index.html",
+      "title": "Contemporary Doenjang-Gochujang Lamb Shoulder Recipe",
+      "description": "Contemporary Doenjang-Gochujang Lamb Shoulder"
+    },
+    {
+      "id": "recipe-contemporary-sesame-broccoli-and-bell-pepper-salad",
+      "path": "/recipes/contemporary-sesame-broccoli-and-bell-pepper-salad/",
+      "file": "recipes/contemporary-sesame-broccoli-and-bell-pepper-salad/index.html",
+      "title": "Contemporary Sesame Broccoli and Bell Pepper Salad Recipe",
+      "description": "Contemporary Sesame Broccoli and Bell Pepper Salad"
+    },
+    {
+      "id": "recipe-doenjang-butter-grilled-scallops",
+      "path": "/recipes/doenjang-butter-grilled-scallops/",
+      "file": "recipes/doenjang-butter-grilled-scallops/index.html",
+      "title": "Doenjang-Butter Grilled Scallops Recipe",
+      "description": "Grilled scallops with a contemporary pairing of butter and fermented soybean paste."
+    },
+    {
+      "id": "recipe-doenjang-garlic-moksal-gui",
+      "path": "/recipes/doenjang-garlic-moksal-gui/",
+      "file": "recipes/doenjang-garlic-moksal-gui/index.html",
+      "title": "Doenjang-Garlic Moksal Gui Recipe",
+      "description": "Doenjang-Garlic Moksal Gui"
+    },
+    {
+      "id": "recipe-doenjang-glazed-grilled-black-cod",
+      "path": "/recipes/doenjang-glazed-grilled-black-cod/",
+      "file": "recipes/doenjang-glazed-grilled-black-cod/index.html",
+      "title": "Doenjang-Glazed Grilled Black Cod Recipe",
+      "description": "Rich black cod and the savory depth of doenjang, brought together over the grill."
+    },
+    {
+      "id": "recipe-doraji-muchim-spicy-bellflower-root",
+      "path": "/recipes/doraji-muchim-spicy-bellflower-root/",
+      "file": "recipes/doraji-muchim-spicy-bellflower-root/index.html",
+      "title": "Doraji Muchim Spicy Bellflower Root Recipe",
+      "description": "Doraji Muchim Spicy Bellflower Root"
+    },
+    {
+      "id": "recipe-dubu-jorim-braised-tofu",
+      "path": "/recipes/dubu-jorim-braised-tofu/",
+      "file": "recipes/dubu-jorim-braised-tofu/index.html",
+      "title": "Dubu Jorim Braised Tofu Recipe",
+      "description": "Dubu Jorim Braised Tofu"
+    },
+    {
+      "id": "recipe-eomuk-bokkeum-stir-fried-fish-cake",
+      "path": "/recipes/eomuk-bokkeum-stir-fried-fish-cake/",
+      "file": "recipes/eomuk-bokkeum-stir-fried-fish-cake/index.html",
+      "title": "Eomuk Bokkeum Stir-Fried Fish Cake Recipe",
+      "description": "Eomuk Bokkeum Stir-Fried Fish Cake"
+    },
+    {
+      "id": "recipe-galchi-gui-grilled-hairtail",
+      "path": "/recipes/galchi-gui-grilled-hairtail/",
+      "file": "recipes/galchi-gui-grilled-hairtail/index.html",
+      "title": "Galchi Gui Grilled Hairtail Recipe",
+      "description": "Galchi Gui Grilled Hairtail"
+    },
+    {
+      "id": "recipe-gamja-jorim-soy-braised-potatoes",
+      "path": "/recipes/gamja-jorim-soy-braised-potatoes/",
+      "file": "recipes/gamja-jorim-soy-braised-potatoes/index.html",
+      "title": "Gamja Jorim Soy-Braised Potatoes Recipe",
+      "description": "Gamja Jorim Soy-Braised Potatoes"
+    },
+    {
+      "id": "recipe-ganjang-pork-bulgogi",
+      "path": "/recipes/ganjang-pork-bulgogi/",
+      "file": "recipes/ganjang-pork-bulgogi/index.html",
+      "title": "Ganjang Pork Bulgogi Recipe",
+      "description": "Ganjang Pork Bulgogi"
+    },
+    {
+      "id": "recipe-garlic-scallion-chicken-skewers",
+      "path": "/recipes/garlic-scallion-chicken-skewers/",
+      "file": "recipes/garlic-scallion-chicken-skewers/index.html",
+      "title": "Garlic-Scallion Chicken Skewers Recipe",
+      "description": "Garlic-Scallion Chicken Skewers"
+    },
+    {
+      "id": "recipe-garlic-scallion-grilled-mussels",
+      "path": "/recipes/garlic-scallion-grilled-mussels/",
+      "file": "recipes/garlic-scallion-grilled-mussels/index.html",
+      "title": "Garlic-Scallion Grilled Mussels Recipe",
+      "description": "Garlic-Scallion Grilled Mussels"
+    },
+    {
+      "id": "recipe-garlic-sesame-galbisal",
+      "path": "/recipes/garlic-sesame-galbisal/",
+      "file": "recipes/garlic-sesame-galbisal/index.html",
+      "title": "Garlic-Sesame Galbisal Recipe",
+      "description": "Garlic-Sesame Galbisal"
+    },
+    {
+      "id": "recipe-gim-muchim-seasoned-seaweed",
+      "path": "/recipes/gim-muchim-seasoned-seaweed/",
+      "file": "recipes/gim-muchim-seasoned-seaweed/index.html",
+      "title": "Gim Muchim Seasoned Seaweed Recipe",
+      "description": "Gim Muchim Seasoned Seaweed"
+    },
+    {
+      "id": "recipe-gireumjang-sesame-oil-salt-dip",
+      "path": "/recipes/gireumjang-sesame-oil-salt-dip/",
+      "file": "recipes/gireumjang-sesame-oil-salt-dip/index.html",
+      "title": "Gireumjang Sesame-Oil Salt Dip Recipe",
+      "description": "Gireumjang Sesame-Oil Salt Dip"
+    },
+    {
+      "id": "recipe-gochugaru-yuja-cabbage-slaw",
+      "path": "/recipes/gochugaru-yuja-cabbage-slaw/",
+      "file": "recipes/gochugaru-yuja-cabbage-slaw/index.html",
+      "title": "Gochugaru-Yuja Cabbage Slaw Recipe",
+      "description": "Gochugaru-Yuja Cabbage Slaw"
+    },
+    {
+      "id": "recipe-gochujang-glazed-grilled-salmon",
+      "path": "/recipes/gochujang-glazed-grilled-salmon/",
+      "file": "recipes/gochujang-glazed-grilled-salmon/index.html",
+      "title": "Gochujang-Glazed Grilled Salmon Recipe",
+      "description": "Gochujang-Glazed Grilled Salmon"
+    },
+    {
+      "id": "recipe-gochujang-grilled-shrimp",
+      "path": "/recipes/gochujang-grilled-shrimp/",
+      "file": "recipes/gochujang-grilled-shrimp/index.html",
+      "title": "Gochujang Grilled Shrimp Recipe",
+      "description": "A gochujang glaze gives grilled shrimp a sweet, savory, and gently fiery finish."
+    },
+    {
+      "id": "recipe-gochujang-samgyeopsal",
+      "path": "/recipes/gochujang-samgyeopsal/",
+      "file": "recipes/gochujang-samgyeopsal/index.html",
+      "title": "Gochujang Samgyeopsal Recipe",
+      "description": "Gochujang Samgyeopsal"
+    },
+    {
+      "id": "recipe-godeungeo-gui-grilled-mackerel",
+      "path": "/recipes/godeungeo-gui-grilled-mackerel/",
+      "file": "recipes/godeungeo-gui-grilled-mackerel/index.html",
+      "title": "Godeungeo Gui Grilled Mackerel Recipe",
+      "description": "Godeungeo Gui Grilled Mackerel"
+    },
+    {
+      "id": "recipe-gosari-namul-seasoned-fernbrake",
+      "path": "/recipes/gosari-namul-seasoned-fernbrake/",
+      "file": "recipes/gosari-namul-seasoned-fernbrake/index.html",
+      "title": "Gosari Namul Seasoned Fernbrake Recipe",
+      "description": "Gosari Namul Seasoned Fernbrake"
+    },
+    {
+      "id": "recipe-gyeran-jjim-steamed-eggs",
+      "path": "/recipes/gyeran-jjim-steamed-eggs/",
+      "file": "recipes/gyeran-jjim-steamed-eggs/index.html",
+      "title": "Gyeran Jjim Steamed Eggs Recipe",
+      "description": "Soft steamed eggs, served as a comforting companion to the Korean barbecue table."
+    },
+    {
+      "id": "recipe-gyeran-mari-rolled-omelet",
+      "path": "/recipes/gyeran-mari-rolled-omelet/",
+      "file": "recipes/gyeran-mari-rolled-omelet/index.html",
+      "title": "Gyeran Mari Rolled Omelet Recipe",
+      "description": "Gyeran Mari Rolled Omelet"
+    },
+    {
+      "id": "recipe-hobak-bokkeum-stir-fried-zucchini",
+      "path": "/recipes/hobak-bokkeum-stir-fried-zucchini/",
+      "file": "recipes/hobak-bokkeum-stir-fried-zucchini/index.html",
+      "title": "Hobak Bokkeum Stir-Fried Zucchini Recipe",
+      "description": "Hobak Bokkeum Stir-Fried Zucchini"
+    },
+    {
+      "id": "recipe-hotteok-brown-sugar-seed-pancakes",
+      "path": "/recipes/hotteok-brown-sugar-seed-pancakes/",
+      "file": "recipes/hotteok-brown-sugar-seed-pancakes/index.html",
+      "title": "Hotteok Brown-Sugar Seed Pancakes Recipe",
+      "description": "Golden pancakes with a brown-sugar and seed filling. A warm finish after the last round from the grill."
+    },
+    {
+      "id": "recipe-injeolmi-toast-with-ice-cream",
+      "path": "/recipes/injeolmi-toast-with-ice-cream/",
+      "file": "recipes/injeolmi-toast-with-ice-cream/index.html",
+      "title": "Injeolmi Toast with Ice Cream Recipe",
+      "description": "Injeolmi Toast with Ice Cream"
+    },
+    {
+      "id": "recipe-jangjorim-soy-braised-beef",
+      "path": "/recipes/jangjorim-soy-braised-beef/",
+      "file": "recipes/jangjorim-soy-braised-beef/index.html",
+      "title": "Jangjorim Soy-Braised Beef Recipe",
+      "description": "Jangjorim Soy-Braised Beef"
+    },
+    {
+      "id": "recipe-jeonbok-gui-grilled-abalone",
+      "path": "/recipes/jeonbok-gui-grilled-abalone/",
+      "file": "recipes/jeonbok-gui-grilled-abalone/index.html",
+      "title": "Jeonbok Gui Grilled Abalone Recipe",
+      "description": "Jeonbok Gui Grilled Abalone"
+    },
+    {
+      "id": "recipe-jjukkumi-gui-grilled-baby-octopus",
+      "path": "/recipes/jjukkumi-gui-grilled-baby-octopus/",
+      "file": "recipes/jjukkumi-gui-grilled-baby-octopus/index.html",
+      "title": "Jjukkumi Gui Grilled Baby Octopus Recipe",
+      "description": "Jjukkumi Gui Grilled Baby Octopus"
+    },
+    {
+      "id": "recipe-jogae-gui-grilled-clams",
+      "path": "/recipes/jogae-gui-grilled-clams/",
+      "file": "recipes/jogae-gui-grilled-clams/index.html",
+      "title": "Jogae Gui Grilled Clams Recipe",
+      "description": "Jogae Gui Grilled Clams"
+    },
+    {
+      "id": "recipe-jogi-gui-grilled-yellow-croaker",
+      "path": "/recipes/jogi-gui-grilled-yellow-croaker/",
+      "file": "recipes/jogi-gui-grilled-yellow-croaker/index.html",
+      "title": "Jogi Gui Grilled Yellow Croaker Recipe",
+      "description": "Jogi Gui Grilled Yellow Croaker"
+    },
+    {
+      "id": "recipe-jumulleok-sesame-garlic-steak-bites",
+      "path": "/recipes/jumulleok-sesame-garlic-steak-bites/",
+      "file": "recipes/jumulleok-sesame-garlic-steak-bites/index.html",
+      "title": "Jumulleok Sesame-Garlic Steak Bites Recipe",
+      "description": "Jumulleok Sesame-Garlic Steak Bites"
+    },
+    {
+      "id": "recipe-kkaennip-jangajji-pickled-perilla-leaves",
+      "path": "/recipes/kkaennip-jangajji-pickled-perilla-leaves/",
+      "file": "recipes/kkaennip-jangajji-pickled-perilla-leaves/index.html",
+      "title": "Kkaennip Jangajji Pickled Perilla Leaves Recipe",
+      "description": "Kkaennip Jangajji Pickled Perilla Leaves"
+    },
+    {
+      "id": "recipe-kkakdugi-radish-kimchi",
+      "path": "/recipes/kkakdugi-radish-kimchi/",
+      "file": "recipes/kkakdugi-radish-kimchi/index.html",
+      "title": "Kkakdugi Radish Kimchi Recipe",
+      "description": "Kkakdugi Radish Kimchi"
+    },
+    {
+      "id": "recipe-kongnamul-muchim-seasoned-soybean-sprouts",
+      "path": "/recipes/kongnamul-muchim-seasoned-soybean-sprouts/",
+      "file": "recipes/kongnamul-muchim-seasoned-soybean-sprouts/index.html",
+      "title": "Kongnamul Muchim Seasoned Soybean Sprouts Recipe",
+      "description": "Kongnamul Muchim Seasoned Soybean Sprouts"
+    },
+    {
+      "id": "recipe-korean-bbq-onion-soy-vinegar-dipping-sauce",
+      "path": "/recipes/korean-bbq-onion-soy-vinegar-dipping-sauce/",
+      "file": "recipes/korean-bbq-onion-soy-vinegar-dipping-sauce/index.html",
+      "title": "Korean BBQ Onion Soy-Vinegar Dipping Sauce Recipe",
+      "description": "Korean BBQ Onion Soy-Vinegar Dipping Sauce"
+    },
+    {
+      "id": "recipe-korean-bbq-restaurant-style-macaroni-salad",
+      "path": "/recipes/korean-bbq-restaurant-style-macaroni-salad/",
+      "file": "recipes/korean-bbq-restaurant-style-macaroni-salad/index.html",
+      "title": "Korean BBQ Restaurant-Style Macaroni Salad Recipe",
+      "description": "Korean BBQ Restaurant-Style Macaroni Salad"
+    },
+    {
+      "id": "recipe-korean-potato-salad",
+      "path": "/recipes/korean-potato-salad/",
+      "file": "recipes/korean-potato-salad/index.html",
+      "title": "Korean Potato Salad Recipe",
+      "description": "Korean Potato Salad"
+    },
+    {
+      "id": "recipe-korean-style-gochujang-grilled-pork-ribs",
+      "path": "/recipes/korean-style-gochujang-grilled-pork-ribs/",
+      "file": "recipes/korean-style-gochujang-grilled-pork-ribs/index.html",
+      "title": "Korean-Style Gochujang Grilled Pork Ribs Recipe",
+      "description": "Korean-Style Gochujang Grilled Pork Ribs"
+    },
+    {
+      "id": "recipe-korean-style-grilled-duck-breast",
+      "path": "/recipes/korean-style-grilled-duck-breast/",
+      "file": "recipes/korean-style-grilled-duck-breast/index.html",
+      "title": "Korean-Style Grilled Duck Breast Recipe",
+      "description": "Korean-Style Grilled Duck Breast"
+    },
+    {
+      "id": "recipe-la-style-galbi",
+      "path": "/recipes/la-style-galbi/",
+      "file": "recipes/la-style-galbi/index.html",
+      "title": "LA-Style Galbi Recipe",
+      "description": "Flanken-cut short ribs, a soy-pear marinade, and the lacquered edges that bring everyone to the grill."
+    },
+    {
+      "id": "recipe-maneul-jangajji-soy-pickled-garlic",
+      "path": "/recipes/maneul-jangajji-soy-pickled-garlic/",
+      "file": "recipes/maneul-jangajji-soy-pickled-garlic/index.html",
+      "title": "Maneul Jangajji Soy-Pickled Garlic Recipe",
+      "description": "Maneul Jangajji Soy-Pickled Garlic"
+    },
+    {
+      "id": "recipe-mechurial-jangjorim-soy-braised-quail-eggs",
+      "path": "/recipes/mechurial-jangjorim-soy-braised-quail-eggs/",
+      "file": "recipes/mechurial-jangjorim-soy-braised-quail-eggs/index.html",
+      "title": "Mechurial Jangjorim Soy-Braised Quail Eggs Recipe",
+      "description": "Mechurial Jangjorim Soy-Braised Quail Eggs"
+    },
+    {
+      "id": "recipe-minari-muchim-water-parsley-salad",
+      "path": "/recipes/minari-muchim-water-parsley-salad/",
+      "file": "recipes/minari-muchim-water-parsley-salad/index.html",
+      "title": "Minari Muchim Water Parsley Salad Recipe",
+      "description": "Minari Muchim Water Parsley Salad"
+    },
+    {
+      "id": "recipe-musaengchae-spicy-radish-salad",
+      "path": "/recipes/musaengchae-spicy-radish-salad/",
+      "file": "recipes/musaengchae-spicy-radish-salad/index.html",
+      "title": "Musaengchae Spicy Radish Salad Recipe",
+      "description": "Musaengchae Spicy Radish Salad"
+    },
+    {
+      "id": "recipe-mushroom-soy-beef-bulgogi",
+      "path": "/recipes/mushroom-soy-beef-bulgogi/",
+      "file": "recipes/mushroom-soy-beef-bulgogi/index.html",
+      "title": "Mushroom-Soy Beef Bulgogi Recipe",
+      "description": "Mushroom-Soy Beef Bulgogi"
+    },
+    {
+      "id": "recipe-myeolchi-bokkeum-stir-fried-anchovies",
+      "path": "/recipes/myeolchi-bokkeum-stir-fried-anchovies/",
+      "file": "recipes/myeolchi-bokkeum-stir-fried-anchovies/index.html",
+      "title": "Myeolchi Bokkeum Stir-Fried Anchovies Recipe",
+      "description": "Myeolchi Bokkeum Stir-Fried Anchovies"
+    },
+    {
+      "id": "recipe-neobiani-royal-style-grilled-beef",
+      "path": "/recipes/neobiani-royal-style-grilled-beef/",
+      "file": "recipes/neobiani-royal-style-grilled-beef/index.html",
+      "title": "Neobiani Royal-Style Grilled Beef Recipe",
+      "description": "Neobiani Royal-Style Grilled Beef"
+    },
+    {
+      "id": "recipe-oi-muchim-spicy-cucumber-banchan",
+      "path": "/recipes/oi-muchim-spicy-cucumber-banchan/",
+      "file": "recipes/oi-muchim-spicy-cucumber-banchan/index.html",
+      "title": "Oi Muchim Spicy Cucumber Banchan Recipe",
+      "description": "Oi Muchim Spicy Cucumber Banchan"
+    },
+    {
+      "id": "recipe-oi-sobagi-cucumber-kimchi",
+      "path": "/recipes/oi-sobagi-cucumber-kimchi/",
+      "file": "recipes/oi-sobagi-cucumber-kimchi/index.html",
+      "title": "Oi Sobagi Cucumber Kimchi Recipe",
+      "description": "Oi Sobagi Cucumber Kimchi"
+    },
+    {
+      "id": "recipe-ojingeo-gui-spicy-grilled-squid",
+      "path": "/recipes/ojingeo-gui-spicy-grilled-squid/",
+      "file": "recipes/ojingeo-gui-spicy-grilled-squid/index.html",
+      "title": "Ojingeo Gui Spicy Grilled Squid Recipe",
+      "description": "Ojingeo Gui Spicy Grilled Squid"
+    },
+    {
+      "id": "recipe-pajeori-korean-scallion-salad",
+      "path": "/recipes/pajeori-korean-scallion-salad/",
+      "file": "recipes/pajeori-korean-scallion-salad/index.html",
+      "title": "Pajeori Korean Scallion Salad Recipe",
+      "description": "Fine strands of seasoned scallion bring a bright counterpoint to the richness of grilled meat."
+    },
+    {
+      "id": "recipe-patbingsu-red-bean-shaved-ice",
+      "path": "/recipes/patbingsu-red-bean-shaved-ice/",
+      "file": "recipes/patbingsu-red-bean-shaved-ice/index.html",
+      "title": "Patbingsu Red-Bean Shaved Ice Recipe",
+      "description": "Red-bean shaved ice for a cold, sweet finish to a meal around the fire."
+    },
+    {
+      "id": "recipe-radish-sprout-and-perilla-salad",
+      "path": "/recipes/radish-sprout-and-perilla-salad/",
+      "file": "recipes/radish-sprout-and-perilla-salad/index.html",
+      "title": "Radish Sprout and Perilla Salad Recipe",
+      "description": "Radish Sprout and Perilla Salad"
+    },
+    {
+      "id": "recipe-sangchu-geotjeori-fresh-lettuce-salad",
+      "path": "/recipes/sangchu-geotjeori-fresh-lettuce-salad/",
+      "file": "recipes/sangchu-geotjeori-fresh-lettuce-salad/index.html",
+      "title": "Sangchu Geotjeori Fresh Lettuce Salad Recipe",
+      "description": "Sangchu Geotjeori Fresh Lettuce Salad"
+    },
+    {
+      "id": "recipe-scallion-gochujang-grilled-oysters",
+      "path": "/recipes/scallion-gochujang-grilled-oysters/",
+      "file": "recipes/scallion-gochujang-grilled-oysters/index.html",
+      "title": "Scallion-Gochujang Grilled Oysters Recipe",
+      "description": "Scallion-Gochujang Grilled Oysters"
+    },
+    {
+      "id": "recipe-sigeumchi-namul-seasoned-spinach",
+      "path": "/recipes/sigeumchi-namul-seasoned-spinach/",
+      "file": "recipes/sigeumchi-namul-seasoned-spinach/index.html",
+      "title": "Sigeumchi Namul Seasoned Spinach Recipe",
+      "description": "Sigeumchi Namul Seasoned Spinach"
+    },
+    {
+      "id": "recipe-sikhye-sweet-rice-punch",
+      "path": "/recipes/sikhye-sweet-rice-punch/",
+      "file": "recipes/sikhye-sweet-rice-punch/index.html",
+      "title": "Sikhye Sweet Rice Punch Recipe",
+      "description": "A sweet rice drink to close the meal, with time and malt at the heart of the preparation."
+    },
+    {
+      "id": "recipe-soy-garlic-grilled-shrimp",
+      "path": "/recipes/soy-garlic-grilled-shrimp/",
+      "file": "recipes/soy-garlic-grilled-shrimp/index.html",
+      "title": "Soy-Garlic Grilled Shrimp Recipe",
+      "description": "Soy-Garlic Grilled Shrimp"
+    },
+    {
+      "id": "recipe-soy-pear-dak-bulgogi",
+      "path": "/recipes/soy-pear-dak-bulgogi/",
+      "file": "recipes/soy-pear-dak-bulgogi/index.html",
+      "title": "Soy-Pear Dak Bulgogi Recipe",
+      "description": "Soy-Pear Dak Bulgogi"
+    },
+    {
+      "id": "recipe-spicy-dwaeji-bulgogi",
+      "path": "/recipes/spicy-dwaeji-bulgogi/",
+      "file": "recipes/spicy-dwaeji-bulgogi/index.html",
+      "title": "Spicy Dwaeji Bulgogi Recipe",
+      "description": "Spicy Dwaeji Bulgogi"
+    },
+    {
+      "id": "recipe-spicy-gochujang-galbi",
+      "path": "/recipes/spicy-gochujang-galbi/",
+      "file": "recipes/spicy-gochujang-galbi/index.html",
+      "title": "Spicy Gochujang Galbi Recipe",
+      "description": "Spicy Gochujang Galbi"
+    },
+    {
+      "id": "recipe-spicy-gochujang-grilled-chicken-thighs",
+      "path": "/recipes/spicy-gochujang-grilled-chicken-thighs/",
+      "file": "recipes/spicy-gochujang-grilled-chicken-thighs/index.html",
+      "title": "Spicy Gochujang Grilled Chicken Thighs Recipe",
+      "description": "Boneless chicken thighs in a gochujang marinade, grilled to a deep red-brown gloss."
+    },
+    {
+      "id": "recipe-spicy-grilled-nakji-octopus",
+      "path": "/recipes/spicy-grilled-nakji-octopus/",
+      "file": "recipes/spicy-grilled-nakji-octopus/index.html",
+      "title": "Spicy Grilled Nakji Octopus Recipe",
+      "description": "Spicy Grilled Nakji Octopus"
+    },
+    {
+      "id": "recipe-ssam-lettuce-and-herb-platter",
+      "path": "/recipes/ssam-lettuce-and-herb-platter/",
+      "file": "recipes/ssam-lettuce-and-herb-platter/index.html",
+      "title": "Ssam Lettuce and Herb Platter Recipe",
+      "description": "Fresh leaves and herbs for wrapping. Make space for the part of the table that holds everything together."
+    },
+    {
+      "id": "recipe-tomato-onion-sesame-salad",
+      "path": "/recipes/tomato-onion-sesame-salad/",
+      "file": "recipes/tomato-onion-sesame-salad/index.html",
+      "title": "Tomato-Onion Sesame Salad Recipe",
+      "description": "Tomato-Onion Sesame Salad"
+    },
+    {
+      "id": "recipe-tteokgalbi-grilled-beef-and-pork-patties",
+      "path": "/recipes/tteokgalbi-grilled-beef-and-pork-patties/",
+      "file": "recipes/tteokgalbi-grilled-beef-and-pork-patties/index.html",
+      "title": "Tteokgalbi Grilled Beef-and-Pork Patties Recipe",
+      "description": "Tteokgalbi Grilled Beef-and-Pork Patties"
+    },
+    {
+      "id": "recipe-watercress-apple-yuja-salad",
+      "path": "/recipes/watercress-apple-yuja-salad/",
+      "file": "recipes/watercress-apple-yuja-salad/index.html",
+      "title": "Watercress-Apple Yuja Salad Recipe",
+      "description": "Watercress-Apple Yuja Salad"
+    },
+    {
+      "id": "recipe-yakgwa-honey-ginger-cookies",
+      "path": "/recipes/yakgwa-honey-ginger-cookies/",
+      "file": "recipes/yakgwa-honey-ginger-cookies/index.html",
+      "title": "Yakgwa Honey-Ginger Cookies Recipe",
+      "description": "Yakgwa Honey-Ginger Cookies"
+    },
+    {
+      "id": "recipe-yangnyeom-ganjang-scallion-soy-dipping-sauce",
+      "path": "/recipes/yangnyeom-ganjang-scallion-soy-dipping-sauce/",
+      "file": "recipes/yangnyeom-ganjang-scallion-soy-dipping-sauce/index.html",
+      "title": "Yangnyeom Ganjang Scallion-Soy Dipping Sauce Recipe",
+      "description": "Yangnyeom Ganjang Scallion-Soy Dipping Sauce"
+    },
+    {
+      "id": "recipe-yeongeun-jorim-soy-braised-lotus-root",
+      "path": "/recipes/yeongeun-jorim-soy-braised-lotus-root/",
+      "file": "recipes/yeongeun-jorim-soy-braised-lotus-root/index.html",
+      "title": "Yeongeun Jorim Soy-Braised Lotus Root Recipe",
+      "description": "Yeongeun Jorim Soy-Braised Lotus Root"
+    }
+  ],
+  "llms_routes": [
+    "/",
+    "/recipes/",
+    "/the-table/",
+    "/about/",
+    "/collections/grilled-meat/",
+    "/collections/seafood/",
+    "/collections/banchan/",
+    "/collections/fresh/",
+    "/collections/sauces/",
+    "/collections/desserts/",
+    "/recipes/la-style-galbi/",
+    "/recipes/classic-samgyeopsal-with-sesame-salt-seasoning/",
+    "/recipes/classic-korean-pear-beef-bulgogi/",
+    "/recipes/chadolbaegi-with-scallion-soy-dipping-sauce/",
+    "/recipes/spicy-dwaeji-bulgogi/",
+    "/recipes/spicy-gochujang-grilled-chicken-thighs/",
+    "/recipes/tteokgalbi-grilled-beef-and-pork-patties/",
+    "/recipes/doenjang-glazed-grilled-black-cod/",
+    "/recipes/baechu-kimchi/",
+    "/recipes/ssam-lettuce-and-herb-platter/",
+    "/recipes/classic-ssamjang/",
+    "/recipes/hotteok-brown-sugar-seed-pancakes/"
+  ],
+  "llms_footer": "All 80 individual recipe Markdown mirrors are available at https://kbbqguide.com/recipes/<slug>.md and indexed in https://kbbqguide.com/recipes.md.",
+  "fanout_queries": [
+    {
+      "query": "What order should you grill Korean BBQ cuts like chadolbaegi, samgyeopsal, galbi, and bulgogi and how much meat per person should you buy?",
+      "page_id": "home"
+    },
+    {
+      "query": "When should I use KBBQGuide and check packaged sauce allergen labels and USDA FSIS safe cooking temperatures?",
+      "page_id": "home"
+    }
+  ],
+  "vector_targets": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "section_id": "korean-bbq-cuts-marinades-and-usda-fsis-temps",
+      "queries": [
+        "What order should you grill Korean BBQ cuts like chadolbaegi, samgyeopsal, galbi, and bulgogi and what are USDA FSIS safe minimum internal temperatures?"
+      ]
+    },
+    {
+      "path": "/",
+      "file": "index.html",
+      "section_id": "when-to-use-kbbqguide",
+      "queries": [
+        "When should I use KBBQGuide and verify soy, wheat, sesame, or shellfish allergens and USDA FSIS cooking temperatures?"
+      ]
+    }
+  ]
+}

@@ -13,6 +13,20 @@ const search=$('#search-dialog');
 $$('.search-open').forEach(button=>button.addEventListener('click',()=>{closeMenu();search.showModal();$('#global-search').focus();}));
 $('.search-close').addEventListener('click',()=>search.close());
 search.addEventListener('click',event=>{if(event.target===search){const r=search.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)search.close();}});
+const globalSearchForm=$('form',search);
+if(globalSearchForm){
+ globalSearchForm.addEventListener('submit',event=>{
+  if(event.agentInvoked&&typeof event.respondWith==='function'){
+   event.preventDefault();
+   const term=($('#global-search')?.value||'').trim().toLowerCase();
+   event.respondWith(fetch('/search.json').then(r=>r.json()).then(list=>{
+    const words=term.split(/\s+/).filter(Boolean);
+    const matches=list.filter(item=>words.every(w=>`${item.title} ${item.category} ${item.stream} ${item.slug}`.toLowerCase().includes(w))).map(item=>({...item,url:`/recipes/${item.slug}/`}));
+    return {site:'kbbqguide.com',query:term,count:matches.length,recipes:matches};
+   }));
+  }
+ });
+}
 const menu=$('.menu-toggle'), mobile=$('#mobile-menu');
 function closeMenu(returnFocus=false){mobile.hidden=true;menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu');if(returnFocus)menu.focus();}
 menu.addEventListener('click',()=>{const opening=mobile.hidden;mobile.hidden=!opening;menu.setAttribute('aria-expanded',String(opening));menu.setAttribute('aria-label',opening?'Close menu':'Open menu');if(opening)positionMenu();});
@@ -47,6 +61,17 @@ if(collection){
   if(updateURL){const next=new URLSearchParams();if(filter==='saved')next.set('saved','1');else if(filter!=='all')next.set('category',filter);if(query.value.trim())next.set('q',query.value.trim());if(tradition.value!=='all')next.set('stream',tradition.value);history.replaceState(null,'',`${location.pathname}${next.size?'?'+next:''}`);}
  }
  $$('[data-filter]').forEach(button=>button.addEventListener('click',()=>{filter=button.dataset.filter;apply();}));query.addEventListener('input',()=>apply());tradition.addEventListener('change',()=>apply());
+ const collectionForm=$('[data-collection-form]',collection);
+ if(collectionForm){
+  collectionForm.addEventListener('submit',event=>{
+   event.preventDefault();
+   apply();
+   if(event.agentInvoked&&typeof event.respondWith==='function'){
+    const matches=tiles.filter(tile=>!tile.hidden).map(tile=>({slug:tile.dataset.slug,category:tile.dataset.category,stream:tile.dataset.stream,title:$('h3 a',tile)?.textContent?.trim()||tile.dataset.slug,url:$('h3 a',tile)?.getAttribute('href')||`/recipes/${tile.dataset.slug}/`}));
+    event.respondWith(Promise.resolve({site:'kbbqguide.com',chapter:collection.dataset.initialCategory,category:filter,stream:tradition.value,query:query.value.trim(),count:matches.length,recipes:matches}));
+   }
+  });
+ }
  $$('[data-clear],[data-reset]').forEach(button=>button.addEventListener('click',()=>{filter='all';query.value='';tradition.value='all';apply();query.focus();}));
  addEventListener('storage',event=>{if(event.key===savedKey||event.key===null)apply(false);});addEventListener('pageshow',restoreFilters);addEventListener('popstate',restoreFilters);restoreFilters();
 }

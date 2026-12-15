@@ -31,3 +31,24 @@ html{scroll-padding-top:116px}h1,h2,h3{text-wrap:balance}::selection{background:
 .home-faq details a{text-decoration:underline;text-underline-offset:4px;color:var(--paper)}
 @media(max-width:1100px){.ember-masthead{min-height:690px}}
 @media(max-width:760px){.ember-masthead{min-height:650px}.masthead-copy{padding-bottom:28px}.masthead-bottom{padding-bottom:15px}.home-faq summary{font-size:16px}}
+.collection-options{margin:0}
+.trouble-block caption{caption-side:top;text-align:left;font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.15;letter-spacing:-.025em;margin-bottom:22px;color:var(--reading)}
+.aeo-header,.aeo-section{border-top:1px solid var(--line);padding-top:46px;padding-bottom:46px}
+.aeo-header .eyebrow{color:var(--ember);margin-bottom:14px}
+.aeo-bluf{font-size:16px;line-height:1.85;max-width:78ch;color:var(--paper)}
+.aeo-key-facts{margin-top:24px;padding:20px 24px;background:var(--olive);border-left:2px solid var(--ember)}
+.aeo-key-facts ul{margin:0;padding-left:20px;font-size:14px;line-height:1.8;color:var(--paper)}
+.aeo-key-facts li+li{margin-top:8px}
+.aeo-key-facts a,.aeo-section a{color:var(--paper);text-decoration:underline;text-underline-offset:4px}
+.aeo-section h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.2vw,44px);line-height:1.15;letter-spacing:-.025em;margin-bottom:18px;color:var(--paper)}
+.aeo-section>p{font-size:15px;line-height:1.85;max-width:78ch;color:var(--muted)}
+.aeo-table-wrap{margin-top:24px;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.aeo-table{border-collapse:collapse;width:100%;min-width:560px;font-size:13px;line-height:1.7;text-align:left;color:var(--paper)}
+.aeo-table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted);padding-bottom:12px}
+.aeo-table th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--paper);background:var(--olive)}
+.aeo-table th,.aeo-table td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.aeo-faq-list{margin-top:24px;display:grid;gap:20px;max-width:78ch}
+.aeo-faq-item{border-top:1px solid var(--line);padding-top:18px}
+.aeo-faq-item h3{font-size:22px;line-height:1.25;margin-bottom:8px;color:var(--paper)}
+.aeo-faq-item p{font-size:14px;line-height:1.8;color:var(--muted)}
+@media(max-width:760px){.trouble-block caption{font-size:33px}.aeo-header,.aeo-section{padding-top:34px;padding-bottom:34px}.aeo-key-facts{padding:16px 18px}.aeo-section h2{font-size:28px}}
