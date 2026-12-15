@@ -1,0 +1,30 @@
+# KBBQGuide — Ember & Ink
+
+> 80 Korean BBQ recipes across six chapters by Oak and Main Developers LLC, with grilling order, USDA FSIS safe temperatures, and zero analytics or affiliate links.
+
+## Canonical Markdown Mirrors
+
+- [KBBQ. KOREAN BARBECUE. The whole table.](https://kbbqguide.com/index.md)
+- [FIND YOUR next feast.](https://kbbqguide.com/recipes.md)
+- [BUILD YOUR kind of table.](https://kbbqguide.com/the-table.md)
+- [THE WHOLE MEAL. The whole story.](https://kbbqguide.com/about.md)
+- [MEAT & FIRE](https://kbbqguide.com/collections/grilled-meat.md)
+- [FROM THE SEA](https://kbbqguide.com/collections/seafood.md)
+- [BANCHAN](https://kbbqguide.com/collections/banchan.md)
+- [FRESH & CRISP](https://kbbqguide.com/collections/fresh.md)
+- [SAUCES & DIPS](https://kbbqguide.com/collections/sauces.md)
+- [SOMETHING SWEET](https://kbbqguide.com/collections/desserts.md)
+- [Baechu Kimchi](https://kbbqguide.com/recipes/baechu-kimchi.md)
+- [Chadolbaegi with Scallion-Soy Dipping Sauce](https://kbbqguide.com/recipes/chadolbaegi-with-scallion-soy-dipping-sauce.md)
+- [Classic Korean Pear Beef Bulgogi](https://kbbqguide.com/recipes/classic-korean-pear-beef-bulgogi.md)
+- [Classic Samgyeopsal with Sesame-Salt Seasoning](https://kbbqguide.com/recipes/classic-samgyeopsal-with-sesame-salt-seasoning.md)
+- [Classic Ssamjang](https://kbbqguide.com/recipes/classic-ssamjang.md)
+- [Doenjang-Glazed Grilled Black Cod](https://kbbqguide.com/recipes/doenjang-glazed-grilled-black-cod.md)
+- [Hotteok Brown-Sugar Seed Pancakes](https://kbbqguide.com/recipes/hotteok-brown-sugar-seed-pancakes.md)
+- [LA-Style Galbi](https://kbbqguide.com/recipes/la-style-galbi.md)
+- [Spicy Dwaeji Bulgogi](https://kbbqguide.com/recipes/spicy-dwaeji-bulgogi.md)
+- [Spicy Gochujang Grilled Chicken Thighs](https://kbbqguide.com/recipes/spicy-gochujang-grilled-chicken-thighs.md)
+- [Ssam Lettuce and Herb Platter](https://kbbqguide.com/recipes/ssam-lettuce-and-herb-platter.md)
+- [Tteokgalbi Grilled Beef-and-Pork Patties](https://kbbqguide.com/recipes/tteokgalbi-grilled-beef-and-pork-patties.md)
+
+All 80 individual recipe Markdown mirrors are available at https://kbbqguide.com/recipes/<slug>.md and indexed in https://kbbqguide.com/recipes.md.

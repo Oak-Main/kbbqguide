@@ -3,6 +3,7 @@ import path from 'node:path';
 import { load } from 'cheerio';
 import { coverAwareSizes } from './responsive-sizes.mjs';
 import { HOME_META } from './home-metadata.mjs';
+import { AEO_LAST_UPDATED, HOME_FAQ_ITEMS, ABOUT_FAQ_ITEMS } from './aeo.mjs';
 
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const escapeXML = value => String(value).replace(/[<>&"']/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]));
@@ -172,17 +173,21 @@ export async function enhanceSite({root, recipes, images, editorial, domain, bra
       }
     });
 
-    const org = {'@type':'Organization','@id':`${domain}/#organization`,name:brand,url:`${domain}/`};
+    const org = {'@type':'Organization','@id':`${domain}/#organization`,name:'Oak and Main Developers LLC',alternateName:gochujang?'Gochujang — The Seoul Table':'KBBQGuide — Ember & Ink',url:`${domain}/`,email:'admin@oakandmain.dev'};
     const website = {'@type':'WebSite','@id':`${domain}/#website`,url:`${domain}/`,name:brand,alternateName:gochujang?'Gochujang — The Seoul Table':'KBBQGuide — Ember & Ink',inLanguage:'en',publisher:{'@id':org['@id']}};
     const graph = [org, website];
-    const page = {'@type':recipe?'WebPage':route==='/about/'?'AboutPage':isCollection?'CollectionPage':'WebPage','@id':`${canonical}#webpage`,url:canonical,name:title,description,inLanguage:'en',isPartOf:{'@id':website['@id']}};
+    const page = {'@type':recipe?'WebPage':route==='/about/'?'AboutPage':isCollection?'CollectionPage':'WebPage','@id':`${canonical}#webpage`,url:canonical,name:title,description,inLanguage:'en',dateModified:AEO_LAST_UPDATED,isPartOf:{'@id':website['@id']}};
     if (!notFound) graph.push(page);
     if (recipe) {
       const node = $('script[type="application/ld+json"]').first();
       const schema = JSON.parse(node.text());
+      delete schema.aggregateRating;
+      delete schema.review;
+      delete schema.nutrition;
       schema['@id'] = `${canonical}#recipe`;
       schema.inLanguage = 'en';
-      schema.author = {...schema.author, '@id':org['@id'],url:`${domain}/about/`};
+      schema.author = {'@type':'Organization','@id':org['@id'],name:org.name,url:`${domain}/about/`};
+      schema.publisher = {'@id':org['@id']};
       schema.mainEntityOfPage = {'@id':page['@id']};
       schema.recipeInstructions = schema.recipeInstructions.map((step,index) => ({...step,url:`${canonical}#step-${index+1}`}));
       $('.method-step').each((index, el) => $(el).attr('id',`step-${index+1}`));
@@ -201,6 +206,15 @@ export async function enhanceSite({root, recipes, images, editorial, domain, bra
       const slugs = $('[data-recipe]').map((_,el)=>$(el).attr('data-slug')).get();
       graph.push({'@type':'ItemList','@id':`${canonical}#recipes`,name:title.split(' | ')[0],numberOfItems:slugs.length,itemListElement:slugs.map((slug,index)=>({'@type':'ListItem',position:index+1,url:`${domain}/recipes/${slug}/`}))});
       page.mainEntity={'@id':`${canonical}#recipes`};
+    } else if (!gochujang && route === '/') {
+      graph.push({'@type':'ItemList','@id':`${canonical}#recipes`,name:'KBBQGuide Published Korean BBQ Recipe Collection',numberOfItems:recipes.length,itemListElement:recipes.map((r,index)=>({'@type':'ListItem',position:index+1,name:r.title,url:`${domain}/recipes/${r.slug}/`}))});
+      graph.push({'@type':'FAQPage','@id':`${canonical}#faq`,mainEntity:HOME_FAQ_ITEMS.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))});
+    } else if (!gochujang && route === '/about/') {
+      graph.push({'@type':'FAQPage','@id':`${canonical}#faq`,mainEntity:ABOUT_FAQ_ITEMS.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))});
+    } else if (!gochujang && route === '/the-table/') {
+      const slugs = $('[data-recipe]').map((_,el)=>$(el).attr('data-slug')).get();
+      graph.push({'@type':'ItemList','@id':`${canonical}#table-courses`,name:'KBBQGuide Four-Part Korean BBQ Table Courses',numberOfItems:slugs.length,itemListElement:slugs.map((slug,index)=>({'@type':'ListItem',position:index+1,url:`${domain}/recipes/${slug}/`}))});
+      page.mainEntity={'@id':`${canonical}#table-courses`};
     }
     $('head').append(`<script type="application/ld+json" data-site-schema>${json({'@context':'https://schema.org','@graph':graph})}</script>`);
     await writeFile(file, $.html());

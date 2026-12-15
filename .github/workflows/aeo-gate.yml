@@ -1,0 +1,140 @@
+name: AEO Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aeo-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-gate:
+    name: Build, Preservation Tests, AX Mirrors & CITABLE Lint
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup pnpm
+        run: corepack enable && corepack prepare pnpm@11.25.0 --activate
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          pnpm install --frozen-lockfile
+          python3 -m pip install --no-cache-dir beautifulsoup4 httpx
+
+      - name: Build site with legal checks (legal-build --check-only, build, legal-build --out dist)
+        run: pnpm build
+
+      - name: Run full KBBQGuide preservation, SEO, editorial, and responsive test suite
+        run: pnpm test
+
+      - name: Compile CITABLE Markdown mirrors, llms.txt, and kv_upload.json
+        run: python3 scripts/compile_md_mirrors.py --config aeo.config.json --dist-dir dist
+
+      - name: Run Master AEO DOM build linter (all 90 published culinary pages)
+        run: python3 scripts/aeo_build_linter.py --config aeo.config.json --build-dir dist --mode master
+
+      - name: Verify full corpus guardrails, zero-telemetry privacy, public mirror sync, and KV entries
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          sys.path.insert(0, "scripts")
+          import aeo_build_linter as linter
+
+          legal_cfg = json.loads(Path("legal/legal.config.json").read_text(encoding="utf-8"))
+          assert legal_cfg.get("analytics") == [], f"Expected zero analytics in legal.config.json, got {legal_cfg.get('analytics')}"
+          assert legal_cfg.get("amazon") is False, f"Expected amazon=false in legal.config.json, got {legal_cfg.get('amazon')}"
+
+          cfg = json.loads(Path("aeo.config.json").read_text(encoding="utf-8"))
+          blacklist = list(cfg.get("stale_blacklist", []))
+          dist = Path("dist").resolve()
+          pub = Path("public").resolve()
+
+          # Check all 93 indexable HTML pages for zero telemetry, zero affiliate tags, zero fabricated ratings/nutrition
+          all_html = [
+              p for p in sorted(dist.rglob("*.html"))
+              if p.name not in {"404.html", "500.html"}
+              and "404" not in p.relative_to(dist).parts
+              and not (set(p.relative_to(dist).parts[:-1]) & {"_aeo_kv", "assets"})
+          ]
+          assert len(all_html) == 93, f"Expected 93 indexable HTML pages, got {len(all_html)}"
+
+          for html_path in all_html:
+              rel = html_path.relative_to(dist).as_posix()
+              raw = html_path.read_text(encoding="utf-8")
+              lower = raw.lower()
+              assert "aggregaterating" not in lower, f"Forbidden aggregateRating in {rel}"
+              assert "nutritioninformation" not in lower, f"Forbidden NutritionInformation in {rel}"
+              assert "toolautosubmit" not in lower, f"Forbidden toolautosubmit in {rel}"
+              assert "googletagmanager.com/gtag" not in lower, f"Forbidden gtag in {rel}"
+              assert "google-analytics.com" not in lower, f"Forbidden google-analytics in {rel}"
+              assert "utm_" not in lower, f"Forbidden UTM parameter in {rel}"
+
+          # Verify all 90 configured culinary pages pass Master CITABLE lint and have synced public/*.md mirrors
+          pages = cfg["pages"]
+          assert len(pages) == 90, f"Expected 90 configured published pages, got {len(pages)}"
+          errors = []
+          for page in pages:
+              route = page["path"]
+              html_path = dist / page["file"]
+              raw = html_path.read_text(encoding="utf-8")
+              errors.extend(linter.lint_master_html(raw, page["file"], blacklist))
+              md_rel = "index.md" if route == "/" else f"{route.strip('/')}.md"
+              dist_md = (dist / md_rel).read_bytes()
+              pub_md = (pub / md_rel).read_bytes()
+              assert dist_md == pub_md, f"public/{md_rel} is out of sync with compiled dist/{md_rel}"
+              assert b"utm_" not in dist_md.lower(), f"UTM parameter found in {md_rel}"
+
+          if errors:
+              for e in errors[:40]:
+                  print("CORPUS LINT FAIL:", e, file=sys.stderr)
+              raise SystemExit(1)
+
+          llms = (dist / "llms.txt").read_bytes()
+          assert 0 < len(llms) < 4096, f"llms.txt byte size out of bounds: {len(llms)}"
+          assert b"utm_" not in llms.lower(), "UTM tracking parameter found in llms.txt"
+          assert (pub / "llms.txt").read_bytes() == llms, "public/llms.txt is out of sync with dist/llms.txt"
+
+          kv_path = dist / "_aeo_kv" / "kv_upload.json"
+          kv_entries = json.loads(kv_path.read_text(encoding="utf-8"))
+          assert len(kv_entries) == 181, f"Expected 181 KV entries (90 pages x 2 + llms.txt), got {len(kv_entries)}"
+          assert all(entry["key"].startswith("kbbqguide.com/") for entry in kv_entries), "All KV keys must start with kbbqguide.com/"
+          print(f"Full corpus lint PASSED (html={len(all_html)}, mirrors={len(pages)}, llms.txt={len(llms)} bytes, kv_entries={len(kv_entries)})")
+          PY
+
+      - name: Run Gemini cosine similarity gate (when GEMINI_API_KEY is configured)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/aeo_cosine_gate.py --config aeo.config.json --dist-dir dist
+
+      - name: Upload kv_upload.json and llms.txt artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kbbqguide-aeo-kv-upload
+          path: |
+            dist/_aeo_kv/kv_upload.json
+            dist/llms.txt
+          if-no-files-found: error

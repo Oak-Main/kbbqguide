@@ -41,6 +41,27 @@ html{scroll-padding-top:116px}h1,h2,h3{text-wrap:balance}::selection{background:
 .home-faq details a{text-decoration:underline;text-underline-offset:4px;color:var(--paper)}
 @media(max-width:1100px){.ember-masthead{min-height:690px}}
 @media(max-width:760px){.ember-masthead{min-height:650px}.masthead-copy{padding-bottom:28px}.masthead-bottom{padding-bottom:15px}.home-faq summary{font-size:16px}}
+.collection-options{margin:0}
+.trouble-block caption{caption-side:top;text-align:left;font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.15;letter-spacing:-.025em;margin-bottom:22px;color:var(--reading)}
+.aeo-header,.aeo-section{border-top:1px solid var(--line);padding-top:46px;padding-bottom:46px}
+.aeo-header .eyebrow{color:var(--ember);margin-bottom:14px}
+.aeo-bluf{font-size:16px;line-height:1.85;max-width:78ch;color:var(--paper)}
+.aeo-key-facts{margin-top:24px;padding:20px 24px;background:var(--olive);border-left:2px solid var(--ember)}
+.aeo-key-facts ul{margin:0;padding-left:20px;font-size:14px;line-height:1.8;color:var(--paper)}
+.aeo-key-facts li+li{margin-top:8px}
+.aeo-key-facts a,.aeo-section a{color:var(--paper);text-decoration:underline;text-underline-offset:4px}
+.aeo-section h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.2vw,44px);line-height:1.15;letter-spacing:-.025em;margin-bottom:18px;color:var(--paper)}
+.aeo-section>p{font-size:15px;line-height:1.85;max-width:78ch;color:var(--muted)}
+.aeo-table-wrap{margin-top:24px;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.aeo-table{border-collapse:collapse;width:100%;min-width:560px;font-size:13px;line-height:1.7;text-align:left;color:var(--paper)}
+.aeo-table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted);padding-bottom:12px}
+.aeo-table th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--paper);background:var(--olive)}
+.aeo-table th,.aeo-table td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.aeo-faq-list{margin-top:24px;display:grid;gap:20px;max-width:78ch}
+.aeo-faq-item{border-top:1px solid var(--line);padding-top:18px}
+.aeo-faq-item h3{font-size:22px;line-height:1.25;margin-bottom:8px;color:var(--paper)}
+.aeo-faq-item p{font-size:14px;line-height:1.8;color:var(--muted)}
+@media(max-width:760px){.trouble-block caption{font-size:33px}.aeo-header,.aeo-section{padding-top:34px;padding-bottom:34px}.aeo-key-facts{padding:16px 18px}.aeo-section h2{font-size:28px}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 @media print{@page{margin:14mm}body,.paper-reading{background:white;color:black;font:10pt/1.55 Arial,sans-serif}.site-header,.site-footer,.recipe-actions,.recipe-hero,.recipe-jump,.related,.breadcrumbs,.toast,dialog,.skip-link,.mobile-menu,.ingredient-help,[data-reset-ingredients],[data-cook-mode],.recipe-category-link,.recipe-story>div:first-child{display:none!important}.wrap{padding:0;max-width:none}.recipe-opening{display:block;padding:0 0 15px}.recipe-heading h1{font:30pt/1.1 Georgia,serif;margin:8px 0}.recipe-heading>.eyebrow{font-size:8pt;margin:0;color:black}.recipe-deck{font-size:11pt;max-width:none;margin:10px 0;color:black}.recipe-meta{font-size:9pt;margin:8px 0;color:black}.recipe-story{display:block;padding:0 0 20px}.recipe-body{display:block;padding:0}.ingredients-panel{background:white;padding:17px;border:1px solid #aaa;margin-bottom:20px}.ingredients-panel h2,.ingredients-panel h2 em{font:23pt/1.1 Georgia,serif;display:inline}.ingredients-panel fieldset{margin-bottom:15px}.ingredient{font-size:10pt;display:block;padding:5px 0;border:0}.ingredient input{display:none}.ingredient>span:before{content:'□ ';color:black}.ingredient:has(input:checked)>span{color:black;text-decoration:none}.recipe-timing{font-size:9pt;margin:12px 0;padding:10px 0}.recipe-prose,.method-step,.method-step em,.method-step small{font:10pt/1.6 Arial,sans-serif!important;color:black}.method-step{break-inside:avoid;grid-template-columns:26px 1fr;padding:15px 0}.method-step em{background:white;border-color:#aaa}.step-number{color:black;font:18pt Georgia,serif}.before-cooking{background:white;border:1px solid #aaa;padding:15px;margin-bottom:20px}.method-heading h2,.recipe-prose h2{font:22pt/1.2 Georgia,serif;color:black}.method-heading h2 em{font:italic 22pt Georgia,serif}.recipe-prose h3{font-size:16pt}.ingredient-notes{display:block!important}.ingredient-notes summary{font-weight:bold;font-size:12pt}.ingredient-notes>*{display:block!important}.trouble-block{overflow:visible}.trouble-block table{font-size:9pt}.trouble-block td,.trouble-block th{padding:8px}.storage-block{margin-top:20px}a{color:black;text-decoration:none;border:0}.ingredients-panel>.eyebrow,.before-cooking .eyebrow{color:black}h2,h3{break-after:avoid}}
