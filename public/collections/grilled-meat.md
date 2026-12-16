@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/grilled-meat/"
 route: "/collections/grilled-meat/"
 article_id: "kbbqguide-collection-grilled-meat"
 last_updated: "2026-12-14"
-content_sha256: "59e4dbb0d883026bc8f7e7f3bef3434531b972a5257abc1fd11cd3dc5116879a"
+content_sha256: "3202b6f7e9bba8893e0e8a7ff6c7c15fd8457f66d41b7f0f96937ac05ce78777"
 description: "Explore 20 Korean BBQ meat recipes, from LA-style galbi and beef bulgogi to samgyeopsal and gochujang chicken. Find marinades and grilling methods."
 ---
 Chapter 01 / 20 recipes
@@ -97,13 +97,13 @@ Korean · Medium · Serves 4
 
 Chapter 01 Reference · Last updated: 2026-12-14 · 20 published Meat & fire recipes
 
-KBBQGuide (kbbqguide.com) publishes 20 recipes in its Meat & fire chapter—covering unmarinated pork belly and brisket alongside marinated beef short ribs, bulgogi, chicken, duck, lamb, and ground tteokgalbi patties—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 20 recipes in its Meat & fire chapter—covering unmarinated pork belly and brisket alongside marinated beef short ribs, bulgogi, chicken, duck, lamb, and ground tteokgalbi patties—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.
 
 ### Key facts
 
 - Chapter inventory: 20 complete published recipes in Chapter 01 with zero unpublished stubs ( Meat & fire Chapter ). (https://kbbqguide.com/collections/grilled-meat/)
 - Full tabletop archive: Pair this chapter with all 80 recipes across six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry independence: Browser-local saved recipes and checklists with zero tracking scripts or affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Independence: Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Representative Meat & fire recipes compared

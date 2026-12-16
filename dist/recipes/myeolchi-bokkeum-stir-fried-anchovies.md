@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/myeolchi-bokkeum-stir-fried-anchov
 route: "/recipes/myeolchi-bokkeum-stir-fried-anchovies/"
 article_id: "recipe-myeolchi-bokkeum-stir-fried-anchovies"
 last_updated: "2026-12-14"
-content_sha256: "33ff674814e81c4523328be374a4d9ec1aba124cbecf24a7f9a22720d616eaa5"
+content_sha256: "a8e7c4f77e167e8ec3cb2ad2bd9c3309b9d0ffe92bdc6a799a7859002a9e1169"
 description: "Dried baby anchovies, toasted in a pan with garlic, soy, and sweetness until they turn from stiff to crisp-chewy, glazed and sesame-dusted."
 ---
 Banchan / Heritage
@@ -81,7 +81,7 @@ Myeolchi Bokkeum Stir-Fried Anchovies on KBBQGuide (kbbqguide.com) is a heritage
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

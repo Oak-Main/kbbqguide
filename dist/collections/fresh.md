@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/fresh/"
 route: "/collections/fresh/"
 article_id: "kbbqguide-collection-fresh"
 last_updated: "2026-12-14"
-content_sha256: "8d866a27db0326c166046fde2a19988a491a97abe39b38cef84ca1a49db60b4b"
+content_sha256: "4397ecba57b9c5296314359a28f317bd233f48e1b9ac785f9d3aac51cbb1fb9b"
 description: "Explore 10 Korean salads and fresh side dishes, including pajeori, ssam leaves, cucumber salad, and yuja slaw. Find ingredients and methods."
 ---
 Chapter 04 / 10 recipes
@@ -57,13 +57,13 @@ Korean · Easy · Serves 4 as banchan
 
 Chapter 04 Reference · Last updated: 2026-12-14 · 10 published Fresh & crisp recipes
 
-KBBQGuide (kbbqguide.com) publishes 10 recipes in its Fresh & crisp chapter—covering ssam lettuce and herb platters, scallion pajeori, cucumber and radish salads, and bright citrus slaws that cut grilled richness—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 10 recipes in its Fresh & crisp chapter—covering ssam lettuce and herb platters, scallion pajeori, cucumber and radish salads, and bright citrus slaws that cut grilled richness—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.
 
 ### Key facts
 
 - Chapter inventory: 10 complete published recipes in Chapter 04 with zero unpublished stubs ( Fresh & crisp Chapter ). (https://kbbqguide.com/collections/fresh/)
 - Full tabletop archive: Pair this chapter with all 80 recipes across six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry independence: Browser-local saved recipes and checklists with zero tracking scripts or affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Independence: Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Representative Fresh & crisp recipes compared

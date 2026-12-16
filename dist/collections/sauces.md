@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/sauces/"
 route: "/collections/sauces/"
 article_id: "kbbqguide-collection-sauces"
 last_updated: "2026-12-14"
-content_sha256: "15ce3a5dcd9449e014c09dc87a832bcdd89d439f81f9b98089bb989da3616a88"
+content_sha256: "e1c4547bea38e07e367d7d4f9ba5635c4a26b7b56e996aa1957a1841523e5991"
 description: "Make 5 Korean BBQ dipping sauces, including ssamjang, sesame-oil salt dip, cho-gochujang, and scallion-soy sauce. Find ingredients and methods."
 ---
 Chapter 05 / 5 recipes
@@ -37,13 +37,13 @@ Korean · Easy · Makes about 120 ml
 
 Chapter 05 Reference · Last updated: 2026-12-14 · 5 published Sauces & dips recipes
 
-KBBQGuide (kbbqguide.com) publishes 5 recipes in its Sauces & dips chapter—covering classic ssamjang, sesame-oil salt gireumjang, cho-gochujang, onion-soy-vinegar dip, and scallion-soy yangnyeom ganjang—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 5 recipes in its Sauces & dips chapter—covering classic ssamjang, sesame-oil salt gireumjang, cho-gochujang, onion-soy-vinegar dip, and scallion-soy yangnyeom ganjang—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.
 
 ### Key facts
 
 - Chapter inventory: 5 complete published recipes in Chapter 05 with zero unpublished stubs ( Sauces & dips Chapter ). (https://kbbqguide.com/collections/sauces/)
 - Full tabletop archive: Pair this chapter with all 80 recipes across six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry independence: Browser-local saved recipes and checklists with zero tracking scripts or affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Independence: Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Representative Sauces & dips recipes compared

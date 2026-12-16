@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/musaengchae-spicy-radish-salad/"
 route: "/recipes/musaengchae-spicy-radish-salad/"
 article_id: "recipe-musaengchae-spicy-radish-salad"
 last_updated: "2026-12-14"
-content_sha256: "5f8e4886ee16654c79b7d20cade650b8fb5412f4b3a41e968432b0bf296b0243"
+content_sha256: "ee8a614e0bb6188472160bd62483c3448455242ac0e8256b59077814cfc1dc8b"
 description: "Musaengchae Spicy Radish Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -78,7 +78,7 @@ Musaengchae Spicy Radish Salad on KBBQGuide (kbbqguide.com) is a heritage bancha
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

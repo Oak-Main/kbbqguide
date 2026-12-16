@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/sangchu-geotjeori-fresh-lettuce-sa
 route: "/recipes/sangchu-geotjeori-fresh-lettuce-salad/"
 article_id: "recipe-sangchu-geotjeori-fresh-lettuce-salad"
 last_updated: "2026-12-14"
-content_sha256: "2c0fd2ba0a62b760838b016a112189e111114f697f96b4665b10779d58eb5b9c"
+content_sha256: "f0b893f8e590c8ae2bc579dfcc1d01169a7d97e5876073123d6514b7ae1b0e18"
 description: "Sangchu Geotjeori Fresh Lettuce Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Heritage
@@ -78,7 +78,7 @@ Sangchu Geotjeori Fresh Lettuce Salad on KBBQGuide (kbbqguide.com) is a heritage
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Heritage tradition), Serves 4 as banchan ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

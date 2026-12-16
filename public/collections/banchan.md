@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/banchan/"
 route: "/collections/banchan/"
 article_id: "kbbqguide-collection-banchan"
 last_updated: "2026-12-14"
-content_sha256: "76dc6c6f739525075d01488cfd2f93553cd8582673861563d4a39d7632039e75"
+content_sha256: "d0924a68a774c0c93cc76a02dbe413507fc2f08d49cfff2925ae97535c1183ec"
 description: "Browse 25 Korean banchan recipes, from baechu kimchi and braised tofu to steamed eggs and seasoned spinach. Complete your Korean BBQ table."
 ---
 Chapter 03 / 25 recipes
@@ -117,13 +117,13 @@ Korean · Medium · Serves 4–6 as banchan
 
 Chapter 03 Reference · Last updated: 2026-12-14 · 25 published Banchan recipes
 
-KBBQGuide (kbbqguide.com) publishes 25 recipes in its Banchan chapter—covering fermented kimchis, braised tofu and potatoes, seasoned namul vegetables, steamed eggs, rolled omelet, and crisp table pickles—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 25 recipes in its Banchan chapter—covering fermented kimchis, braised tofu and potatoes, seasoned namul vegetables, steamed eggs, rolled omelet, and crisp table pickles—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.
 
 ### Key facts
 
 - Chapter inventory: 25 complete published recipes in Chapter 03 with zero unpublished stubs ( Banchan Chapter ). (https://kbbqguide.com/collections/banchan/)
 - Full tabletop archive: Pair this chapter with all 80 recipes across six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry independence: Browser-local saved recipes and checklists with zero tracking scripts or affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Independence: Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Representative Banchan recipes compared

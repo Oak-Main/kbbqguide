@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-bbq-restaurant-style-macaro
 route: "/recipes/korean-bbq-restaurant-style-macaroni-salad/"
 article_id: "recipe-korean-bbq-restaurant-style-macaroni-salad"
 last_updated: "2026-12-14"
-content_sha256: "b28f0f78b38cfdafd4d3f3011bb47967176a1a9ea6975b2194af42843e44f85d"
+content_sha256: "e45ed028e2b3b298597d1f9230d6015cff57277575c01f5762ec879a73633e84"
 description: "Every Korean barbecue restaurant that opened across America in the last forty years put a cold macaroni salad on the banchan tray, and every table ate it first."
 ---
 Banchan / Restaurant
@@ -83,7 +83,7 @@ Korean BBQ Restaurant-Style Macaroni Salad on KBBQGuide (kbbqguide.com) is a res
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Restaurant tradition), Serves 6–8 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/hobak-bokkeum-stir-fried-zucchini/
 route: "/recipes/hobak-bokkeum-stir-fried-zucchini/"
 article_id: "recipe-hobak-bokkeum-stir-fried-zucchini"
 last_updated: "2026-12-14"
-content_sha256: "a8d2dfd7babdf59d84a83823fb049bbad67bcef6b3cf7adf388792b277be02ce"
+content_sha256: "89042a3824fafa0fda2738339bdf66a204dfc9bea228447269aea556d0ffe2c3"
 description: "Hobak bokkeum is the banchan that proves the category's quiet point. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Hobak Bokkeum Stir-Fried Zucchini on KBBQGuide (kbbqguide.com) is a heritage ban
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

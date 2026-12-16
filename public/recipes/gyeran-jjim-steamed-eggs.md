@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gyeran-jjim-steamed-eggs/"
 route: "/recipes/gyeran-jjim-steamed-eggs/"
 article_id: "recipe-gyeran-jjim-steamed-eggs"
 last_updated: "2026-12-14"
-content_sha256: "56ca160a36117a122cff9faf3727b436d042f1c9f33facd336086f024e4edbad"
+content_sha256: "d0073b92520058ec33a20516a9f0baafe972c25d5d02cc546893f50c7dac012e"
 description: "Soft steamed eggs, served as a comforting companion to the Korean barbecue table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -80,7 +80,7 @@ Gyeran Jjim Steamed Eggs on KBBQGuide (kbbqguide.com) is a heritage banchan reci
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 2–3 (one pot) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 5 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 5 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

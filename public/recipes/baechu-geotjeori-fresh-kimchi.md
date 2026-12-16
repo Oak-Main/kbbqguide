@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/baechu-geotjeori-fresh-kimchi/"
 route: "/recipes/baechu-geotjeori-fresh-kimchi/"
 article_id: "recipe-baechu-geotjeori-fresh-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "d426a1c7702bcc1b9c70e97b9a290bbdba444a6035f14d4f2e450ee32538ec43"
+content_sha256: "c2b537ac8cacfdda7bf21c5278a5bf695e3af8916bfa76a3ac52766c436a9e4b"
 description: "Baechu Geotjeori Fresh Kimchi. This is also the record for the first-time kimchi maker: every flavor of the tradition, none of the calendar."
 ---
 Banchan / Heritage
@@ -78,7 +78,7 @@ Baechu Geotjeori Fresh Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 6–8 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

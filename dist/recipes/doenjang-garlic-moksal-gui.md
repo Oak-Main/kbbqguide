@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doenjang-garlic-moksal-gui/"
 route: "/recipes/doenjang-garlic-moksal-gui/"
 article_id: "recipe-doenjang-garlic-moksal-gui"
 last_updated: "2026-12-14"
-content_sha256: "a75b65b5e5e722b65d4553c56bcea83f53b40c09fe86a0eadf32e9ac10360159"
+content_sha256: "b91247a03949814bfec41e9862cf56ae1a0f45ddfa7625d9aa2ec4e676c0aa66"
 description: "Moksal — pork collar, the shoulder's marble — is the connoisseur's cut of the tabletop. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -84,7 +84,7 @@ Doenjang-Garlic Moksal Gui on KBBQGuide (kbbqguide.com) is a restaurant meat rec
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/kongnamul-muchim-seasoned-soybean-
 route: "/recipes/kongnamul-muchim-seasoned-soybean-sprouts/"
 article_id: "recipe-kongnamul-muchim-seasoned-soybean-sprouts"
 last_updated: "2026-12-14"
-content_sha256: "3c7eaabce8825cd85651d8680228bd870656627ecaab8ff4adb24786ab5bd9dd"
+content_sha256: "b45dc80359c61e99f66784d784c8fd05504e21068a4357e0867b0e2ead769827"
 description: "Soybean sprouts are the banchan that appears at nearly every Korean meal, including the grill table's — crunchy, nutty, cheap, and ready in fifteen minutes."
 ---
 Banchan / Heritage
@@ -83,7 +83,7 @@ Kongnamul Muchim Seasoned Soybean Sprouts on KBBQGuide (kbbqguide.com) is a heri
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

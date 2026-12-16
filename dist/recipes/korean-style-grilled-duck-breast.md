@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-style-grilled-duck-breast/"
 route: "/recipes/korean-style-grilled-duck-breast/"
 article_id: "recipe-korean-style-grilled-duck-breast"
 last_updated: "2026-12-14"
-content_sha256: "b012557a9d26764bae6b7a214ffdedfa44ddbd311d622687b7ad28de78787802"
+content_sha256: "72ae8a3839ab3ed4ba70c7680bb9f4992f8ebff51fe47700bef2c6b1670362f4"
 description: "Duck is the guest at this table, not a native — you will not find it on the old grill lists — but the Korean pantry fits it like it was invited."
 ---
 Meat / Contemporary
@@ -84,7 +84,7 @@ Korean-Style Grilled Duck Breast on KBBQGuide (kbbqguide.com) is a contemporary 
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Contemporary tradition), Serves 3–4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

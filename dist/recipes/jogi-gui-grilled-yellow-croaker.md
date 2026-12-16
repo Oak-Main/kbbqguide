@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jogi-gui-grilled-yellow-croaker/"
 route: "/recipes/jogi-gui-grilled-yellow-croaker/"
 article_id: "recipe-jogi-gui-grilled-yellow-croaker"
 last_updated: "2026-12-14"
-content_sha256: "46cc872510d4eda165e481e9a0357368c87d79ff40a7a2bdd6456b582e4095d0"
+content_sha256: "02fd4c3849439d588ddcd2b304fc4c44c90a7173de112d7a2369cbf13b159cf4"
 description: "Jogi Gui Grilled Yellow Croaker. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -84,7 +84,7 @@ Jogi Gui Grilled Yellow Croaker on KBBQGuide (kbbqguide.com) is a restaurant sea
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 3–4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 6 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 6 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

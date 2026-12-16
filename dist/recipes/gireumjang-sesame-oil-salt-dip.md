@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip/"
 route: "/recipes/gireumjang-sesame-oil-salt-dip/"
 article_id: "recipe-gireumjang-sesame-oil-salt-dip"
 last_updated: "2026-12-14"
-content_sha256: "412dfdc0a89c1cf18702d33a2ed2272c76fe494da2d506fb339b4ef410fd11e6"
+content_sha256: "673afe260eca335a644f86bb6cf4733fa1284e860f3c51b8c97ab5bbab027d99"
 description: "Gireumjang is three ingredients and a warning that it looks like nothing: toasted sesame oil, coarse salt, and black pepper."
 ---
 Sauces / Heritage
@@ -80,7 +80,7 @@ Gireumjang Sesame-Oil Salt Dip on KBBQGuide (kbbqguide.com) is a heritage sauces
 ### Key facts
 
 - Chapter & yield: Sauces & dips chapter (Heritage tradition), Makes about 80 ml (a table's bowl) ( Explore Sauces & dips ). (https://kbbqguide.com/collections/sauces/)
-- Browser-local checklist: 5 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 5 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

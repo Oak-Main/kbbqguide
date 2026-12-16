@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/pajeori-korean-scallion-salad/"
 route: "/recipes/pajeori-korean-scallion-salad/"
 article_id: "recipe-pajeori-korean-scallion-salad"
 last_updated: "2026-12-14"
-content_sha256: "53dc83b32edc4a211262f7274fe05685945283cf96dc7bd93666bf4914b10ba8"
+content_sha256: "190776afafa420b6136568fff9e310c7ed7030cf847226f3befe93466aeb82e4"
 description: "Fine strands of seasoned scallion bring a bright counterpoint to the richness of grilled meat. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Heritage
@@ -78,7 +78,7 @@ Pajeori Korean Scallion Salad on KBBQGuide (kbbqguide.com) is a heritage fresh r
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Heritage tradition), Serves 4 as the table's salad ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

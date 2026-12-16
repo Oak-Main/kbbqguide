@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochujang-grilled-shrimp/"
 route: "/recipes/gochujang-grilled-shrimp/"
 article_id: "recipe-gochujang-grilled-shrimp"
 last_updated: "2026-12-14"
-content_sha256: "4fdbb0e9ceee68773908e7d2e4d0606fb155e3da2cadab6d1a2804b27d7cc107"
+content_sha256: "8a97b9aa1df566d9bb742f37454d378de959a0d721599fa5d6e7ec8d04522a08"
 description: "A gochujang glaze gives grilled shrimp a sweet, savory, and gently fiery finish. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -82,7 +82,7 @@ Gochujang Grilled Shrimp on KBBQGuide (kbbqguide.com) is a contemporary seafood 
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Contemporary tradition), Serves 3–4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

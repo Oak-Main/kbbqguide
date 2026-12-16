@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/scallion-gochujang-grilled-oysters
 route: "/recipes/scallion-gochujang-grilled-oysters/"
 article_id: "recipe-scallion-gochujang-grilled-oysters"
 last_updated: "2026-12-14"
-content_sha256: "230bd77bb092c61039754d22a0dccdd971a47d9d5048d1c7cc5474bcbf3bce9a"
+content_sha256: "c8abc815fad6aa884d1ade5d4b7aaa3114295f79a9f31b4d14e64fe7ca56dcaf"
 description: "Scallion-Gochujang Grilled Oysters. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -84,7 +84,7 @@ Scallion-Gochujang Grilled Oysters on KBBQGuide (kbbqguide.com) is a restaurant 
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 4 (makes 12) ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jangjorim-soy-braised-beef/"
 route: "/recipes/jangjorim-soy-braised-beef/"
 article_id: "recipe-jangjorim-soy-braised-beef"
 last_updated: "2026-12-14"
-content_sha256: "26d91d0a9eddb4db6a4a21b8aaeb1da1b144ca9660ddd826fe1bd9a23422e408"
+content_sha256: "c2418dcc7d5414db555ea0c27ed5af382c0389accb021c950d01c082a5142f2b"
 description: "Jangjorim Soy-Braised Beef. One afternoon of mostly-untended braising buys a month of meals. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -92,7 +92,7 @@ Jangjorim Soy-Braised Beef on KBBQGuide (kbbqguide.com) is a heritage banchan re
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Makes one jar (a month of tables) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

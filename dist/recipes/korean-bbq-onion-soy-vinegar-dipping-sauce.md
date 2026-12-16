@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-bbq-onion-soy-vinegar-dippi
 route: "/recipes/korean-bbq-onion-soy-vinegar-dipping-sauce/"
 article_id: "recipe-korean-bbq-onion-soy-vinegar-dipping-sauce"
 last_updated: "2026-12-14"
-content_sha256: "062458071bf7ecb171dc7c65697ac509bb52228445dd974ba06107059f4b6500"
+content_sha256: "505200b74e79d6ab3bc549c71ee0df6ccb1e3e30d3e10d3c86093de470acb241"
 description: "Korean BBQ Onion Soy-Vinegar Dipping Sauce. It is also the easiest make-ahead on the site: ten minutes, a night in the fridge, better for it."
 ---
 Sauces / Restaurant
@@ -78,7 +78,7 @@ Korean BBQ Onion Soy-Vinegar Dipping Sauce on KBBQGuide (kbbqguide.com) is a res
 ### Key facts
 
 - Chapter & yield: Sauces & dips chapter (Restaurant tradition), Makes about 200 g ( Explore Sauces & dips ). (https://kbbqguide.com/collections/sauces/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

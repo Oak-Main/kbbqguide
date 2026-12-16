@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/soy-pear-dak-bulgogi/"
 route: "/recipes/soy-pear-dak-bulgogi/"
 article_id: "recipe-soy-pear-dak-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "726acfdd9d9801636cfe07b11f8be1c6ad8ed0d29f256f95444ef335e1ec188d"
+content_sha256: "f0a4bd1f5c521a9149a13195bb3b948c804844f15a3880771243962c1f39d366"
 description: "Dak bulgogi is chicken's seat at the bulgogi table: thigh slices in the soy-pear marinade, grilled fast and hot like every other bulgogi lane record."
 ---
 Meat / Restaurant
@@ -83,7 +83,7 @@ Soy-Pear Dak Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (K
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

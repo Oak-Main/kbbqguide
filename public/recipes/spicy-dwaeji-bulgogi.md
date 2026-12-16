@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-dwaeji-bulgogi/"
 route: "/recipes/spicy-dwaeji-bulgogi/"
 article_id: "recipe-spicy-dwaeji-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "9f8dd993acbebe99a0733040c02e8ce7cd81b77a0e77dcd2dc909a9bbb9a1a9c"
+content_sha256: "d3b64ec0fbd37e449eac35a94fe7e0757a88ed0fb045e9dea51ee7ed6ae3821d"
 description: "Dwaeji bulgogi is pork's answer to the bulgogi (#M01) idea, dressed in the yangnyeom lane's red paste."
 ---
 Meat / Restaurant
@@ -97,7 +97,7 @@ Spicy Dwaeji Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (K
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

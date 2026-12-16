@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/ojingeo-gui-spicy-grilled-squid/"
 route: "/recipes/ojingeo-gui-spicy-grilled-squid/"
 article_id: "recipe-ojingeo-gui-spicy-grilled-squid"
 last_updated: "2026-12-14"
-content_sha256: "e7eb76dbe92f2e7fe6672ab0abdcd05bf5a6ce46ec747569698ecf0c3b0881a0"
+content_sha256: "ecb452b538a932142259fce5e5bd629e0d03c2de501918a530f431f1065686b6"
 description: "Ojingeo gui is whole grilled squid, Korea's pojangmacha (street tent) and drinking-table classic."
 ---
 Seafood / Restaurant
@@ -99,7 +99,7 @@ Ojingeo Gui Spicy Grilled Squid on KBBQGuide (kbbqguide.com) is a restaurant sea
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

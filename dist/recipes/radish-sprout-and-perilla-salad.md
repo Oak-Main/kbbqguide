@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/radish-sprout-and-perilla-salad/"
 route: "/recipes/radish-sprout-and-perilla-salad/"
 article_id: "recipe-radish-sprout-and-perilla-salad"
 last_updated: "2026-12-14"
-content_sha256: "e5d8c0cb80a6d7dcf607dd06e7063a755433a8e8b35d68e73384fe426fdb185b"
+content_sha256: "6eb3679412fbbc91106e33e6a3ac3162f6c133ddcb3eab8b84e2204d134b9c84"
 description: "Radish sprouts (dorumuk in Korean) and shredded perilla make this fresh list's most Korean-tasting salad."
 ---
 Fresh / Heritage
@@ -78,7 +78,7 @@ Radish Sprout and Perilla Salad on KBBQGuide (kbbqguide.com) is a heritage fresh
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Heritage tradition), Serves 4 as banchan ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/dubu-jorim-braised-tofu/"
 route: "/recipes/dubu-jorim-braised-tofu/"
 article_id: "recipe-dubu-jorim-braised-tofu"
 last_updated: "2026-12-14"
-content_sha256: "4ad8975e2adfeaeacb04444f247a2a0e08b09d9e7423925719ac3c8c99e8d450"
+content_sha256: "6585378220ee5cdbad63361ee5bd38327634508e573db00f56ec23635c049709"
 description: "Dubu jorim takes the blandest protein on earth and makes it the bowl that disappears first from the vegetarian corner of the table."
 ---
 Banchan / Heritage
@@ -83,7 +83,7 @@ Dubu Jorim Braised Tofu on KBBQGuide (kbbqguide.com) is a heritage banchan recip
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

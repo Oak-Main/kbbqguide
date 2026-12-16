@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/contemporary-sesame-broccoli-and-b
 route: "/recipes/contemporary-sesame-broccoli-and-bell-pepper-salad/"
 article_id: "recipe-contemporary-sesame-broccoli-and-bell-pepper-salad"
 last_updated: "2026-12-14"
-content_sha256: "52a6bda3c5fe5bf09419dcb7ffbaf05e0f192dcf93c1c851e5448312da808b6d"
+content_sha256: "d712565ae27214080634d8a3fb82f318f36b12ea0d38f35b45a9fde7bcf6d4ad"
 description: "Contemporary Sesame Broccoli and Bell Pepper Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Contemporary
@@ -78,7 +78,7 @@ Contemporary Sesame Broccoli and Bell Pepper Salad on KBBQGuide (kbbqguide.com) 
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Contemporary tradition), Serves 4 as banchan ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

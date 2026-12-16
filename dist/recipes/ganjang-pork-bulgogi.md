@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/ganjang-pork-bulgogi/"
 route: "/recipes/ganjang-pork-bulgogi/"
 article_id: "recipe-ganjang-pork-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "87f37e559009f70d206db0b4f5445797f0a3b4ec84ef485b59e215ef300adc68"
+content_sha256: "33aaa272a3950c39935d4e65604f62853e684557b5ed7c3de600a6fe16ec37da"
 description: "The soy fork of pork bulgogi: same thin slices, same fast tabletop grill, no gochujang in sight."
 ---
 Meat / Restaurant
@@ -84,7 +84,7 @@ Ganjang Pork Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (K
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

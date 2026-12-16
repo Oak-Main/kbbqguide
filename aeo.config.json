@@ -6,7 +6,7 @@
   "origin": "https://kbbqguide.com",
   "dist_dir": "dist",
   "name": "KBBQGuide — Ember & Ink",
-  "description": "80 Korean BBQ recipes across six chapters by Oak and Main Developers LLC, with grilling order, USDA FSIS safe temperatures, and zero analytics or affiliate links.",
+  "description": "80 Korean BBQ recipes across six chapters by Oak and Main Developers LLC, with grilling order, USDA FSIS safe temperatures, and zero affiliate links.",
   "stale_blacklist": [
     "aggregateRating",
     "NutritionInformation",
@@ -61,7 +61,7 @@
       "path": "/",
       "file": "index.html",
       "title": "KBBQGuide — Korean Barbecue & 80 Recipes",
-      "description": "80 Korean BBQ recipes across 6 chapters with grilling sequence, USDA FSIS safe temperatures, and zero-telemetry privacy."
+      "description": "80 Korean BBQ recipes across 6 chapters with grilling sequence and USDA FSIS safe temperatures."
     },
     {
       "id": "recipes",
@@ -81,8 +81,8 @@
       "id": "about",
       "path": "/about/",
       "file": "about/index.html",
-      "title": "Our Approach & Zero-Telemetry Standards",
-      "description": "Oak and Main Developers LLC editorial methodology, four culinary traditions, AI imagery notice, and zero-telemetry policy."
+      "title": "Our Approach & Analytics Disclosure",
+      "description": "Oak and Main Developers LLC editorial methodology, four culinary traditions, AI imagery notice, and analytics disclosure."
     },
     {
       "id": "collection-grilled-meat",

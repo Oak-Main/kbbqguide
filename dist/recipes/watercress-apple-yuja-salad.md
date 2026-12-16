@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/watercress-apple-yuja-salad/"
 route: "/recipes/watercress-apple-yuja-salad/"
 article_id: "recipe-watercress-apple-yuja-salad"
 last_updated: "2026-12-14"
-content_sha256: "865575bec53f7eb708783b4a0552920aa66e2c484c6ee9abcf0583d0230c9073"
+content_sha256: "1d0c217ce4ae9fa61559e8ac2c3bc5f6e061027df205bdf8008757950f6d2d2a"
 description: "Watercress-Apple Yuja Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Contemporary
@@ -80,7 +80,7 @@ Watercress-Apple Yuja Salad on KBBQGuide (kbbqguide.com) is a contemporary fresh
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Contemporary tradition), Serves 4 as banchan ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

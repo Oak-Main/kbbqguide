@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/baechu-kimchi/"
 route: "/recipes/baechu-kimchi/"
 article_id: "recipe-baechu-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "36aea070856286c4300c8169abbf9127bd113bbf777ad298b180a81c2b72c3ca"
+content_sha256: "e7478f73306c9e65e02e808ca637a573ba2e094377a86375f65790c4cf2809b0"
 description: "The fermented napa cabbage that brings crunch, acidity, and depth to the Korean grill table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -98,7 +98,7 @@ Baechu Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan recipe (Korean 
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Makes 1 large jar (about 2 kg, a month's table) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

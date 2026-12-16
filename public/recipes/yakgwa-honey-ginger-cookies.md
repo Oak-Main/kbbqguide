@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/yakgwa-honey-ginger-cookies/"
 route: "/recipes/yakgwa-honey-ginger-cookies/"
 article_id: "recipe-yakgwa-honey-ginger-cookies"
 last_updated: "2026-12-14"
-content_sha256: "0e9f47f45d14fb08a6344ae3cd669e6fa83cf7c6d34b3daa37ff68782fe9b0b5"
+content_sha256: "cd7ea11d5b1051b576537c40f7691e80b739586968d0a9ad28243d3142832c64"
 description: "Yakgwa Honey-Ginger Cookies. The cookie that results keeps for weeks and tastes deeper on day three."
 ---
 Sweets / Heritage
@@ -96,7 +96,7 @@ Yakgwa Honey-Ginger Cookies on KBBQGuide (kbbqguide.com) is a heritage sweets re
 ### Key facts
 
 - Chapter & yield: Something sweet chapter (Heritage tradition), Makes about 24 cookies ( Explore Something sweet ). (https://kbbqguide.com/collections/desserts/)
-- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

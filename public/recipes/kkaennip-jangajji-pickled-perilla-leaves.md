@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/kkaennip-jangajji-pickled-perilla-
 route: "/recipes/kkaennip-jangajji-pickled-perilla-leaves/"
 article_id: "recipe-kkaennip-jangajji-pickled-perilla-leaves"
 last_updated: "2026-12-14"
-content_sha256: "d6b11e9858621750fc8a15772d57fcceecb9052f017491df8a6e05b5fcaabf70"
+content_sha256: "e484f98365ac2058acf269530d86157a1dd5b888187b0ec4b1a924a05e4b51df"
 description: "Perilla — the broad, jagged, anise-mint leaf that the Korean table treats as both vegetable and wrap — pickled leaf by leaf in a soy-sweet brine."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Kkaennip Jangajji Pickled Perilla Leaves on KBBQGuide (kbbqguide.com) is a herit
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Makes 1 jar (a month's table) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/mushroom-soy-beef-bulgogi/"
 route: "/recipes/mushroom-soy-beef-bulgogi/"
 article_id: "recipe-mushroom-soy-beef-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "5f1b5cdcd22aec4e60155357b351c765743db27dc909bb85fd1a6b45074c443d"
+content_sha256: "fde876493ff5111c77372735c6f4c6e441297ba759acf3db5d4b7ec23f11ad6e"
 description: "Mushroom-Soy Beef Bulgogi. Twenty minutes of that marinate does real work. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Contemporary
@@ -82,7 +82,7 @@ Mushroom-Soy Beef Bulgogi on KBBQGuide (kbbqguide.com) is a contemporary meat re
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Contemporary tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

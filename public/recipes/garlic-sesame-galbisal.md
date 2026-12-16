@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/garlic-sesame-galbisal/"
 route: "/recipes/garlic-sesame-galbisal/"
 article_id: "recipe-garlic-sesame-galbisal"
 last_updated: "2026-12-14"
-content_sha256: "3b2d2e2941c6632b65f6fca04c4d84bd51bff54f5cac3a01ed3b7d3086a4bc07"
+content_sha256: "44a30d0731b5aee9bc215d68b8912353144b554f7aa856ed6d3f2cbf98439f07"
 description: "Galbisal is the boneless strip off the rib — all of the galbi flavor, none of the bone, and it grills faster than its flanken cousin (#M03)."
 ---
 Meat / Restaurant
@@ -81,7 +81,7 @@ Garlic-Sesame Galbisal on KBBQGuide (kbbqguide.com) is a restaurant meat recipe 
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

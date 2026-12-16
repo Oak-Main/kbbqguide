@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/tomato-onion-sesame-salad/"
 route: "/recipes/tomato-onion-sesame-salad/"
 article_id: "recipe-tomato-onion-sesame-salad"
 last_updated: "2026-12-14"
-content_sha256: "8ff0a6d9a257399e6078b19bb37863070676a130791aa61c446609f8dc62a94f"
+content_sha256: "c6ccf9797878661b049a034665c5a6e3e8e2c009762bcd27962afd1cb8179110"
 description: "The simplest bowl on the fresh list: ripe tomato and sweet onion in a soy-sesame dressing, the garden's summer answer to the pickle plate."
 ---
 Fresh / Heritage
@@ -78,7 +78,7 @@ Tomato-Onion Sesame Salad on KBBQGuide (kbbqguide.com) is a heritage fresh recip
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Heritage tradition), Serves 4 as banchan ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

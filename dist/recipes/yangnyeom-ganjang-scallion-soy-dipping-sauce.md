@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/yangnyeom-ganjang-scallion-soy-dip
 route: "/recipes/yangnyeom-ganjang-scallion-soy-dipping-sauce/"
 article_id: "recipe-yangnyeom-ganjang-scallion-soy-dipping-sauce"
 last_updated: "2026-12-14"
-content_sha256: "0ce9d3e4eb292191687c6a9b8792a4e518b417efe1007f81bfab22d306d96381"
+content_sha256: "74e57b23d2a71b4df2b05fee789382a1d443a42a7ba5eebaebcf99354645b4c6"
 description: "Yangnyeom ganjang — seasoned soy — is the scallion-forward soy dip that the fast records run on."
 ---
 Sauces / Heritage
@@ -78,7 +78,7 @@ Yangnyeom Ganjang Scallion-Soy Dipping Sauce on KBBQGuide (kbbqguide.com) is a h
 ### Key facts
 
 - Chapter & yield: Sauces & dips chapter (Heritage tradition), Makes about 120 ml ( Explore Sauces & dips ). (https://kbbqguide.com/collections/sauces/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochugaru-yuja-cabbage-slaw/"
 route: "/recipes/gochugaru-yuja-cabbage-slaw/"
 article_id: "recipe-gochugaru-yuja-cabbage-slaw"
 last_updated: "2026-12-14"
-content_sha256: "788c18c96e45e58cb24c5936809fcd0a03494f4ad2df5f129d8d298f9710f0d6"
+content_sha256: "45d525fd4366afe2b38548829e7dcaffb144233d39c8d22e5589b15d5ec67450"
 description: "Gochugaru-Yuja Cabbage Slaw. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Contemporary
@@ -78,7 +78,7 @@ Gochugaru-Yuja Cabbage Slaw on KBBQGuide (kbbqguide.com) is a contemporary fresh
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Contemporary tradition), Serves 4–6 as the table's salad ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

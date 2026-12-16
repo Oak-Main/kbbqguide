@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/patbingsu-red-bean-shaved-ice/"
 route: "/recipes/patbingsu-red-bean-shaved-ice/"
 article_id: "recipe-patbingsu-red-bean-shaved-ice"
 last_updated: "2026-12-14"
-content_sha256: "1972c635166446c971337726d77056f4dd22c39400473dc1a60fbc1c40217a6d"
+content_sha256: "9206f8342082b4dc3daf2b9a7633b1900f7188bc3d859dfebd3aa87992bbaa8b"
 description: "Red-bean shaved ice for a cold, sweet finish to a meal around the fire. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sweets / Heritage
@@ -86,7 +86,7 @@ Patbingsu Red-Bean Shaved Ice on KBBQGuide (kbbqguide.com) is a heritage sweets 
 ### Key facts
 
 - Chapter & yield: Something sweet chapter (Heritage tradition), Serves 4 (one shared mountain) ( Explore Something sweet ). (https://kbbqguide.com/collections/desserts/)
-- Browser-local checklist: 6 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 6 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

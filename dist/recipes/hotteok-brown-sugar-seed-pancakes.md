@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/hotteok-brown-sugar-seed-pancakes/
 route: "/recipes/hotteok-brown-sugar-seed-pancakes/"
 article_id: "recipe-hotteok-brown-sugar-seed-pancakes"
 last_updated: "2026-12-14"
-content_sha256: "f4030b0897d6b4972ed1106d4ca3cebd2eb4b71ec014d87e028a9c27535661d1"
+content_sha256: "1de3ed86e4a4e85d34b372c1721465e26ad983a7071cfb0a484e98af92ea55c2"
 description: "Golden pancakes with a brown-sugar and seed filling. A warm finish after the last round from the grill."
 ---
 Sweets / Heritage
@@ -95,7 +95,7 @@ Hotteok Brown-Sugar Seed Pancakes on KBBQGuide (kbbqguide.com) is a heritage swe
 ### Key facts
 
 - Chapter & yield: Something sweet chapter (Heritage tradition), Makes 8 pancakes (serves 4) ( Explore Something sweet ). (https://kbbqguide.com/collections/desserts/)
-- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/seafood/"
 route: "/collections/seafood/"
 article_id: "kbbqguide-collection-seafood"
 last_updated: "2026-12-14"
-content_sha256: "c884d2610ff7551134b1e31e03b62b69b4a4e4e03a7526db2f2f788f6d8d1f61"
+content_sha256: "60dfe52c430aa953c0993fc3bf083a4f3ace374b95a334f5287b2b2069e4032a"
 description: "Explore 15 Korean BBQ seafood recipes, including grilled black cod, scallops, shrimp, squid, and clams. Find ingredients and step-by-step methods."
 ---
 Chapter 02 / 15 recipes
@@ -77,13 +77,13 @@ Korean · Medium · Serves 3–4
 
 Chapter 02 Reference · Last updated: 2026-12-14 · 15 published From the sea recipes
 
-KBBQGuide (kbbqguide.com) publishes 15 recipes in its From the sea chapter—covering whole grilled fish, doenjang- and gochujang-glazed fillets, shrimp, scallops, clams, mussels, squid, abalone, and baby octopus—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 15 recipes in its From the sea chapter—covering whole grilled fish, doenjang- and gochujang-glazed fillets, shrimp, scallops, clams, mussels, squid, abalone, and baby octopus—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.
 
 ### Key facts
 
 - Chapter inventory: 15 complete published recipes in Chapter 02 with zero unpublished stubs ( From the sea Chapter ). (https://kbbqguide.com/collections/seafood/)
 - Full tabletop archive: Pair this chapter with all 80 recipes across six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry independence: Browser-local saved recipes and checklists with zero tracking scripts or affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Independence: Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Representative From the sea recipes compared

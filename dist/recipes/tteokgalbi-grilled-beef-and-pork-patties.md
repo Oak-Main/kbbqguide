@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/tteokgalbi-grilled-beef-and-pork-p
 route: "/recipes/tteokgalbi-grilled-beef-and-pork-patties/"
 article_id: "recipe-tteokgalbi-grilled-beef-and-pork-patties"
 last_updated: "2026-12-14"
-content_sha256: "c2446f460eeddd884da9eb4a11f1440f2113980a3b8741c836b3345a22094926"
+content_sha256: "0d2962d8295ac7b76b87be139d9b5337e12d5d7bb0d2a01b6cbd5702d1fcd483"
 description: "Tteokgalbi is what happened when Korean cooks took the galbi flavor set and put it through the grinder."
 ---
 Meat / Restaurant
@@ -96,7 +96,7 @@ Tteokgalbi Grilled Beef-and-Pork Patties on KBBQGuide (kbbqguide.com) is a resta
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/"
 route: "/recipes/"
 article_id: "kbbqguide-recipes"
 last_updated: "2026-12-14"
-content_sha256: "869152d32df722f269db2ff8c5393b0d45a6ded0359d079a64163f0f2ce2bde9"
+content_sha256: "719a4e9b4a775855b3484ff86bb9387eaf8890109fb75e94af0f957fbf689b8d"
 description: "Browse all 80 Korean BBQ recipes by dish, ingredient, or tradition. Find grilled meats, seafood, Korean side dishes, dipping sauces, and desserts."
 ---
 80 recipes / Six chapters
@@ -337,13 +337,13 @@ Korean · Medium · Serves 4–6 as banchan
 
 Full Collection Reference · Last updated: 2026-12-14 · All 80 published KBBQGuide recipes across six chapters
 
-KBBQGuide (kbbqguide.com) indexes all 80 published Korean barbecue recipes in one browser-local, zero-telemetry catalog operated by Oak and Main Developers LLC. Cooks can filter across six chapters and four traditions—heritage, restaurant, diaspora, and contemporary—search by cut or ingredient, and save dishes locally without an account.
+KBBQGuide (kbbqguide.com) indexes all 80 published Korean barbecue recipes in one browser-local catalog operated by Oak and Main Developers LLC. Cooks can filter across six chapters and four traditions—heritage, restaurant, diaspora, and contemporary—search by cut or ingredient, and save dishes locally without an account.
 
 ### Key facts
 
 - Complete published count: 80 complete recipes and zero unpublished stubs ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
 - Six tabletop chapters: Meat & fire (20), From the sea (15), Banchan (25), Fresh & crisp (10), Sauces & dips (5), and Something sweet (5) ( Build Your Table ). (https://kbbqguide.com/the-table/)
-- Zero-telemetry privacy: Browser-local saved recipes and checklists with zero analytics scripts and zero affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Privacy: Browser-local saved recipes and checklists, zero affiliate links, and visit measurement by Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Six Korean barbecue chapters on KBBQGuide compared

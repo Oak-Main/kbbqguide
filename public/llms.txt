@@ -1,6 +1,6 @@
 # KBBQGuide — Ember & Ink
 
-> 80 Korean BBQ recipes across six chapters by Oak and Main Developers LLC, with grilling order, USDA FSIS safe temperatures, and zero analytics or affiliate links.
+> 80 Korean BBQ recipes across six chapters by Oak and Main Developers LLC, with grilling order, USDA FSIS safe temperatures, and zero affiliate links.
 
 ## Canonical Markdown Mirrors
 

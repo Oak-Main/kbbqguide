@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/neobiani-royal-style-grilled-beef/
 route: "/recipes/neobiani-royal-style-grilled-beef/"
 article_id: "recipe-neobiani-royal-style-grilled-beef"
 last_updated: "2026-12-14"
-content_sha256: "7fccea4e0b4d4d5d7a131f26d1e7069dc987bbc23896449f4be6692e79daaf3b"
+content_sha256: "86f7275d5d0cac98f6c726465a8d8ffdf0d19698e68843d554eac53af794cbdb"
 description: "Neobiani Royal-Style Grilled Beef. That is the lineage this record cooks. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Heritage
@@ -104,7 +104,7 @@ Neobiani Royal-Style Grilled Beef on KBBQGuide (kbbqguide.com) is a heritage mea
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Heritage tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 
