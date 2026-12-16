@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doenjang-glazed-grilled-black-cod/
 route: "/recipes/doenjang-glazed-grilled-black-cod/"
 article_id: "recipe-doenjang-glazed-grilled-black-cod"
 last_updated: "2026-12-14"
-content_sha256: "6206fd3c59e85b5e2aa6bbad13f6190f48584e8eced710998dfc3a041e58cbe1"
+content_sha256: "6d7d86a8d4467c1deca32da4450536eba9130b7afa1f680f1602d28089e08f3f"
 description: "Rich black cod and the savory depth of doenjang, brought together over the grill. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -99,7 +99,7 @@ Doenjang-Glazed Grilled Black Cod on KBBQGuide (kbbqguide.com) is a contemporary
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Contemporary tradition), Serves 4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

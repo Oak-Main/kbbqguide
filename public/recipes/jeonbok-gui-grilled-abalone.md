@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jeonbok-gui-grilled-abalone/"
 route: "/recipes/jeonbok-gui-grilled-abalone/"
 article_id: "recipe-jeonbok-gui-grilled-abalone"
 last_updated: "2026-12-14"
-content_sha256: "acaa723e9766b1592153657a958abdec793907695182dc379deceee5f2da014b"
+content_sha256: "cdb2bdc800b688a8480e023d55b2c270cd684a684bdab29bc3471b20dd3967fb"
 description: "Jeonbok Gui Grilled Abalone. The whole record is that window, plus the ceremony of serving eight shells, still sizzling, to a table that goes quiet."
 ---
 Seafood / Restaurant
@@ -84,7 +84,7 @@ Jeonbok Gui Grilled Abalone on KBBQGuide (kbbqguide.com) is a restaurant seafood
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 4 (makes 8) ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

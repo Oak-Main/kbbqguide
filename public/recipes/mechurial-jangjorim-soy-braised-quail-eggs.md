@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/mechurial-jangjorim-soy-braised-qu
 route: "/recipes/mechurial-jangjorim-soy-braised-quail-eggs/"
 article_id: "recipe-mechurial-jangjorim-soy-braised-quail-eggs"
 last_updated: "2026-12-14"
-content_sha256: "ea84c6b19db713145c6238a6c4de4d464329d6bf0268b67af41fce422768a1ea"
+content_sha256: "7c77ecc71362582a5bf710d07ae3c8fbd726d22f8f8f4a41e45990a547e16f42"
 description: "Mechurial Jangjorim Soy-Braised Quail Eggs. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Mechurial Jangjorim Soy-Braised Quail Eggs on KBBQGuide (kbbqguide.com) is a her
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan (makes about 24 eggs) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

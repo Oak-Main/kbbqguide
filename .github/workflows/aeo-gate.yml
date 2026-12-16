@@ -54,7 +54,7 @@ jobs:
       - name: Run Master AEO DOM build linter (all 90 published culinary pages)
         run: python3 scripts/aeo_build_linter.py --config aeo.config.json --build-dir dist --mode master
 
-      - name: Verify full corpus guardrails, zero-telemetry privacy, public mirror sync, and KV entries
+      - name: Verify full corpus guardrails, analytics disclosure, public mirror sync, and KV entries
         run: |
           python3 - <<'PY'
           import json
@@ -65,7 +65,9 @@ jobs:
           import aeo_build_linter as linter
 
           legal_cfg = json.loads(Path("legal/legal.config.json").read_text(encoding="utf-8"))
-          assert legal_cfg.get("analytics") == [], f"Expected zero analytics in legal.config.json, got {legal_cfg.get('analytics')}"
+          # The zone runs Google Analytics 4 (Zaraz) and Cloudflare Web Analytics, so the policy must name both (SU-13 / B9a, Dec 16 2026).
+          names = " ".join(legal_cfg.get("analytics") or [])
+          assert "Google Analytics 4" in names and "Cloudflare Web Analytics" in names, f"legal.config.json must name the analytics that run, got {legal_cfg.get('analytics')}"
           assert legal_cfg.get("amazon") is False, f"Expected amazon=false in legal.config.json, got {legal_cfg.get('amazon')}"
 
           cfg = json.loads(Path("aeo.config.json").read_text(encoding="utf-8"))
@@ -73,7 +75,7 @@ jobs:
           dist = Path("dist").resolve()
           pub = Path("public").resolve()
 
-          # Check all 93 indexable HTML pages for zero telemetry, zero affiliate tags, zero fabricated ratings/nutrition
+          # Check all 93 indexable HTML pages for no inline gtag, zero affiliate tags, zero fabricated ratings/nutrition
           all_html = [
               p for p in sorted(dist.rglob("*.html"))
               if p.name not in {"404.html", "500.html"}

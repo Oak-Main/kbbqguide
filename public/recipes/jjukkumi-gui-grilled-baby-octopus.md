@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jjukkumi-gui-grilled-baby-octopus/
 route: "/recipes/jjukkumi-gui-grilled-baby-octopus/"
 article_id: "recipe-jjukkumi-gui-grilled-baby-octopus"
 last_updated: "2026-12-14"
-content_sha256: "d54660f7316311a0f5336d111d597ce3419fc881af0950b60e374e170f6ede85"
+content_sha256: "1e835e3cbd826117f0f57878a6d0e0c17ac38b0655908d519c0751932470b000"
 description: "Jjukkumi are baby octopus the length of a hand, and their grill record is the drinking table's favorite version of the octopus idea."
 ---
 Seafood / Restaurant
@@ -101,7 +101,7 @@ Jjukkumi Gui Grilled Baby Octopus on KBBQGuide (kbbqguide.com) is a restaurant s
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 3–4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 14 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

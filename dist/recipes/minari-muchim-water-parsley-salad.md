@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/minari-muchim-water-parsley-salad/
 route: "/recipes/minari-muchim-water-parsley-salad/"
 article_id: "recipe-minari-muchim-water-parsley-salad"
 last_updated: "2026-12-14"
-content_sha256: "e19d578de0027e68d3c960647cab5713e7d309ddff99296f3703527576d1d6cb"
+content_sha256: "db74adc3f66247d6f9c1955b9dd4f746d12238814206f9ef2807232b58b888d6"
 description: "Minari — water parsley, Korean watercress's sharper cousin — is the green that arrived with spring floods and got its own seat at the table."
 ---
 Fresh / Heritage
@@ -81,7 +81,7 @@ Minari Muchim Water Parsley Salad on KBBQGuide (kbbqguide.com) is a heritage fre
 ### Key facts
 
 - Chapter & yield: Fresh & crisp chapter (Heritage tradition), Serves 4 as banchan ( Explore Fresh & crisp ). (https://kbbqguide.com/collections/fresh/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

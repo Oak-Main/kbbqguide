@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/oi-sobagi-cucumber-kimchi/"
 route: "/recipes/oi-sobagi-cucumber-kimchi/"
 article_id: "recipe-oi-sobagi-cucumber-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "1dc5cc1effbac2e388ef05f69ad37638088c137ebacf931af4b4e30a7cbf838c"
+content_sha256: "28a795735c11de90f0000acc963d16ab5d03e53a2105bfa1b4b2db19545d844b"
 description: "Oi sobagi is the kimchi of one afternoon: cucumbers stuffed with the kimchi paste, ready by dinner and gone by the weekend."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Oi Sobagi Cucumber Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan rec
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Makes about 800 g (a small jar, eaten within the week) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/oi-muchim-spicy-cucumber-banchan/"
 route: "/recipes/oi-muchim-spicy-cucumber-banchan/"
 article_id: "recipe-oi-muchim-spicy-cucumber-banchan"
 last_updated: "2026-12-14"
-content_sha256: "ec16e8cf40039f76203336858ed80d303b0756c98b7354940c4fb3d892a482c3"
+content_sha256: "49613cb07dc230e218d3223b2031e6d54e88da06b0a2f2f904edc9db7907e679"
 description: "Oi Muchim Spicy Cucumber Banchan. No ferment, no cook, one law: salt first, dress second. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -78,7 +78,7 @@ Oi Muchim Spicy Cucumber Banchan on KBBQGuide (kbbqguide.com) is a heritage banc
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

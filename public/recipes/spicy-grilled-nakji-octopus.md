@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-grilled-nakji-octopus/"
 route: "/recipes/spicy-grilled-nakji-octopus/"
 article_id: "recipe-spicy-grilled-nakji-octopus"
 last_updated: "2026-12-14"
-content_sha256: "9941b6a8387ff1b5fe6a77fd9eb3ae36de785f72d6bfc42fa529a13c92b46df8"
+content_sha256: "9096ee3d76a68f41ef277b32c133488f6ab50e841f5b516d23364653faab0df9"
 description: "Spicy Grilled Nakji Octopus. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -84,7 +84,7 @@ Spicy Grilled Nakji Octopus on KBBQGuide (kbbqguide.com) is a restaurant seafood
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 3–4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

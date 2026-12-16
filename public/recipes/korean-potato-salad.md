@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-potato-salad/"
 route: "/recipes/korean-potato-salad/"
 article_id: "recipe-korean-potato-salad"
 last_updated: "2026-12-14"
-content_sha256: "3916b7722377e4e580760622ea65023aacdecdeb80da4a505fa1aa313f84d435"
+content_sha256: "cf275d53982f5bca03b589c9e54fbe88c7f591dd324daaf76f4e86564e9b05fe"
 description: "Korean potato salad is what happened when Western salad met the Korean banchan table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Contemporary
@@ -82,7 +82,7 @@ Korean Potato Salad on KBBQGuide (kbbqguide.com) is a contemporary banchan recip
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Contemporary tradition), Serves 6–8 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

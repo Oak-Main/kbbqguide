@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gyeran-mari-rolled-omelet/"
 route: "/recipes/gyeran-mari-rolled-omelet/"
 article_id: "recipe-gyeran-mari-rolled-omelet"
 last_updated: "2026-12-14"
-content_sha256: "e99fc5440172618481887b014bbf79bfdd22cd6bc5addedaf72bc11efffc4ddf"
+content_sha256: "0ff2c25d11c68543b3ea90925adbcda9c6d0bf12eef57fa15fbed9d2e84d2381"
 description: "Gyeran mari — the Korean rolled omelet — is one of those dishes whose whole difficulty hides in one repeated motion."
 ---
 Banchan / Heritage
@@ -93,7 +93,7 @@ Gyeran Mari Rolled Omelet on KBBQGuide (kbbqguide.com) is a heritage banchan rec
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4 (makes 1 roll) ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

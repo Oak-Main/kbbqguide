@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/soy-garlic-grilled-shrimp/"
 route: "/recipes/soy-garlic-grilled-shrimp/"
 article_id: "recipe-soy-garlic-grilled-shrimp"
 last_updated: "2026-12-14"
-content_sha256: "2ebb73a9496dfc473896c198946dc41f4497642f350734c8dd0a6d821bb6a355"
+content_sha256: "bfb8dbe55df6b8d3fbcdf91a4a17cd1622bfc20c6683015261e182e971e1e1d2"
 description: "The other grilled shrimp: no glaze, no heat, soy and garlic and sesame doing exactly what they do to good beef in the galbisal record (#M05)."
 ---
 Seafood / Restaurant
@@ -84,7 +84,7 @@ Soy-Garlic Grilled Shrimp on KBBQGuide (kbbqguide.com) is a restaurant seafood r
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 3–4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

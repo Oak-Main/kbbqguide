@@ -29,7 +29,7 @@ export const EXTRA_HOME_FAQ_ITEMS = [
   },
   {
     question: 'Does KBBQGuide use analytics tracking, affiliate links, or star ratings?',
-    answer: 'No. KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, declares zero analytics tools and zero affiliate links in its legal configuration, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.'
+    answer: 'KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, measures visits with two analytics tools, Google Analytics 4 and Cloudflare Web Analytics, named in its privacy policy. It has zero affiliate links, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.'
   }
 ];
 
@@ -41,8 +41,8 @@ export const ABOUT_FAQ_ITEMS = [
     answer: 'KBBQGuide (kbbqguide.com) is operated by Oak and Main Developers LLC. All 80 published recipes are organized across six chapters—Meat & fire (20), From the sea (15), Banchan (25), Fresh & crisp (10), Sauces & dips (5), and Something sweet (5)—and labeled transparently as heritage, restaurant, diaspora, or contemporary.'
   },
   {
-    question: 'Does KBBQGuide collect telemetry, embed affiliate links, or publish guessed nutrition?',
-    answer: 'No. KBBQGuide runs with zero analytics scripts, zero affiliate links, zero fabricated star ratings, and zero unverified nutrition estimates. Saved dishes and checked ingredients remain locally in your browser without requiring an account.'
+    question: 'Does KBBQGuide use analytics, embed affiliate links, or publish guessed nutrition?',
+    answer: 'KBBQGuide measures visits with Google Analytics 4 and Cloudflare Web Analytics only, and runs with zero affiliate links, zero fabricated star ratings, and zero unverified nutrition estimates. Saved dishes and checked ingredients remain locally in your browser without requiring an account.'
   }
 ];
 
@@ -53,12 +53,12 @@ export function renderHomeAeoBand(recipes) {
 
   return `<header class="aeo-header wrap">
     <p class="eyebrow">KBBQGuide Reference · Last updated: ${AEO_LAST_UPDATED} · 80 preserved Korean BBQ recipes, grilling sequence, and USDA FSIS cooking temperatures</p>
-    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) publishes ${recipes.length} Korean barbecue recipes across six chapters—grilled meat (20), seafood (15), banchan (25), fresh salads and ssam (10), sauces (5), and desserts (5)—operated by Oak and Main Developers LLC. Every dish preserves ingredient checklists, step-by-step grilling methods, and troubleshooting tables with zero analytics tracking, zero affiliate links, and zero fabricated star ratings.</p>
+    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) publishes ${recipes.length} Korean barbecue recipes across six chapters—grilled meat (20), seafood (15), banchan (25), fresh salads and ssam (10), sauces (5), and desserts (5)—operated by Oak and Main Developers LLC. Every dish preserves ingredient checklists, step-by-step grilling methods, and troubleshooting tables with zero affiliate links and zero fabricated star ratings; visits are measured with Google Analytics 4 and Cloudflare Web Analytics.</p>
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
         <li><strong>Published recipe archive:</strong> ${recipes.length} complete recipes across six chapters and four culinary traditions (<a href="https://kbbqguide.com/recipes/">All 80 KBBQGuide Recipes</a>).</li>
         <li><strong>Korean tabletop grill scope:</strong> Sequences unmarinated chadolbaegi and samgyeopsal before sugar-marinated galbi and bulgogi alongside banchan and ssam (<a href="https://kbbqguide.com/the-table/">Build Your Korean BBQ Table</a>).</li>
-        <li><strong>Zero-telemetry &amp; zero-affiliate independence:</strong> Operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and browser-local storage (<a href="https://kbbqguide.com/about/">Our Approach &amp; Disclosures</a>).</li>
+        <li><strong>Zero-affiliate independence:</strong> Operated by Oak and Main Developers LLC with zero affiliate links, browser-local storage, and visit measurement by Google Analytics 4 and Cloudflare Web Analytics only (<a href="https://kbbqguide.com/about/">Our Approach &amp; Disclosures</a>).</li>
         <li><strong>USDA FSIS safe temperatures:</strong> Verify 145°F (63°C) + 3-minute rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish (<a href="${USDA_FSIS_URL}">USDA FSIS Safe Minimum Internal Temperature Chart</a>).</li>
       </ul>
     </aside>
@@ -126,7 +126,7 @@ export function renderHomeAeoBand(recipes) {
   </section>
   <section id="when-to-use-kbbqguide" class="aeo-section wrap">
     <h2>When to use KBBQGuide</h2>
-    <p>Use KBBQGuide (kbbqguide.com) if you want 80 complete Korean barbecue, seafood, banchan, salad, sauce, and dessert recipes with clear chapter navigation, four-course table planning, browser-local ingredient checklists, zero analytics tracking, zero affiliate links, and zero fabricated ratings. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if you cook for guests with food allergies, celiac disease, or raw-protein safety requirements.</p>
+    <p>Use KBBQGuide (kbbqguide.com) if you want 80 complete Korean barbecue, seafood, banchan, salad, sauce, and dessert recipes with clear chapter navigation, four-course table planning, browser-local ingredient checklists, zero affiliate links, and zero fabricated ratings. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if you cook for guests with food allergies, celiac disease, or raw-protein safety requirements.</p>
   </section>
   <section id="kbbqguide-faq" class="aeo-section wrap">
     <h2>Korean BBQ grilling order, safety, and privacy FAQ</h2>
@@ -148,12 +148,12 @@ export function renderRecipesCollectionAeoBand(recipes, categories) {
 
   return `<header class="aeo-header wrap">
     <p class="eyebrow">Full Collection Reference · Last updated: ${AEO_LAST_UPDATED} · All ${recipes.length} published KBBQGuide recipes across six chapters</p>
-    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) indexes all ${recipes.length} published Korean barbecue recipes in one browser-local, zero-telemetry catalog operated by Oak and Main Developers LLC. Cooks can filter across six chapters and four traditions—heritage, restaurant, diaspora, and contemporary—search by cut or ingredient, and save dishes locally without an account.</p>
+    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) indexes all ${recipes.length} published Korean barbecue recipes in one browser-local catalog operated by Oak and Main Developers LLC. Cooks can filter across six chapters and four traditions—heritage, restaurant, diaspora, and contemporary—search by cut or ingredient, and save dishes locally without an account.</p>
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
         <li><strong>Complete published count:</strong> ${recipes.length} complete recipes and zero unpublished stubs (<a href="https://kbbqguide.com/recipes/">All 80 KBBQGuide Recipes</a>).</li>
         <li><strong>Six tabletop chapters:</strong> Meat &amp; fire (${count('grilled-meat')}), From the sea (${count('seafood')}), Banchan (${count('banchan')}), Fresh &amp; crisp (${count('fresh')}), Sauces &amp; dips (${count('sauces')}), and Something sweet (${count('desserts')}) (<a href="https://kbbqguide.com/the-table/">Build Your Table</a>).</li>
-        <li><strong>Zero-telemetry privacy:</strong> Browser-local saved recipes and checklists with zero analytics scripts and zero affiliate links (<a href="https://kbbqguide.com/about/">Our Approach</a>).</li>
+        <li><strong>Privacy:</strong> Browser-local saved recipes and checklists, zero affiliate links, and visit measurement by Google Analytics 4 and Cloudflare Web Analytics only (<a href="https://kbbqguide.com/about/">Our Approach</a>).</li>
         <li><strong>USDA FSIS safe temperatures:</strong> Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish (<a href="${USDA_FSIS_URL}">USDA FSIS Safe Temperature Chart</a>).</li>
       </ul>
     </aside>
@@ -200,12 +200,12 @@ export function renderCategoryCollectionAeoBand(c, list) {
 
   return `<header class="aeo-header wrap">
     <p class="eyebrow">Chapter ${esc(c.num)} Reference · Last updated: ${AEO_LAST_UPDATED} · ${list.length} published ${esc(c.name)} recipes</p>
-    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) publishes ${list.length} recipes in its ${esc(c.name)} chapter—covering ${esc(chapterFocus)}—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.</p>
+    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) publishes ${list.length} recipes in its ${esc(c.name)} chapter—covering ${esc(chapterFocus)}—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.</p>
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
         <li><strong>Chapter inventory:</strong> ${list.length} complete published recipes in Chapter ${esc(c.num)} with zero unpublished stubs (<a href="https://kbbqguide.com/collections/${esc(c.id)}/">${esc(c.name)} Chapter</a>).</li>
         <li><strong>Full tabletop archive:</strong> Pair this chapter with all 80 recipes across six chapters (<a href="https://kbbqguide.com/recipes/">All 80 KBBQGuide Recipes</a>).</li>
-        <li><strong>Zero-telemetry independence:</strong> Browser-local saved recipes and checklists with zero tracking scripts or affiliate links (<a href="https://kbbqguide.com/about/">Our Approach</a>).</li>
+        <li><strong>Independence:</strong> Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only (<a href="https://kbbqguide.com/about/">Our Approach</a>).</li>
         <li><strong>USDA FSIS safe temperatures:</strong> Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish (<a href="${USDA_FSIS_URL}">USDA FSIS Temperature Chart</a>).</li>
       </ul>
     </aside>
@@ -247,12 +247,12 @@ export function renderTableAeoBand(recipes, tableSteps) {
 
   return `<header class="aeo-header wrap">
     <p class="eyebrow">Table Builder Reference · Last updated: ${AEO_LAST_UPDATED} · Four-part Korean BBQ menu architecture across ${recipes.length} recipes</p>
-    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) structures Korean barbecue as a four-part shared table—grilled centerpiece, contrasting banchan, ssam leaves and dipping sauces, and a sweet finish—drawing from ${recipes.length} published recipes operated by Oak and Main Developers LLC with browser-local saving, zero analytics tracking, and zero affiliate links.</p>
+    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) structures Korean barbecue as a four-part shared table—grilled centerpiece, contrasting banchan, ssam leaves and dipping sauces, and a sweet finish—drawing from ${recipes.length} published recipes operated by Oak and Main Developers LLC with browser-local saving and zero affiliate links.</p>
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
         <li><strong>Four-part menu structure:</strong> ${tableSteps.length} curated courses featuring 12 one-click saveable starter dishes (<a href="https://kbbqguide.com/the-table/">KBBQGuide Table Builder</a>).</li>
         <li><strong>Full 80-recipe archive:</strong> Swap any course with dishes from all six chapters (<a href="https://kbbqguide.com/recipes/">All 80 KBBQGuide Recipes</a>).</li>
-        <li><strong>Zero-telemetry local saves:</strong> Your saved table stays strictly inside browser localStorage with zero accounts or tracking (<a href="https://kbbqguide.com/about/">Our Approach</a>).</li>
+        <li><strong>Local saves:</strong> Your saved table stays strictly inside browser localStorage with zero accounts (<a href="https://kbbqguide.com/about/">Our Approach</a>).</li>
         <li><strong>USDA FSIS safe temperatures:</strong> Grill whole beef/pork/lamb to 145°F (63°C) + 3-min rest, ground patties to 160°F (71°C), poultry to 165°F (74°C), and finfish to 145°F (63°C) (<a href="${USDA_FSIS_URL}">USDA FSIS Temperature Chart</a>).</li>
       </ul>
     </aside>
@@ -288,23 +288,23 @@ export function renderAboutAeoBand(recipes) {
   ).join('');
 
   return `<header class="aeo-header wrap">
-    <p class="eyebrow">Editorial Methodology &amp; Privacy · Last updated: ${AEO_LAST_UPDATED} · Publisher identity, zero-telemetry posture, and food-safety standards</p>
-    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) is an ${recipes.length}-recipe static Korean barbecue archive operated by Oak and Main Developers LLC. The site preserves original recipe text with automated hash verification, discloses AI-generated dish imagery candidly, declares zero analytics and zero affiliate links, and avoids fabricated star ratings or unverified nutrition claims.</p>
+    <p class="eyebrow">Editorial Methodology &amp; Privacy · Last updated: ${AEO_LAST_UPDATED} · Publisher identity, analytics disclosure, and food-safety standards</p>
+    <p class="aeo-bluf">KBBQGuide (kbbqguide.com) is an ${recipes.length}-recipe static Korean barbecue archive operated by Oak and Main Developers LLC. The site preserves original recipe text with automated hash verification, discloses AI-generated dish imagery candidly, names its two analytics tools (Google Analytics 4 and Cloudflare Web Analytics), declares zero affiliate links, and avoids fabricated star ratings or unverified nutrition claims.</p>
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
         <li><strong>Publisher identity:</strong> Operated by Oak and Main Developers LLC with privacy and contact disclosures published directly (<a href="https://kbbqguide.com/privacy/">Privacy Policy</a>).</li>
-        <li><strong>Zero-telemetry &amp; zero-affiliate posture:</strong> Legal configuration declares zero analytics tools and zero affiliate links under 16 CFR Part 255 (<a href="${FTC_ENDORSEMENT_URL}">FTC 16 CFR Part 255</a>).</li>
+        <li><strong>Analytics &amp; zero-affiliate posture:</strong> Legal configuration names Google Analytics 4 and Cloudflare Web Analytics as the only analytics tools and declares zero affiliate links under 16 CFR Part 255 (<a href="${FTC_ENDORSEMENT_URL}">FTC 16 CFR Part 255</a>).</li>
         <li><strong>USDA FSIS safety overlays:</strong> Build-time safety checks enforce 165°F (74°C) poultry (including duck), 160°F (71°C) ground patties, and 145°F (63°C) finfish and whole cuts (<a href="${USDA_FSIS_URL}">USDA FSIS Safe Temperature Chart</a>).</li>
         <li><strong>Allergen transparency:</strong> Packaged Korean soy sauces, gochujang, doenjang, sesame oils, and salted seafood vary across major FDA allergens (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>).</li>
       </ul>
     </aside>
   </header>
   <section id="editorial-methodology-and-privacy-posture" class="aeo-section wrap">
-    <h2>Editorial standards, data integrity, and zero-telemetry posture</h2>
-    <p>KBBQGuide (kbbqguide.com) separates presentation templates from its archived ${recipes.length}-recipe collection so every build verifies SHA-256 source integrity, exact ingredient counts, and guarded USDA FSIS food-safety overlays. Rather than inventing star ratings, unverified calorie estimates, or hidden tracking pixels, the publication documents its four culinary traditions, AI imagery disclosure, and strict zero-telemetry architecture openly.</p>
+    <h2>Editorial standards, data integrity, and analytics disclosure</h2>
+    <p>KBBQGuide (kbbqguide.com) separates presentation templates from its archived ${recipes.length}-recipe collection so every build verifies SHA-256 source integrity, exact ingredient counts, and guarded USDA FSIS food-safety overlays. Rather than inventing star ratings, unverified calorie estimates, the publication documents its four culinary traditions, AI imagery disclosure, and its two analytics tools (Google Analytics 4 and Cloudflare Web Analytics) openly.</p>
     <div class="aeo-table-wrap">
       <table class="aeo-table">
-        <caption>KBBQGuide editorial integrity, culinary labeling, imagery disclosure, and zero-telemetry verification policies</caption>
+        <caption>KBBQGuide editorial integrity, culinary labeling, imagery disclosure, and analytics disclosure policies</caption>
         <thead>
           <tr>
             <th scope="col">Standard</th>
@@ -330,8 +330,8 @@ export function renderAboutAeoBand(recipes) {
           </tr>
           <tr>
             <td>Privacy &amp; monetization</td>
-            <td>Zero analytics scripts, zero affiliate links, zero accounts; saved dishes stay in localStorage</td>
-            <td>Legal config check and static HTML/JS zero-telemetry lint</td>
+            <td>Google Analytics 4 and Cloudflare Web Analytics only; zero affiliate links, zero accounts; saved dishes stay in localStorage</td>
+            <td>Legal config check and static HTML/JS affiliate and UTM lint</td>
           </tr>
         </tbody>
       </table>
@@ -359,7 +359,7 @@ export function renderRecipeAeoBand(r, c, deck, ingredientCount) {
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
         <li><strong>Chapter &amp; yield:</strong> ${esc(c.name)} chapter (${esc(cap(r.stream))} tradition), ${esc(r.schema.recipeYield)} (<a href="https://kbbqguide.com/collections/${esc(c.id)}/">Explore ${esc(c.name)}</a>).</li>
-        <li><strong>Browser-local checklist:</strong> ${ingredientCount} measured ingredient entries saved strictly in local browser storage with zero analytics (<a href="#rpc-card">Jump to Recipe Card</a>).</li>
+        <li><strong>Browser-local checklist:</strong> ${ingredientCount} measured ingredient entries saved strictly in local browser storage (<a href="#rpc-card">Jump to Recipe Card</a>).</li>
         <li><strong>USDA FSIS safe temperatures:</strong> Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish (<a href="${USDA_FSIS_URL}">USDA FSIS Safe Temperature Chart</a>).</li>
         <li><strong>Sauce &amp; marinade allergens:</strong> Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>).</li>
       </ul>

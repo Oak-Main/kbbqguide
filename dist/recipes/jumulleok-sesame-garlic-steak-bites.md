@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jumulleok-sesame-garlic-steak-bite
 route: "/recipes/jumulleok-sesame-garlic-steak-bites/"
 article_id: "recipe-jumulleok-sesame-garlic-steak-bites"
 last_updated: "2026-12-14"
-content_sha256: "082b9fa6fbfec984ee82faf83d92b6e06e87790c010472f6adec6ced1fcbeb4b"
+content_sha256: "ddf406855b07ca4cebb9488e872fe99a5399838fb8d911509e33a21370c79aa3"
 description: "Jumulleok means \"hand-mixed\" — cubed steak tossed in seasoning minutes before it hits the fire, not hours."
 ---
 Meat / Restaurant
@@ -84,7 +84,7 @@ Jumulleok Sesame-Garlic Steak Bites on KBBQGuide (kbbqguide.com) is a restaurant
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 3–4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

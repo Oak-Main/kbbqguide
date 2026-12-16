@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gamja-jorim-soy-braised-potatoes/"
 route: "/recipes/gamja-jorim-soy-braised-potatoes/"
 article_id: "recipe-gamja-jorim-soy-braised-potatoes"
 last_updated: "2026-12-14"
-content_sha256: "011a514516bb25d8766f3f9d36d43f7f0c8f610ab3c86ea653f4a49522959492"
+content_sha256: "71bd7c899cd07cf79c1c72cc58261612358fe82e0864dd4c9c25254a11c0b249"
 description: "Gamja jorim is the banchan that converts potato people on first bite. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -81,7 +81,7 @@ Gamja Jorim Soy-Braised Potatoes on KBBQGuide (kbbqguide.com) is a heritage banc
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

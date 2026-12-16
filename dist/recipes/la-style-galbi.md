@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/la-style-galbi/"
 route: "/recipes/la-style-galbi/"
 article_id: "recipe-la-style-galbi"
 last_updated: "2026-12-14"
-content_sha256: "1ab2dfd018c8dcfbf916d27bee5bfe6379b725dd9cd77d9297713a0ff8d97302"
+content_sha256: "3a1f3bf52c9f6705acb05ae37ebfddbd002b3ecbc2bda688a1643e110820b07e"
 description: "Flanken-cut short ribs, a soy-pear marinade, and the lacquered edges that bring everyone to the grill."
 ---
 Meat / Diaspora
@@ -95,7 +95,7 @@ LA-Style Galbi on KBBQGuide (kbbqguide.com) is a diaspora meat recipe (Korean-Am
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Diaspora tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

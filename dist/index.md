@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/"
 route: "/"
 article_id: "kbbqguide-home"
 last_updated: "2026-12-14"
-content_sha256: "7efcbe09c2994281083bf45505b166dec7b9b744dc6f68b15286712c252952cb"
+content_sha256: "3336b9f5cb4f84395a047bb00fabaf21ba706c1ee4b2bef602a8c5dada76b9a1"
 description: "KBBQ is Korean barbecue: grilled meat, seafood, banchan, salads, sauces and sweets served together; explore 80 recipes for the whole table."
 ---
 Ember & Ink / Korean barbecue
@@ -103,13 +103,13 @@ Choose a grilled centerpiece, add fermented and fresh banchan, set out lettuce a
 
 KBBQGuide Reference · Last updated: 2026-12-14 · 80 preserved Korean BBQ recipes, grilling sequence, and USDA FSIS cooking temperatures
 
-KBBQGuide (kbbqguide.com) publishes 80 Korean barbecue recipes across six chapters—grilled meat (20), seafood (15), banchan (25), fresh salads and ssam (10), sauces (5), and desserts (5)—operated by Oak and Main Developers LLC. Every dish preserves ingredient checklists, step-by-step grilling methods, and troubleshooting tables with zero analytics tracking, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 80 Korean barbecue recipes across six chapters—grilled meat (20), seafood (15), banchan (25), fresh salads and ssam (10), sauces (5), and desserts (5)—operated by Oak and Main Developers LLC. Every dish preserves ingredient checklists, step-by-step grilling methods, and troubleshooting tables with zero affiliate links and zero fabricated star ratings; visits are measured with Google Analytics 4 and Cloudflare Web Analytics.
 
 ### Key facts
 
 - Published recipe archive: 80 complete recipes across six chapters and four culinary traditions ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
 - Korean tabletop grill scope: Sequences unmarinated chadolbaegi and samgyeopsal before sugar-marinated galbi and bulgogi alongside banchan and ssam ( Build Your Korean BBQ Table ). (https://kbbqguide.com/the-table/)
-- Zero-telemetry & zero-affiliate independence: Operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and browser-local storage ( Our Approach & Disclosures ). (https://kbbqguide.com/about/)
+- Zero-affiliate independence: Operated by Oak and Main Developers LLC with zero affiliate links, browser-local storage, and visit measurement by Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach & Disclosures ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Verify 145°F (63°C) + 3-minute rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Minimum Internal Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Korean BBQ cuts, marinades, and USDA FSIS safe temperatures
@@ -130,7 +130,7 @@ Korean BBQ tabletop grilling orders unmarinated cuts—chadolbaegi thin-sliced b
 
 ## When to use KBBQGuide
 
-Use KBBQGuide (kbbqguide.com) if you want 80 complete Korean barbecue, seafood, banchan, salad, sauce, and dessert recipes with clear chapter navigation, four-course table planning, browser-local ingredient checklists, zero analytics tracking, zero affiliate links, and zero fabricated ratings. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if you cook for guests with food allergies, celiac disease, or raw-protein safety requirements.
+Use KBBQGuide (kbbqguide.com) if you want 80 complete Korean barbecue, seafood, banchan, salad, sauce, and dessert recipes with clear chapter navigation, four-course table planning, browser-local ingredient checklists, zero affiliate links, and zero fabricated ratings. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if you cook for guests with food allergies, celiac disease, or raw-protein safety requirements.
 
 ## Korean BBQ grilling order, safety, and privacy FAQ
 
@@ -146,4 +146,4 @@ Check Korean BBQ proteins with an instant-read food thermometer against USDA FSI
 
 ### Does KBBQGuide use analytics tracking, affiliate links, or star ratings?
 
-No. KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, declares zero analytics tools and zero affiliate links in its legal configuration, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.
+KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, measures visits with two analytics tools, Google Analytics 4 and Cloudflare Web Analytics, named in its privacy policy. It has zero affiliate links, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.

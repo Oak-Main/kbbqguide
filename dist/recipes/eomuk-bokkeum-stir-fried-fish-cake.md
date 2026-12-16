@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/eomuk-bokkeum-stir-fried-fish-cake
 route: "/recipes/eomuk-bokkeum-stir-fried-fish-cake/"
 article_id: "recipe-eomuk-bokkeum-stir-fried-fish-cake"
 last_updated: "2026-12-14"
-content_sha256: "9d218d5aad5645310838db1aa1cef28ce356c5f07ce19ebbe88a57658235754e"
+content_sha256: "4cce5b46359f3f06aa6e39feb7644723e40661f791033ac529f7273bdb2903ad"
 description: "Eomuk Bokkeum Stir-Fried Fish Cake. It is five ingredients, eight minutes, and the bowl that tastes like a Korean market's afternoon."
 ---
 Banchan / Restaurant
@@ -79,7 +79,7 @@ Eomuk Bokkeum Stir-Fried Fish Cake on KBBQGuide (kbbqguide.com) is a restaurant 
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Restaurant tradition), Serves 4 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

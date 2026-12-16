@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/injeolmi-toast-with-ice-cream/"
 route: "/recipes/injeolmi-toast-with-ice-cream/"
 article_id: "recipe-injeolmi-toast-with-ice-cream"
 last_updated: "2026-12-14"
-content_sha256: "b8c68281629dd6c35d97e0a779ed3afcafbc13eeed4f14f7a493c2c0850793bf"
+content_sha256: "7bc33baea1dc3c3324c326bafaa1e99249732f00b01789e25bfd226519e6a825"
 description: "Injeolmi Toast with Ice Cream. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sweets / Contemporary
@@ -79,7 +79,7 @@ Injeolmi Toast with Ice Cream on KBBQGuide (kbbqguide.com) is a contemporary swe
 ### Key facts
 
 - Chapter & yield: Something sweet chapter (Contemporary tradition), Serves 4 (8 toasts) ( Explore Something sweet ). (https://kbbqguide.com/collections/desserts/)
-- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

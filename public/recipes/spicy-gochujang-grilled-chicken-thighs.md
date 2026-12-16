@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-gochujang-grilled-chicken-th
 route: "/recipes/spicy-gochujang-grilled-chicken-thighs/"
 article_id: "recipe-spicy-gochujang-grilled-chicken-thighs"
 last_updated: "2026-12-14"
-content_sha256: "b393f0b54ec287511e0be2c9f7d1fed19a699be6983badbefaaa7d1ca0caf4b6"
+content_sha256: "9ed701b68f82bc8963dc1722def82f21e4dacd2502a0e74c111fbf35fdd2f5c7"
 description: "Boneless chicken thighs in a gochujang marinade, grilled to a deep red-brown gloss. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -84,7 +84,7 @@ Spicy Gochujang Grilled Chicken Thighs on KBBQGuide (kbbqguide.com) is a restaur
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

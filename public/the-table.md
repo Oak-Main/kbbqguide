@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/the-table/"
 route: "/the-table/"
 article_id: "kbbqguide-the-table"
 last_updated: "2026-12-14"
-content_sha256: "8035922b9aab40a20039a8bcd2419b94d824c82345609b8aa481ceccba144d5b"
+content_sha256: "9b1466a72128bf29f0ac8834a48a1643e135f65647a60cca50a394daa2435b16"
 description: "Explore a curated Korean barbecue menu: choose a grill centerpiece, add banchan, set out leaves and sauces, and find something sweet."
 ---
 Your evening / In four parts
@@ -93,13 +93,13 @@ Your saved recipes stay together in this browser, ready when you are.
 
 Table Builder Reference · Last updated: 2026-12-14 · Four-part Korean BBQ menu architecture across 80 recipes
 
-KBBQGuide (kbbqguide.com) structures Korean barbecue as a four-part shared table—grilled centerpiece, contrasting banchan, ssam leaves and dipping sauces, and a sweet finish—drawing from 80 published recipes operated by Oak and Main Developers LLC with browser-local saving, zero analytics tracking, and zero affiliate links.
+KBBQGuide (kbbqguide.com) structures Korean barbecue as a four-part shared table—grilled centerpiece, contrasting banchan, ssam leaves and dipping sauces, and a sweet finish—drawing from 80 published recipes operated by Oak and Main Developers LLC with browser-local saving and zero affiliate links.
 
 ### Key facts
 
 - Four-part menu structure: 4 curated courses featuring 12 one-click saveable starter dishes ( KBBQGuide Table Builder ). (https://kbbqguide.com/the-table/)
 - Full 80-recipe archive: Swap any course with dishes from all six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry local saves: Your saved table stays strictly inside browser localStorage with zero accounts or tracking ( Our Approach ). (https://kbbqguide.com/about/)
+- Local saves: Your saved table stays strictly inside browser localStorage with zero accounts ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Grill whole beef/pork/lamb to 145°F (63°C) + 3-min rest, ground patties to 160°F (71°C), poultry to 165°F (74°C), and finfish to 145°F (63°C) ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## How to plan a four-part Korean barbecue table

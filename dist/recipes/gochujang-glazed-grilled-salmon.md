@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochujang-glazed-grilled-salmon/"
 route: "/recipes/gochujang-glazed-grilled-salmon/"
 article_id: "recipe-gochujang-glazed-grilled-salmon"
 last_updated: "2026-12-14"
-content_sha256: "10670428422da8f4e6a43415fe07fc351b99679ed97a0d868c3029e36334277c"
+content_sha256: "156560d47079fd7d130f5d244d1a9300b962a558019819b0e3ccd4b7a291f0ab"
 description: "Gochujang-Glazed Grilled Salmon. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -84,7 +84,7 @@ Gochujang-Glazed Grilled Salmon on KBBQGuide (kbbqguide.com) is a contemporary s
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Contemporary tradition), Serves 4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

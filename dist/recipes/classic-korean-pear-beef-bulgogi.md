@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/classic-korean-pear-beef-bulgogi/"
 route: "/recipes/classic-korean-pear-beef-bulgogi/"
 article_id: "recipe-classic-korean-pear-beef-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "95d5e2cc30f2571e88c0174bb26c1cea5d02d46dac16961dca169dff525c703a"
+content_sha256: "54b8eaf5662195fd349d185f555ddedccd066c911aa48ce3e3648a4e05d04818"
 description: "Thinly sliced beef meets a sweet-savory pear marinade. A familiar centerpiece for a generous table."
 ---
 Meat / Restaurant
@@ -96,7 +96,7 @@ Classic Korean Pear Beef Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant me
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

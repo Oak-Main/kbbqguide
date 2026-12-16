@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jogae-gui-grilled-clams/"
 route: "/recipes/jogae-gui-grilled-clams/"
 article_id: "recipe-jogae-gui-grilled-clams"
 last_updated: "2026-12-14"
-content_sha256: "7979b74071416ffaa02f70e29036be5f61c30588d8e2bd6ffd9ab6a052d0ad76"
+content_sha256: "9ed42b479954d503ea3bfff285ba7aefd85ec542883c1c4a3e91177e3d99bb4a"
 description: "Jogae gui is the plainest shellfish record and the one every grill bar runs all summer. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -86,7 +86,7 @@ Jogae Gui Grilled Clams on KBBQGuide (kbbqguide.com) is a restaurant seafood rec
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

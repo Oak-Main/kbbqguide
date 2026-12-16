@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/galchi-gui-grilled-hairtail/"
 route: "/recipes/galchi-gui-grilled-hairtail/"
 article_id: "recipe-galchi-gui-grilled-hairtail"
 last_updated: "2026-12-14"
-content_sha256: "a7b0fdb023174821288c12b32bb8b415ac9479c191c2570fc456eeb2564bdba5"
+content_sha256: "186f1a4f22c22150156ab8546dc5947fc9f9cfdf6d5b4b381fea132f113010aa"
 description: "Hairtail — galchi, the silver ribbon fish — is the fish Jeju islanders grill more than any other."
 ---
 Seafood / Restaurant
@@ -82,7 +82,7 @@ Galchi Gui Grilled Hairtail on KBBQGuide (kbbqguide.com) is a restaurant seafood
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 3–4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 6 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 6 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

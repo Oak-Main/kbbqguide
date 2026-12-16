@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/kkakdugi-radish-kimchi/"
 route: "/recipes/kkakdugi-radish-kimchi/"
 article_id: "recipe-kkakdugi-radish-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "36deff3825f0bf718c21d6ca0a1332e66f3145305b64b32762f7079557a20c12"
+content_sha256: "da49eb5613a6a3c72a60fb188521ad127c626334b8617e72f29a7fae1357d4ad"
 description: "Kkakdugi Radish Kimchi. If you have made B01, you have already made this paste; this record is the cube law and the radish clock."
 ---
 Banchan / Heritage
@@ -80,7 +80,7 @@ Kkakdugi Radish Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan recipe
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Makes about 1.5 kg ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 11 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

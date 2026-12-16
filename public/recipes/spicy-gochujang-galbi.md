@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-gochujang-galbi/"
 route: "/recipes/spicy-gochujang-galbi/"
 article_id: "recipe-spicy-gochujang-galbi"
 last_updated: "2026-12-14"
-content_sha256: "1a6f4747cb1f2baac934b4355f493de85880b8578705a22708c39e4766662c83"
+content_sha256: "73650bbd1ef99ef0b04658b39b74f1761e11a3127207f582100914d81b3d0cb3"
 description: "Spicy Gochujang Galbi. Plain language first, per this site's standing rule: gochujang-marinated beef is not \"bulgogi with gochujang.\""
 ---
 Meat / Restaurant
@@ -84,7 +84,7 @@ Spicy Gochujang Galbi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

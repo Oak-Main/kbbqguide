@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/chadolbaegi-with-scallion-soy-dipp
 route: "/recipes/chadolbaegi-with-scallion-soy-dipping-sauce/"
 article_id: "recipe-chadolbaegi-with-scallion-soy-dipping-sauce"
 last_updated: "2026-12-14"
-content_sha256: "6de9715dc5768560a402a31b4d8d8ae2da5f2b4f427310c5b38e137e2921091a"
+content_sha256: "970d9607d11b4d982975739e0be264775a44acb94b77d9baa2045534066890a1"
 description: "Chadolbaegi — paper-thin frozen beef brisket shavings — is the tabletop grill's speed round. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -82,7 +82,7 @@ Chadolbaegi with Scallion-Soy Dipping Sauce on KBBQGuide (kbbqguide.com) is a re
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

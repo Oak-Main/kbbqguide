@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doraji-muchim-spicy-bellflower-roo
 route: "/recipes/doraji-muchim-spicy-bellflower-root/"
 article_id: "recipe-doraji-muchim-spicy-bellflower-root"
 last_updated: "2026-12-14"
-content_sha256: "d40ab4641fae4966e2546d9cbb110eead28f13cfd89461cea02f063866c04079"
+content_sha256: "0b216fc65c4e6ce36e20d2d2f2d05dc8aa35a7c428fb17d0d5632f8a1451963c"
 description: "Doraji — bellflower root, the white twisted ribbons of the doraji plant — is the banchan that tastes like the mountain apothecary."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Doraji Muchim Spicy Bellflower Root on KBBQGuide (kbbqguide.com) is a heritage b
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

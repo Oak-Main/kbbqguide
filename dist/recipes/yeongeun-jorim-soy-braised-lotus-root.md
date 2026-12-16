@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/yeongeun-jorim-soy-braised-lotus-r
 route: "/recipes/yeongeun-jorim-soy-braised-lotus-root/"
 article_id: "recipe-yeongeun-jorim-soy-braised-lotus-root"
 last_updated: "2026-12-14"
-content_sha256: "c61f36ebb79ddf00c20f0af47354c70822436b2d4aaab8e9b0686bb61d10694e"
+content_sha256: "ed2f14fcac4ba01e23b512d0cdd2330f7bfc008003c9267ce2a2827a3af0174c"
 description: "Lotus root, cut into coins, braised in soy and sweetness until the holes fill with glaze and the flesh turns amber-tender."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Yeongeun Jorim Soy-Braised Lotus Root on KBBQGuide (kbbqguide.com) is a heritage
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 10 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

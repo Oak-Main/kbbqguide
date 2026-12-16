@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-style-gochujang-grilled-por
 route: "/recipes/korean-style-gochujang-grilled-pork-ribs/"
 article_id: "recipe-korean-style-gochujang-grilled-pork-ribs"
 last_updated: "2026-12-14"
-content_sha256: "212cdc4a9a7d14a89f089c6b3a81bd1112b1e46dde5e5e6eb136d71d2869e228"
+content_sha256: "59b4d11a00015f747f228616681ba3962f9b1cf6496afb154ce178428514c67d"
 description: "Korean-Style Gochujang Grilled Pork Ribs. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Contemporary
@@ -82,7 +82,7 @@ Korean-Style Gochujang Grilled Pork Ribs on KBBQGuide (kbbqguide.com) is a conte
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Contemporary tradition), Serves 4 ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 12 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/garlic-scallion-grilled-mussels/"
 route: "/recipes/garlic-scallion-grilled-mussels/"
 article_id: "recipe-garlic-scallion-grilled-mussels"
 last_updated: "2026-12-14"
-content_sha256: "7ac184f8fe690fad6d9962f9327e02dde8b2db63e11338bef7dfd6aa94aff1c9"
+content_sha256: "618665ad3c560a3f708165c7d410a519d1eb4e774df2543527b960cf8c1c9527"
 description: "Garlic-Scallion Grilled Mussels. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -85,7 +85,7 @@ Garlic-Scallion Grilled Mussels on KBBQGuide (kbbqguide.com) is a restaurant sea
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 8 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

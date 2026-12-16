@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/godeungeo-gui-grilled-mackerel/"
 route: "/recipes/godeungeo-gui-grilled-mackerel/"
 article_id: "recipe-godeungeo-gui-grilled-mackerel"
 last_updated: "2026-12-14"
-content_sha256: "1ddd41ba0b2ec1fc473817a23a347d0214d57a037852dff94f26ceb02599ac72"
+content_sha256: "7c83144f867892dcac79c8ffe06bc5918c47875dc7247f82cf30cd57e890d9d3"
 description: "Godeungeo gui — salted mackerel, grilled whole or in cross-cut steaks until the skin crisps and the fat renders — is the fish record of the Korean home table."
 ---
 Seafood / Restaurant
@@ -99,7 +99,7 @@ Godeungeo Gui Grilled Mackerel on KBBQGuide (kbbqguide.com) is a restaurant seaf
 ### Key facts
 
 - Chapter & yield: From the sea chapter (Restaurant tradition), Serves 4 ( Explore From the sea ). (https://kbbqguide.com/collections/seafood/)
-- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 7 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

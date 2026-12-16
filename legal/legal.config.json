@@ -6,7 +6,10 @@
   "contact_email": "admin@oakandmain.dev",
   "governing_law": "California",
   "effective_date": "November 10, 2026",
-  "analytics": [],
+  "analytics": [
+    "Google Analytics 4 (Google LLC), loaded through Cloudflare Zaraz.",
+    "Cloudflare Web Analytics (Cloudflare, Inc.), which Cloudflare adds to each page as it leaves its network. It sets no cookies and counts page views and page-load speed without identifying individual visitors."
+  ],
   "amazon": false,
   "pages": [
     "privacy",

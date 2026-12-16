@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/sikhye-sweet-rice-punch/"
 route: "/recipes/sikhye-sweet-rice-punch/"
 article_id: "recipe-sikhye-sweet-rice-punch"
 last_updated: "2026-12-14"
-content_sha256: "7cda49c9fa3b58367d2d4ba4678e23eaca5762954eb7622e6f7d0d8f5efc7adb"
+content_sha256: "027f091c6b4956230cc182ced29d1383cb81273c4b61fdd2d371dfcb6ff279d8"
 description: "A sweet rice drink to close the meal, with time and malt at the heart of the preparation. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sweets / Heritage
@@ -79,7 +79,7 @@ Sikhye Sweet Rice Punch on KBBQGuide (kbbqguide.com) is a heritage sweets recipe
 ### Key facts
 
 - Chapter & yield: Something sweet chapter (Heritage tradition), Makes about 1.5 liters (serves 6) ( Explore Something sweet ). (https://kbbqguide.com/collections/desserts/)
-- Browser-local checklist: 4 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 4 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

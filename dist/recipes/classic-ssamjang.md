@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/classic-ssamjang/"
 route: "/recipes/classic-ssamjang/"
 article_id: "recipe-classic-ssamjang"
 last_updated: "2026-12-14"
-content_sha256: "dbbd36c276b89efb9899be8fecb121608873db7a3749ad9b9410a0557ddb9e69"
+content_sha256: "9448af63def93db6f847b3b21ed0de9fc6ae4e4bd28ce1cd04d9833b486dd8ec"
 description: "The savory fermented-paste dip that belongs within reach of every lettuce wrap. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sauces / Heritage
@@ -81,7 +81,7 @@ Classic Ssamjang on KBBQGuide (kbbqguide.com) is a heritage sauces recipe (Korea
 ### Key facts
 
 - Chapter & yield: Sauces & dips chapter (Heritage tradition), Makes about 250 g (a table's bowl) ( Explore Sauces & dips ). (https://kbbqguide.com/collections/sauces/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

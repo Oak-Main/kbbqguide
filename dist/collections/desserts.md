@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/desserts/"
 route: "/collections/desserts/"
 article_id: "kbbqguide-collection-desserts"
 last_updated: "2026-12-14"
-content_sha256: "442bfa9acd465f6ac9170b5e8e33c988863114019c055cc52486d1c376b2f62f"
+content_sha256: "5d5d609fd8a660e3b9d26a6b957e4af5a69d13e986cc1baf19f0653a6e260086"
 description: "Explore 5 Korean desserts and sweet drinks: hotteok, patbingsu, sikhye, yakgwa, and injeolmi toast. Find ingredients and step-by-step methods."
 ---
 Chapter 06 / 5 recipes
@@ -37,13 +37,13 @@ Korean · Medium · Makes about 24 cookies
 
 Chapter 06 Reference · Last updated: 2026-12-14 · 5 published Something sweet recipes
 
-KBBQGuide (kbbqguide.com) publishes 5 recipes in its Something sweet chapter—covering warm brown-sugar hotteok, shaved-ice patbingsu, sweet rice sikhye, honey-ginger yakgwa, and roasted-soybean injeolmi toast—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero analytics, zero affiliate links, and zero fabricated star ratings.
+KBBQGuide (kbbqguide.com) publishes 5 recipes in its Something sweet chapter—covering warm brown-sugar hotteok, shaved-ice patbingsu, sweet rice sikhye, honey-ginger yakgwa, and roasted-soybean injeolmi toast—as part of its 80-recipe Korean barbecue collection operated by Oak and Main Developers LLC with zero affiliate links and zero fabricated star ratings.
 
 ### Key facts
 
 - Chapter inventory: 5 complete published recipes in Chapter 06 with zero unpublished stubs ( Something sweet Chapter ). (https://kbbqguide.com/collections/desserts/)
 - Full tabletop archive: Pair this chapter with all 80 recipes across six chapters ( All 80 KBBQGuide Recipes ). (https://kbbqguide.com/recipes/)
-- Zero-telemetry independence: Browser-local saved recipes and checklists with zero tracking scripts or affiliate links ( Our Approach ). (https://kbbqguide.com/about/)
+- Independence: Browser-local saved recipes and checklists with zero affiliate links; visits are measured with Google Analytics 4 and Cloudflare Web Analytics only ( Our Approach ). (https://kbbqguide.com/about/)
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest whole cuts, 160°F (71°C) ground patties, 165°F (74°C) poultry, and 145°F (63°C) finfish ( USDA FSIS Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 
 ## Representative Something sweet recipes compared

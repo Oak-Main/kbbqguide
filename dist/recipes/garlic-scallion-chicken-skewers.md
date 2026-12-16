@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/garlic-scallion-chicken-skewers/"
 route: "/recipes/garlic-scallion-chicken-skewers/"
 article_id: "recipe-garlic-scallion-chicken-skewers"
 last_updated: "2026-12-14"
-content_sha256: "0821a6795fceb89341a7c8596c41463c030ca12687ea2f56155232646c3bb5db"
+content_sha256: "febc74fff8485f3f3880b258a866b5746effeb076bef2fbedd2c3d0d02fbd6da"
 description: "Garlic-Scallion Chicken Skewers. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -86,7 +86,7 @@ Garlic-Scallion Chicken Skewers on KBBQGuide (kbbqguide.com) is a restaurant mea
 ### Key facts
 
 - Chapter & yield: Meat & fire chapter (Restaurant tradition), Serves 4 (makes 12 skewers) ( Explore Meat & fire ). (https://kbbqguide.com/collections/grilled-meat/)
-- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 13 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 

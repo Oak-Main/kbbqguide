@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gim-muchim-seasoned-seaweed/"
 route: "/recipes/gim-muchim-seasoned-seaweed/"
 article_id: "recipe-gim-muchim-seasoned-seaweed"
 last_updated: "2026-12-14"
-content_sha256: "2e78e5e5eeb7f0ce2fb59a2030e55acf51fe5c409b80d9cf99ae29d529557580"
+content_sha256: "c4b9330c53d823d0dd8f5ed4e87ae0dc0e314ff2d0bcfbe3a6dc222fc4673d99"
 description: "Gim muchim takes the same roasted seaweed sheets that wrap gimbap and turns them into a banchan in fifteen minutes."
 ---
 Banchan / Heritage
@@ -79,7 +79,7 @@ Gim Muchim Seasoned Seaweed on KBBQGuide (kbbqguide.com) is a heritage banchan r
 ### Key facts
 
 - Chapter & yield: Banchan chapter (Heritage tradition), Serves 4–6 as banchan ( Explore Banchan ). (https://kbbqguide.com/collections/banchan/)
-- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage with zero analytics ( Jump to Recipe Card ).
+- Browser-local checklist: 9 measured ingredient entries saved strictly in local browser storage ( Jump to Recipe Card ).
 - USDA FSIS safe temperatures: Confirm 145°F (63°C) + 3-min rest for whole beef/pork/lamb, 160°F (71°C) for ground patties, 165°F (74°C) for poultry, and 145°F (63°C) for finfish ( USDA FSIS Safe Temperature Chart ). (https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart)
 - Sauce & marinade allergens: Inspect packaged soy sauce, gochujang, doenjang, sesame oil, and seafood condiments for soy, wheat, sesame, fish, or shellfish ( FDA Food Allergies Guidance ). (https://www.fda.gov/food/food-labeling-nutrition/food-allergies)
 
