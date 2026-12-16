@@ -29,7 +29,7 @@ export const EXTRA_HOME_FAQ_ITEMS = [
   },
   {
     question: 'Does KBBQGuide use analytics tracking, affiliate links, or star ratings?',
-    answer: 'No. KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, names its two analytics tools (Google Analytics 4 and Cloudflare Web Analytics) and declares zero affiliate links in its legal configuration, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.'
+    answer: 'KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, measures visits with two analytics tools, Google Analytics 4 and Cloudflare Web Analytics, named in its privacy policy. It has zero affiliate links, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.'
   }
 ];
 

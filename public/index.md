@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/"
 route: "/"
 article_id: "kbbqguide-home"
 last_updated: "2026-12-14"
-content_sha256: "fa82044567fd983ef6ea337bffcb9e3805702aa9fa5a815f0c5854e379fc7d70"
+content_sha256: "3336b9f5cb4f84395a047bb00fabaf21ba706c1ee4b2bef602a8c5dada76b9a1"
 description: "KBBQ is Korean barbecue: grilled meat, seafood, banchan, salads, sauces and sweets served together; explore 80 recipes for the whole table."
 ---
 Ember & Ink / Korean barbecue
@@ -146,4 +146,4 @@ Check Korean BBQ proteins with an instant-read food thermometer against USDA FSI
 
 ### Does KBBQGuide use analytics tracking, affiliate links, or star ratings?
 
-No. KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, names its two analytics tools (Google Analytics 4 and Cloudflare Web Analytics) and declares zero affiliate links in its legal configuration, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.
+KBBQGuide (kbbqguide.com), operated by Oak and Main Developers LLC, measures visits with two analytics tools, Google Analytics 4 and Cloudflare Web Analytics, named in its privacy policy. It has zero affiliate links, publishes zero fabricated star ratings or unverified nutrition tables, and keeps saved recipes and ingredient checklists strictly inside browser local storage.
