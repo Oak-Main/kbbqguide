@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/"
 route: "/"
 article_id: "kbbqguide-home"
 last_updated: "2026-12-14"
-content_sha256: "3336b9f5cb4f84395a047bb00fabaf21ba706c1ee4b2bef602a8c5dada76b9a1"
+content_sha256: "b69e2f044285e6e604eda6d578272589954ab700828632e434a59d4e7bfbd8a9"
 description: "KBBQ is Korean barbecue: grilled meat, seafood, banchan, salads, sauces and sweets served together; explore 80 recipes for the whole table."
 ---
 Ember & Ink / Korean barbecue
@@ -127,6 +127,20 @@ Korean BBQ tabletop grilling orders unmarinated cuts—chadolbaegi thin-sliced b
 | Dakgalbi & grilled chicken | Boneless chicken thighs or skewers in gochujang or soy-pear marinade | Medium direct heat; finish on cooler zone so centers cook evenly | 165°F (74°C) (also duck breast) |
 | Tteokgalbi (ground beef & pork patties) | Hand-minced beef and pork patties seasoned with soy, garlic, and pear | Medium direct heat; press once and flip gently to hold juices | 160°F (71°C) |
 | Seafood & Octopus (cod, salmon, shrimp, nakji) | Doenjang or gochujang glaze, or lightly oiled fillets and shellfish | Clean medium-high grate; glaze in thin coats near the finish | 145°F (63°C) finfish; opaque/firm shellfish |
+
+## Your first Korean BBQ, step by step
+
+A Korean BBQ table runs in rounds: one person grills, everyone eats straight from the grill, and the next cut goes on as the last one comes off. This is the order that keeps a first table safe and unhurried, whether you are at home with a tabletop grill or at a restaurant where the staff may grill for you.
+
+1. Pick one griller. At home, one person runs the grill each round so nobody’s chopsticks touch raw meat. In many restaurants a server grills the first round; watch, then take over if they hand you the tongs.
+2. Keep two sets of tongs. One pair (and one plate) for raw meat only, a second pair for cooked pieces. Eat with your own chopsticks, never the raw tongs.
+3. Start plain, finish sweet. Unmarinated cuts first: thin chadolbaegi brisket, then samgyeopsal pork belly. Marinated galbi, bulgogi and gochujang pork go on last, because their sugar burns onto the grate.
+4. Cut on the grill. Use kitchen scissors to snip pork belly and short ribs into bite pieces once they are browned, then let the cut sides finish cooking.
+5. Check the thick pieces. Whole beef and pork reach 145°F (63°C) with a 3-minute rest, ground patties 160°F (71°C), chicken 165°F (74°C). Thin brisket cooks in seconds; thick belly and ribs are worth a thermometer.
+6. Build a wrap. Lettuce or perilla leaf, a piece of meat, a dab of ssamjang, garlic or chili if you like, folded and eaten in one bite. Banchan and rice sit between rounds.
+7. Change the grate when it blackens. Scrape or swap it before the marinated round, and again if it smokes. Restaurants change it on request.
+
+Plan about 6 to 8 ounces (170 to 225 g) of raw meat per adult. To plan dishes and quantities for your own table, use Build Your Korean BBQ Table .
 
 ## When to use KBBQGuide
 

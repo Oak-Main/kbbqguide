@@ -124,6 +124,20 @@ export function renderHomeAeoBand(recipes) {
       </table>
     </div>
   </section>
+  <section id="first-time-korean-bbq-step-by-step" class="aeo-section wrap">
+    <h2>Your first Korean BBQ, step by step</h2>
+    <p>A Korean BBQ table runs in rounds: one person grills, everyone eats straight from the grill, and the next cut goes on as the last one comes off. This is the order that keeps a first table safe and unhurried, whether you are at home with a tabletop grill or at a restaurant where the staff may grill for you.</p>
+    <ol>
+      <li><strong>Pick one griller.</strong> At home, one person runs the grill each round so nobody&rsquo;s chopsticks touch raw meat. In many restaurants a server grills the first round; watch, then take over if they hand you the tongs.</li>
+      <li><strong>Keep two sets of tongs.</strong> One pair (and one plate) for raw meat only, a second pair for cooked pieces. Eat with your own chopsticks, never the raw tongs.</li>
+      <li><strong>Start plain, finish sweet.</strong> Unmarinated cuts first: thin chadolbaegi brisket, then samgyeopsal pork belly. Marinated galbi, bulgogi and gochujang pork go on last, because their sugar burns onto the grate.</li>
+      <li><strong>Cut on the grill.</strong> Use kitchen scissors to snip pork belly and short ribs into bite pieces once they are browned, then let the cut sides finish cooking.</li>
+      <li><strong>Check the thick pieces.</strong> Whole beef and pork reach 145°F (63°C) with a 3-minute rest, ground patties 160°F (71°C), chicken 165°F (74°C). Thin brisket cooks in seconds; thick belly and ribs are worth a thermometer.</li>
+      <li><strong>Build a wrap.</strong> Lettuce or perilla leaf, a piece of meat, a dab of ssamjang, garlic or chili if you like, folded and eaten in one bite. Banchan and rice sit between rounds.</li>
+      <li><strong>Change the grate when it blackens.</strong> Scrape or swap it before the marinated round, and again if it smokes. Restaurants change it on request.</li>
+    </ol>
+    <p>Plan about 6 to 8 ounces (170 to 225 g) of raw meat per adult. To plan dishes and quantities for your own table, use <a href="https://kbbqguide.com/the-table/">Build Your Korean BBQ Table</a>.</p>
+  </section>
   <section id="when-to-use-kbbqguide" class="aeo-section wrap">
     <h2>When to use KBBQGuide</h2>
     <p>Use KBBQGuide (kbbqguide.com) if you want 80 complete Korean barbecue, seafood, banchan, salad, sauce, and dessert recipes with clear chapter navigation, four-course table planning, browser-local ingredient checklists, zero affiliate links, and zero fabricated ratings. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if you cook for guests with food allergies, celiac disease, or raw-protein safety requirements.</p>
