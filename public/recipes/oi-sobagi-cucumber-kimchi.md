@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/oi-sobagi-cucumber-kimchi/"
 route: "/recipes/oi-sobagi-cucumber-kimchi/"
 article_id: "recipe-oi-sobagi-cucumber-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "28a795735c11de90f0000acc963d16ab5d03e53a2105bfa1b4b2db19545d844b"
+content_sha256: "1957c045b1e0295c8248967692b59d486eacb9f6f2ffca51f0addb286cea0234"
 description: "Oi sobagi is the kimchi of one afternoon: cucumbers stuffed with the kimchi paste, ready by dinner and gone by the weekend."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Oi Sobagi Cucumber Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan rec
 
 ## Grilling safety, allergens, and pantry notes for Oi Sobagi Cucumber Kimchi
 
-Use this Oi Sobagi Cucumber Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Oi Sobagi Cucumber Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

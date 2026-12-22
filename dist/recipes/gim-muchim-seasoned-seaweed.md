@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gim-muchim-seasoned-seaweed/"
 route: "/recipes/gim-muchim-seasoned-seaweed/"
 article_id: "recipe-gim-muchim-seasoned-seaweed"
 last_updated: "2026-12-14"
-content_sha256: "c4b9330c53d823d0dd8f5ed4e87ae0dc0e314ff2d0bcfbe3a6dc222fc4673d99"
+content_sha256: "f09d842a5f1d03c174fb90633840e7b10305c2c9f7f8f15f2b9acda31187543c"
 description: "Gim muchim takes the same roasted seaweed sheets that wrap gimbap and turns them into a banchan in fifteen minutes."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Gim Muchim Seasoned Seaweed on KBBQGuide (kbbqguide.com) is a heritage banchan r
 
 ## Grilling safety, allergens, and pantry notes for Gim Muchim Seasoned Seaweed
 
-Use this Gim Muchim Seasoned Seaweed recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gim Muchim Seasoned Seaweed recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jogi-gui-grilled-yellow-croaker/"
 route: "/recipes/jogi-gui-grilled-yellow-croaker/"
 article_id: "recipe-jogi-gui-grilled-yellow-croaker"
 last_updated: "2026-12-14"
-content_sha256: "02fd4c3849439d588ddcd2b304fc4c44c90a7173de112d7a2369cbf13b159cf4"
+content_sha256: "f8cac8cebfe232ac4044a418b1806285f59ec525fe08ce7eb23f70ec636e39a5"
 description: "Jogi Gui Grilled Yellow Croaker. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -90,4 +90,4 @@ Jogi Gui Grilled Yellow Croaker on KBBQGuide (kbbqguide.com) is a restaurant sea
 
 ## Grilling safety, allergens, and pantry notes for Jogi Gui Grilled Yellow Croaker
 
-Use this Jogi Gui Grilled Yellow Croaker recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Jogi Gui Grilled Yellow Croaker recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

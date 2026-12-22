@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-potato-salad/"
 route: "/recipes/korean-potato-salad/"
 article_id: "recipe-korean-potato-salad"
 last_updated: "2026-12-14"
-content_sha256: "cf275d53982f5bca03b589c9e54fbe88c7f591dd324daaf76f4e86564e9b05fe"
+content_sha256: "10636f9ccc5bd4367a7e4eda005d2884265172b995803e0dd354434f2fe68344"
 description: "Korean potato salad is what happened when Western salad met the Korean banchan table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Contemporary
@@ -88,4 +88,4 @@ Korean Potato Salad on KBBQGuide (kbbqguide.com) is a contemporary banchan recip
 
 ## Grilling safety, allergens, and pantry notes for Korean Potato Salad
 
-Use this Korean Potato Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Korean Potato Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

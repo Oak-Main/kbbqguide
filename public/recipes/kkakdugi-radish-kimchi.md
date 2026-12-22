@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/kkakdugi-radish-kimchi/"
 route: "/recipes/kkakdugi-radish-kimchi/"
 article_id: "recipe-kkakdugi-radish-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "da49eb5613a6a3c72a60fb188521ad127c626334b8617e72f29a7fae1357d4ad"
+content_sha256: "81e2a6aabda35847575580a807079c03dfa947dae4adc31244960bd20f1bea4c"
 description: "Kkakdugi Radish Kimchi. If you have made B01, you have already made this paste; this record is the cube law and the radish clock."
 ---
 Banchan / Heritage
@@ -86,4 +86,4 @@ Kkakdugi Radish Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan recipe
 
 ## Grilling safety, allergens, and pantry notes for Kkakdugi Radish Kimchi
 
-Use this Kkakdugi Radish Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Kkakdugi Radish Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/baechu-geotjeori-fresh-kimchi/"
 route: "/recipes/baechu-geotjeori-fresh-kimchi/"
 article_id: "recipe-baechu-geotjeori-fresh-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "c2b537ac8cacfdda7bf21c5278a5bf695e3af8916bfa76a3ac52766c436a9e4b"
+content_sha256: "69d969059505c702ad23838353f5bce13d8607a54952b2fa268cb81d7ad1fca1"
 description: "Baechu Geotjeori Fresh Kimchi. This is also the record for the first-time kimchi maker: every flavor of the tradition, none of the calendar."
 ---
 Banchan / Heritage
@@ -84,4 +84,4 @@ Baechu Geotjeori Fresh Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan
 
 ## Grilling safety, allergens, and pantry notes for Baechu Geotjeori Fresh Kimchi
 
-Use this Baechu Geotjeori Fresh Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Baechu Geotjeori Fresh Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

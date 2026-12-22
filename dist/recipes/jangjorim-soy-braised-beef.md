@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jangjorim-soy-braised-beef/"
 route: "/recipes/jangjorim-soy-braised-beef/"
 article_id: "recipe-jangjorim-soy-braised-beef"
 last_updated: "2026-12-14"
-content_sha256: "c2418dcc7d5414db555ea0c27ed5af382c0389accb021c950d01c082a5142f2b"
+content_sha256: "af2d33b8b40a9a4b63f47d6d351b3462db76ee279890eb8167d26bc33dd8e359"
 description: "Jangjorim Soy-Braised Beef. One afternoon of mostly-untended braising buys a month of meals. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -98,4 +98,4 @@ Jangjorim Soy-Braised Beef on KBBQGuide (kbbqguide.com) is a heritage banchan re
 
 ## Grilling safety, allergens, and pantry notes for Jangjorim Soy-Braised Beef
 
-Use this Jangjorim Soy-Braised Beef recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Jangjorim Soy-Braised Beef recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

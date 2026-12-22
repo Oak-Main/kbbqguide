@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/asian-pear-and-cucumber-salad/"
 route: "/recipes/asian-pear-and-cucumber-salad/"
 article_id: "recipe-asian-pear-and-cucumber-salad"
 last_updated: "2026-12-14"
-content_sha256: "674b1e81358c27443e374434e546627e62bf4e44b1b4f2ef6badb4abed2e1038"
+content_sha256: "eef9d97a4b635c25c011b5d15145424b49be13839df2b228dfc60bf4a29c2487"
 description: "Asian pear — the crisp, watery, honeyed fruit that marinates meat in this cuisine's other records — takes the leading role here."
 ---
 Fresh / Heritage
@@ -86,4 +86,4 @@ Asian Pear and Cucumber Salad on KBBQGuide (kbbqguide.com) is a heritage fresh r
 
 ## Grilling safety, allergens, and pantry notes for Asian Pear and Cucumber Salad
 
-Use this Asian Pear and Cucumber Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Asian Pear and Cucumber Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

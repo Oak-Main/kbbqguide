@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/yakgwa-honey-ginger-cookies/"
 route: "/recipes/yakgwa-honey-ginger-cookies/"
 article_id: "recipe-yakgwa-honey-ginger-cookies"
 last_updated: "2026-12-14"
-content_sha256: "cd7ea11d5b1051b576537c40f7691e80b739586968d0a9ad28243d3142832c64"
+content_sha256: "9d1be6dec835819268f913b6353e38b1c2392396d56d5a08268cdd1ea46d7bb2"
 description: "Yakgwa Honey-Ginger Cookies. The cookie that results keeps for weeks and tastes deeper on day three."
 ---
 Sweets / Heritage
@@ -102,4 +102,4 @@ Yakgwa Honey-Ginger Cookies on KBBQGuide (kbbqguide.com) is a heritage sweets re
 
 ## Grilling safety, allergens, and pantry notes for Yakgwa Honey-Ginger Cookies
 
-Use this Yakgwa Honey-Ginger Cookies recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Yakgwa Honey-Ginger Cookies recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

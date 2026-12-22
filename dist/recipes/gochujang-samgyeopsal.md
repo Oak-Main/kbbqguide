@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochujang-samgyeopsal/"
 route: "/recipes/gochujang-samgyeopsal/"
 article_id: "recipe-gochujang-samgyeopsal"
 last_updated: "2026-12-14"
-content_sha256: "85b25453d3bcf2877ef705379c64a8ea4489959f27b1e9e74fc6e20fcefca4e5"
+content_sha256: "d658b830515b9d23835cf92d521dd36a9164be7f2f53a8c3c95ea127edf3dd8b"
 description: "Take the classic salt-and-sesame samgyeopsal (#M10), paint the belly with a gochujang paste before the fire, and the dish changes personality."
 ---
 Meat / Restaurant
@@ -90,4 +90,4 @@ Gochujang Samgyeopsal on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (
 
 ## Grilling safety, allergens, and pantry notes for Gochujang Samgyeopsal
 
-Use this Gochujang Samgyeopsal recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gochujang Samgyeopsal recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/baechu-kimchi/"
 route: "/recipes/baechu-kimchi/"
 article_id: "recipe-baechu-kimchi"
 last_updated: "2026-12-14"
-content_sha256: "e7478f73306c9e65e02e808ca637a573ba2e094377a86375f65790c4cf2809b0"
+content_sha256: "1b72f7066fb021b33b7f29255551a0f529cb358409aaa7080f7c7a47a34dce34"
 description: "The fermented napa cabbage that brings crunch, acidity, and depth to the Korean grill table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -104,4 +104,4 @@ Baechu Kimchi on KBBQGuide (kbbqguide.com) is a heritage banchan recipe (Korean 
 
 ## Grilling safety, allergens, and pantry notes for Baechu Kimchi
 
-Use this Baechu Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Baechu Kimchi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

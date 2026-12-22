@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/tteokgalbi-grilled-beef-and-pork-p
 route: "/recipes/tteokgalbi-grilled-beef-and-pork-patties/"
 article_id: "recipe-tteokgalbi-grilled-beef-and-pork-patties"
 last_updated: "2026-12-14"
-content_sha256: "0d2962d8295ac7b76b87be139d9b5337e12d5d7bb0d2a01b6cbd5702d1fcd483"
+content_sha256: "7954150226bf4368f6b13b9fc52ae07d17d66845badc4ba77078107c747efb34"
 description: "Tteokgalbi is what happened when Korean cooks took the galbi flavor set and put it through the grinder."
 ---
 Meat / Restaurant
@@ -102,4 +102,4 @@ Tteokgalbi Grilled Beef-and-Pork Patties on KBBQGuide (kbbqguide.com) is a resta
 
 ## Grilling safety, allergens, and pantry notes for Tteokgalbi Grilled Beef-and-Pork Patties
 
-Use this Tteokgalbi Grilled Beef-and-Pork Patties recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Tteokgalbi Grilled Beef-and-Pork Patties recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

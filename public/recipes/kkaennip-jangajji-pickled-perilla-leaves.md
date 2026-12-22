@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/kkaennip-jangajji-pickled-perilla-
 route: "/recipes/kkaennip-jangajji-pickled-perilla-leaves/"
 article_id: "recipe-kkaennip-jangajji-pickled-perilla-leaves"
 last_updated: "2026-12-14"
-content_sha256: "e484f98365ac2058acf269530d86157a1dd5b888187b0ec4b1a924a05e4b51df"
+content_sha256: "2a6838f1a0a25063b2d0b1038962af4fbecb2e67605921e3c68ccf9179a3b552"
 description: "Perilla — the broad, jagged, anise-mint leaf that the Korean table treats as both vegetable and wrap — pickled leaf by leaf in a soy-sweet brine."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Kkaennip Jangajji Pickled Perilla Leaves on KBBQGuide (kbbqguide.com) is a herit
 
 ## Grilling safety, allergens, and pantry notes for Kkaennip Jangajji Pickled Perilla Leaves
 
-Use this Kkaennip Jangajji Pickled Perilla Leaves recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Kkaennip Jangajji Pickled Perilla Leaves recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

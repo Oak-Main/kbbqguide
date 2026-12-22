@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/soy-pear-dak-bulgogi/"
 route: "/recipes/soy-pear-dak-bulgogi/"
 article_id: "recipe-soy-pear-dak-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "f0a4bd1f5c521a9149a13195bb3b948c804844f15a3880771243962c1f39d366"
+content_sha256: "735a26c64c06c84b5535ccdfb0a9fb947f54ab8fa6ba7578a63d996f7a153762"
 description: "Dak bulgogi is chicken's seat at the bulgogi table: thigh slices in the soy-pear marinade, grilled fast and hot like every other bulgogi lane record."
 ---
 Meat / Restaurant
@@ -89,4 +89,4 @@ Soy-Pear Dak Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (K
 
 ## Grilling safety, allergens, and pantry notes for Soy-Pear Dak Bulgogi
 
-Use this Soy-Pear Dak Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Soy-Pear Dak Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

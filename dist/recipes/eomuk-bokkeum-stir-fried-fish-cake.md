@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/eomuk-bokkeum-stir-fried-fish-cake
 route: "/recipes/eomuk-bokkeum-stir-fried-fish-cake/"
 article_id: "recipe-eomuk-bokkeum-stir-fried-fish-cake"
 last_updated: "2026-12-14"
-content_sha256: "4cce5b46359f3f06aa6e39feb7644723e40661f791033ac529f7273bdb2903ad"
+content_sha256: "177e1ea30adc783a7469ac2c7824e453231116a61b00f0d17e3a30dc5cdf9ace"
 description: "Eomuk Bokkeum Stir-Fried Fish Cake. It is five ingredients, eight minutes, and the bowl that tastes like a Korean market's afternoon."
 ---
 Banchan / Restaurant
@@ -85,4 +85,4 @@ Eomuk Bokkeum Stir-Fried Fish Cake on KBBQGuide (kbbqguide.com) is a restaurant 
 
 ## Grilling safety, allergens, and pantry notes for Eomuk Bokkeum Stir-Fried Fish Cake
 
-Use this Eomuk Bokkeum Stir-Fried Fish Cake recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Eomuk Bokkeum Stir-Fried Fish Cake recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

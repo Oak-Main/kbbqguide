@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochujang-grilled-shrimp/"
 route: "/recipes/gochujang-grilled-shrimp/"
 article_id: "recipe-gochujang-grilled-shrimp"
 last_updated: "2026-12-14"
-content_sha256: "8a97b9aa1df566d9bb742f37454d378de959a0d721599fa5d6e7ec8d04522a08"
+content_sha256: "e8b2430ab90fb8103242391fcddbc17a7232236b7538e64118c3b9e565cfca9c"
 description: "A gochujang glaze gives grilled shrimp a sweet, savory, and gently fiery finish. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -88,4 +88,4 @@ Gochujang Grilled Shrimp on KBBQGuide (kbbqguide.com) is a contemporary seafood 
 
 ## Grilling safety, allergens, and pantry notes for Gochujang Grilled Shrimp
 
-Use this Gochujang Grilled Shrimp recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gochujang Grilled Shrimp recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

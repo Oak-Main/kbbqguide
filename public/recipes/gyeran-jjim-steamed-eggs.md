@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gyeran-jjim-steamed-eggs/"
 route: "/recipes/gyeran-jjim-steamed-eggs/"
 article_id: "recipe-gyeran-jjim-steamed-eggs"
 last_updated: "2026-12-14"
-content_sha256: "d0073b92520058ec33a20516a9f0baafe972c25d5d02cc546893f50c7dac012e"
+content_sha256: "3429e8314e9afe69d7436c78e2f792921198f0f93cd0025ac59c481cfcbb4d9f"
 description: "Soft steamed eggs, served as a comforting companion to the Korean barbecue table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -86,4 +86,4 @@ Gyeran Jjim Steamed Eggs on KBBQGuide (kbbqguide.com) is a heritage banchan reci
 
 ## Grilling safety, allergens, and pantry notes for Gyeran Jjim Steamed Eggs
 
-Use this Gyeran Jjim Steamed Eggs recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gyeran Jjim Steamed Eggs recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

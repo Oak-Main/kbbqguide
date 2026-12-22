@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/the-table/"
 route: "/the-table/"
 article_id: "kbbqguide-the-table"
 last_updated: "2026-12-14"
-content_sha256: "9b1466a72128bf29f0ac8834a48a1643e135f65647a60cca50a394daa2435b16"
+content_sha256: "cb04f127d2b3d01427a87fda2cfa0a9f8f83095050e4eb5294668dbb33c8d031"
 description: "Explore a curated Korean barbecue menu: choose a grill centerpiece, add banchan, set out leaves and sauces, and find something sweet."
 ---
 Your evening / In four parts
@@ -117,4 +117,4 @@ Building a home Korean barbecue table balances sizzling grill heat against cool 
 
 ## When to use the KBBQGuide table builder
 
-Use KBBQGuide (kbbqguide.com) if you want to assemble a complete Korean barbecue dinner menu in four steps and bookmark recipes locally in your browser with zero login, zero tracking, and zero affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if serving grilled meats, poultry, or seafood to guests with dietary or food-safety requirements.
+Use KBBQGuide (kbbqguide.com) if you want to assemble a complete Korean barbecue dinner menu in four steps and bookmark recipes locally in your browser without logging in. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if serving grilled meats, poultry, or seafood to guests with dietary or food-safety requirements.

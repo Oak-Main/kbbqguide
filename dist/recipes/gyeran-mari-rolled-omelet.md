@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gyeran-mari-rolled-omelet/"
 route: "/recipes/gyeran-mari-rolled-omelet/"
 article_id: "recipe-gyeran-mari-rolled-omelet"
 last_updated: "2026-12-14"
-content_sha256: "0ff2c25d11c68543b3ea90925adbcda9c6d0bf12eef57fa15fbed9d2e84d2381"
+content_sha256: "7b6efb61cdfbb4402d459e3d22a2f023f8037e46542193091452efcfb8596b1c"
 description: "Gyeran mari — the Korean rolled omelet — is one of those dishes whose whole difficulty hides in one repeated motion."
 ---
 Banchan / Heritage
@@ -99,4 +99,4 @@ Gyeran Mari Rolled Omelet on KBBQGuide (kbbqguide.com) is a heritage banchan rec
 
 ## Grilling safety, allergens, and pantry notes for Gyeran Mari Rolled Omelet
 
-Use this Gyeran Mari Rolled Omelet recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gyeran Mari Rolled Omelet recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

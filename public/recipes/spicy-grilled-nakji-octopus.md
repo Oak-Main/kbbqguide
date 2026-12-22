@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-grilled-nakji-octopus/"
 route: "/recipes/spicy-grilled-nakji-octopus/"
 article_id: "recipe-spicy-grilled-nakji-octopus"
 last_updated: "2026-12-14"
-content_sha256: "9096ee3d76a68f41ef277b32c133488f6ab50e841f5b516d23364653faab0df9"
+content_sha256: "9ea40277a5821de83e27e205d4a8786783d9d15881a73c840bad29f2709fd4fa"
 description: "Spicy Grilled Nakji Octopus. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -90,4 +90,4 @@ Spicy Grilled Nakji Octopus on KBBQGuide (kbbqguide.com) is a restaurant seafood
 
 ## Grilling safety, allergens, and pantry notes for Spicy Grilled Nakji Octopus
 
-Use this Spicy Grilled Nakji Octopus recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Spicy Grilled Nakji Octopus recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

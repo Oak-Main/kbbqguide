@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/cho-gochujang-sweet-tangy-chili-sa
 route: "/recipes/cho-gochujang-sweet-tangy-chili-sauce/"
 article_id: "recipe-cho-gochujang-sweet-tangy-chili-sauce"
 last_updated: "2026-12-14"
-content_sha256: "9c1ef0fff7cbfe9b1996b89f936810c24c501b562a5277b80d6641e2ba0c5731"
+content_sha256: "962b822e0752a7822646ae82a3f5b4edcd49a4e96227c2b7184b79bfe67dd08d"
 description: "Cho-gochujang — \"vinegar gochujang\" — is the bright member of the dip family. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sauces / Heritage
@@ -87,4 +87,4 @@ Cho-Gochujang Sweet-Tangy Chili Sauce on KBBQGuide (kbbqguide.com) is a heritage
 
 ## Grilling safety, allergens, and pantry notes for Cho-Gochujang Sweet-Tangy Chili Sauce
 
-Use this Cho-Gochujang Sweet-Tangy Chili Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Cho-Gochujang Sweet-Tangy Chili Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

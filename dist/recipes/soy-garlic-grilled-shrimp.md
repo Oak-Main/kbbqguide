@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/soy-garlic-grilled-shrimp/"
 route: "/recipes/soy-garlic-grilled-shrimp/"
 article_id: "recipe-soy-garlic-grilled-shrimp"
 last_updated: "2026-12-14"
-content_sha256: "bfb8dbe55df6b8d3fbcdf91a4a17cd1622bfc20c6683015261e182e971e1e1d2"
+content_sha256: "eec4c5d3114d7218f59fca3f2cf25961407e71892ecf883062a3516fd71d135a"
 description: "The other grilled shrimp: no glaze, no heat, soy and garlic and sesame doing exactly what they do to good beef in the galbisal record (#M05)."
 ---
 Seafood / Restaurant
@@ -90,4 +90,4 @@ Soy-Garlic Grilled Shrimp on KBBQGuide (kbbqguide.com) is a restaurant seafood r
 
 ## Grilling safety, allergens, and pantry notes for Soy-Garlic Grilled Shrimp
 
-Use this Soy-Garlic Grilled Shrimp recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Soy-Garlic Grilled Shrimp recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

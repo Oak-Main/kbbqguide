@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/grilled-meat/"
 route: "/collections/grilled-meat/"
 article_id: "kbbqguide-collection-grilled-meat"
 last_updated: "2026-12-14"
-content_sha256: "3202b6f7e9bba8893e0e8a7ff6c7c15fd8457f66d41b7f0f96937ac05ce78777"
+content_sha256: "ecb28de9d987c52af29ac859efc98142dc3ba4b659b2fb63d57e07fa86107b62"
 description: "Explore 20 Korean BBQ meat recipes, from LA-style galbi and beef bulgogi to samgyeopsal and gochujang chicken. Find marinades and grilling methods."
 ---
 Chapter 01 / 20 recipes
@@ -125,4 +125,4 @@ The Meat & fire chapter on KBBQGuide (kbbqguide.com) collects 20 recipes spannin
 
 ## When to use KBBQGuide for Meat & fire
 
-Use KBBQGuide (kbbqguide.com) if you want structured meat & fire recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.
+Use KBBQGuide (kbbqguide.com) if you want structured meat & fire recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.

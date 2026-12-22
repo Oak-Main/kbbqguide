@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/hotteok-brown-sugar-seed-pancakes/
 route: "/recipes/hotteok-brown-sugar-seed-pancakes/"
 article_id: "recipe-hotteok-brown-sugar-seed-pancakes"
 last_updated: "2026-12-14"
-content_sha256: "1de3ed86e4a4e85d34b372c1721465e26ad983a7071cfb0a484e98af92ea55c2"
+content_sha256: "ee470fe38b27d131ceeee9d0b575c2b2fc3584997f1939fabe0555c1600abddc"
 description: "Golden pancakes with a brown-sugar and seed filling. A warm finish after the last round from the grill."
 ---
 Sweets / Heritage
@@ -101,4 +101,4 @@ Hotteok Brown-Sugar Seed Pancakes on KBBQGuide (kbbqguide.com) is a heritage swe
 
 ## Grilling safety, allergens, and pantry notes for Hotteok Brown-Sugar Seed Pancakes
 
-Use this Hotteok Brown-Sugar Seed Pancakes recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Hotteok Brown-Sugar Seed Pancakes recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

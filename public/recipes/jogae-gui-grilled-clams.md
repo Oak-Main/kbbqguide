@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jogae-gui-grilled-clams/"
 route: "/recipes/jogae-gui-grilled-clams/"
 article_id: "recipe-jogae-gui-grilled-clams"
 last_updated: "2026-12-14"
-content_sha256: "9ed42b479954d503ea3bfff285ba7aefd85ec542883c1c4a3e91177e3d99bb4a"
+content_sha256: "3fdc079be15fead00bdbe69104ae0a728395a895711bac3679bc766b4a96af58"
 description: "Jogae gui is the plainest shellfish record and the one every grill bar runs all summer. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -92,4 +92,4 @@ Jogae Gui Grilled Clams on KBBQGuide (kbbqguide.com) is a restaurant seafood rec
 
 ## Grilling safety, allergens, and pantry notes for Jogae Gui Grilled Clams
 
-Use this Jogae Gui Grilled Clams recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Jogae Gui Grilled Clams recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

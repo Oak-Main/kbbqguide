@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/yeongeun-jorim-soy-braised-lotus-r
 route: "/recipes/yeongeun-jorim-soy-braised-lotus-root/"
 article_id: "recipe-yeongeun-jorim-soy-braised-lotus-root"
 last_updated: "2026-12-14"
-content_sha256: "ed2f14fcac4ba01e23b512d0cdd2330f7bfc008003c9267ce2a2827a3af0174c"
+content_sha256: "43068166521d18871a02529dd974a148829d655ac166be2667406a6caf29ea4d"
 description: "Lotus root, cut into coins, braised in soy and sweetness until the holes fill with glaze and the flesh turns amber-tender."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Yeongeun Jorim Soy-Braised Lotus Root on KBBQGuide (kbbqguide.com) is a heritage
 
 ## Grilling safety, allergens, and pantry notes for Yeongeun Jorim Soy-Braised Lotus Root
 
-Use this Yeongeun Jorim Soy-Braised Lotus Root recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Yeongeun Jorim Soy-Braised Lotus Root recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

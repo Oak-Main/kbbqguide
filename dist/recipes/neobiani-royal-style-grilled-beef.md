@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/neobiani-royal-style-grilled-beef/
 route: "/recipes/neobiani-royal-style-grilled-beef/"
 article_id: "recipe-neobiani-royal-style-grilled-beef"
 last_updated: "2026-12-14"
-content_sha256: "86f7275d5d0cac98f6c726465a8d8ffdf0d19698e68843d554eac53af794cbdb"
+content_sha256: "0d28fb04ab9577aa8f9e04c1468db14b0617dde374028cee8b3816ee947d325c"
 description: "Neobiani Royal-Style Grilled Beef. That is the lineage this record cooks. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Heritage
@@ -110,4 +110,4 @@ Neobiani Royal-Style Grilled Beef on KBBQGuide (kbbqguide.com) is a heritage mea
 
 ## Grilling safety, allergens, and pantry notes for Neobiani Royal-Style Grilled Beef
 
-Use this Neobiani Royal-Style Grilled Beef recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Neobiani Royal-Style Grilled Beef recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

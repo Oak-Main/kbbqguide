@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-bbq-restaurant-style-macaro
 route: "/recipes/korean-bbq-restaurant-style-macaroni-salad/"
 article_id: "recipe-korean-bbq-restaurant-style-macaroni-salad"
 last_updated: "2026-12-14"
-content_sha256: "e45ed028e2b3b298597d1f9230d6015cff57277575c01f5762ec879a73633e84"
+content_sha256: "6d054c190daec689c50f0d5d4af1a169e8cf65166203c3b18012ae7b7cb2e166"
 description: "Every Korean barbecue restaurant that opened across America in the last forty years put a cold macaroni salad on the banchan tray, and every table ate it first."
 ---
 Banchan / Restaurant
@@ -89,4 +89,4 @@ Korean BBQ Restaurant-Style Macaroni Salad on KBBQGuide (kbbqguide.com) is a res
 
 ## Grilling safety, allergens, and pantry notes for Korean BBQ Restaurant-Style Macaroni Salad
 
-Use this Korean BBQ Restaurant-Style Macaroni Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Korean BBQ Restaurant-Style Macaroni Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/ganjang-pork-bulgogi/"
 route: "/recipes/ganjang-pork-bulgogi/"
 article_id: "recipe-ganjang-pork-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "33aaa272a3950c39935d4e65604f62853e684557b5ed7c3de600a6fe16ec37da"
+content_sha256: "714049097cff34ad032ade770d0dc5221fb50c41303cfcf5038be08b6f430660"
 description: "The soy fork of pork bulgogi: same thin slices, same fast tabletop grill, no gochujang in sight."
 ---
 Meat / Restaurant
@@ -90,4 +90,4 @@ Ganjang Pork Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (K
 
 ## Grilling safety, allergens, and pantry notes for Ganjang Pork Bulgogi
 
-Use this Ganjang Pork Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Ganjang Pork Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

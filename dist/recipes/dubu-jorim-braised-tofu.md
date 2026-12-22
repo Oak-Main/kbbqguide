@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/dubu-jorim-braised-tofu/"
 route: "/recipes/dubu-jorim-braised-tofu/"
 article_id: "recipe-dubu-jorim-braised-tofu"
 last_updated: "2026-12-14"
-content_sha256: "6585378220ee5cdbad63361ee5bd38327634508e573db00f56ec23635c049709"
+content_sha256: "bc24c333940e881215b8355a458b49755d2b78e5f990c79f5bd392e8c50e1fcc"
 description: "Dubu jorim takes the blandest protein on earth and makes it the bowl that disappears first from the vegetarian corner of the table."
 ---
 Banchan / Heritage
@@ -89,4 +89,4 @@ Dubu Jorim Braised Tofu on KBBQGuide (kbbqguide.com) is a heritage banchan recip
 
 ## Grilling safety, allergens, and pantry notes for Dubu Jorim Braised Tofu
 
-Use this Dubu Jorim Braised Tofu recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Dubu Jorim Braised Tofu recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

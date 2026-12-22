@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/ssam-lettuce-and-herb-platter/"
 route: "/recipes/ssam-lettuce-and-herb-platter/"
 article_id: "recipe-ssam-lettuce-and-herb-platter"
 last_updated: "2026-12-14"
-content_sha256: "9319b5fb0ad0b7acf7f9f552e2e3b96f4f159b8d7a5f901ebb3e99a7f7a333e0"
+content_sha256: "e389e9e1a6e36a0baf729576bdcbe0176e4dcc528fc6879c543647189ba245b5"
 description: "Fresh leaves and herbs for wrapping. Make space for the part of the table that holds everything together."
 ---
 Fresh / Heritage
@@ -93,4 +93,4 @@ Ssam Lettuce and Herb Platter on KBBQGuide (kbbqguide.com) is a heritage fresh r
 
 ## Grilling safety, allergens, and pantry notes for Ssam Lettuce and Herb Platter
 
-Use this Ssam Lettuce and Herb Platter recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Ssam Lettuce and Herb Platter recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

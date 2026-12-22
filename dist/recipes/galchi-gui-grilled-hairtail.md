@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/galchi-gui-grilled-hairtail/"
 route: "/recipes/galchi-gui-grilled-hairtail/"
 article_id: "recipe-galchi-gui-grilled-hairtail"
 last_updated: "2026-12-14"
-content_sha256: "186f1a4f22c22150156ab8546dc5947fc9f9cfdf6d5b4b381fea132f113010aa"
+content_sha256: "1e47c69a8c010e82f70598b604a6d2c330f6208d04edac5c060cd43afbc26d15"
 description: "Hairtail — galchi, the silver ribbon fish — is the fish Jeju islanders grill more than any other."
 ---
 Seafood / Restaurant
@@ -88,4 +88,4 @@ Galchi Gui Grilled Hairtail on KBBQGuide (kbbqguide.com) is a restaurant seafood
 
 ## Grilling safety, allergens, and pantry notes for Galchi Gui Grilled Hairtail
 
-Use this Galchi Gui Grilled Hairtail recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Galchi Gui Grilled Hairtail recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

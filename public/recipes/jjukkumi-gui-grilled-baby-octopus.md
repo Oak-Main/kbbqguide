@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jjukkumi-gui-grilled-baby-octopus/
 route: "/recipes/jjukkumi-gui-grilled-baby-octopus/"
 article_id: "recipe-jjukkumi-gui-grilled-baby-octopus"
 last_updated: "2026-12-14"
-content_sha256: "1e835e3cbd826117f0f57878a6d0e0c17ac38b0655908d519c0751932470b000"
+content_sha256: "3ec7a8641fa1faa2ce431eb5fa488b3492d631d5b6d8e86c6151b625fb72a4e5"
 description: "Jjukkumi are baby octopus the length of a hand, and their grill record is the drinking table's favorite version of the octopus idea."
 ---
 Seafood / Restaurant
@@ -107,4 +107,4 @@ Jjukkumi Gui Grilled Baby Octopus on KBBQGuide (kbbqguide.com) is a restaurant s
 
 ## Grilling safety, allergens, and pantry notes for Jjukkumi Gui Grilled Baby Octopus
 
-Use this Jjukkumi Gui Grilled Baby Octopus recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Jjukkumi Gui Grilled Baby Octopus recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

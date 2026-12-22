@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/scallion-gochujang-grilled-oysters
 route: "/recipes/scallion-gochujang-grilled-oysters/"
 article_id: "recipe-scallion-gochujang-grilled-oysters"
 last_updated: "2026-12-14"
-content_sha256: "c8abc815fad6aa884d1ade5d4b7aaa3114295f79a9f31b4d14e64fe7ca56dcaf"
+content_sha256: "ff56840fd4ad94b6e2a1a50851cbdab319019e9a3b3d635d6050e834f86f0675"
 description: "Scallion-Gochujang Grilled Oysters. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -90,4 +90,4 @@ Scallion-Gochujang Grilled Oysters on KBBQGuide (kbbqguide.com) is a restaurant 
 
 ## Grilling safety, allergens, and pantry notes for Scallion-Gochujang Grilled Oysters
 
-Use this Scallion-Gochujang Grilled Oysters recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Scallion-Gochujang Grilled Oysters recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

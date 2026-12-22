@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/minari-muchim-water-parsley-salad/
 route: "/recipes/minari-muchim-water-parsley-salad/"
 article_id: "recipe-minari-muchim-water-parsley-salad"
 last_updated: "2026-12-14"
-content_sha256: "db74adc3f66247d6f9c1955b9dd4f746d12238814206f9ef2807232b58b888d6"
+content_sha256: "0b50a73aec9b46e0d0539b4cae55abe3c96b325be82ea30137421e7a591d258f"
 description: "Minari — water parsley, Korean watercress's sharper cousin — is the green that arrived with spring floods and got its own seat at the table."
 ---
 Fresh / Heritage
@@ -87,4 +87,4 @@ Minari Muchim Water Parsley Salad on KBBQGuide (kbbqguide.com) is a heritage fre
 
 ## Grilling safety, allergens, and pantry notes for Minari Muchim Water Parsley Salad
 
-Use this Minari Muchim Water Parsley Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Minari Muchim Water Parsley Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

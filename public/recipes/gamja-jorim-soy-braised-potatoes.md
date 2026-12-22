@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gamja-jorim-soy-braised-potatoes/"
 route: "/recipes/gamja-jorim-soy-braised-potatoes/"
 article_id: "recipe-gamja-jorim-soy-braised-potatoes"
 last_updated: "2026-12-14"
-content_sha256: "71bd7c899cd07cf79c1c72cc58261612358fe82e0864dd4c9c25254a11c0b249"
+content_sha256: "7314681b70fe7c37eca819cafd90f32648c6b19a7a62ea78bbbe6803aa4f85e1"
 description: "Gamja jorim is the banchan that converts potato people on first bite. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -87,4 +87,4 @@ Gamja Jorim Soy-Braised Potatoes on KBBQGuide (kbbqguide.com) is a heritage banc
 
 ## Grilling safety, allergens, and pantry notes for Gamja Jorim Soy-Braised Potatoes
 
-Use this Gamja Jorim Soy-Braised Potatoes recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gamja Jorim Soy-Braised Potatoes recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

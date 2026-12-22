@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/la-style-galbi/"
 route: "/recipes/la-style-galbi/"
 article_id: "recipe-la-style-galbi"
 last_updated: "2026-12-14"
-content_sha256: "3a1f3bf52c9f6705acb05ae37ebfddbd002b3ecbc2bda688a1643e110820b07e"
+content_sha256: "09e4c54e433ebb7700569bca40783963fdf86c90193ecdcea3d56b1c3b36b127"
 description: "Flanken-cut short ribs, a soy-pear marinade, and the lacquered edges that bring everyone to the grill."
 ---
 Meat / Diaspora
@@ -101,4 +101,4 @@ LA-Style Galbi on KBBQGuide (kbbqguide.com) is a diaspora meat recipe (Korean-Am
 
 ## Grilling safety, allergens, and pantry notes for LA-Style Galbi
 
-Use this LA-Style Galbi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this LA-Style Galbi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

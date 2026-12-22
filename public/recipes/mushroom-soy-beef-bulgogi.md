@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/mushroom-soy-beef-bulgogi/"
 route: "/recipes/mushroom-soy-beef-bulgogi/"
 article_id: "recipe-mushroom-soy-beef-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "fde876493ff5111c77372735c6f4c6e441297ba759acf3db5d4b7ec23f11ad6e"
+content_sha256: "ab25f0eec10c9b521b55308fd03e9f98d824d98598332b214ab6006f31e113fd"
 description: "Mushroom-Soy Beef Bulgogi. Twenty minutes of that marinate does real work. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Contemporary
@@ -88,4 +88,4 @@ Mushroom-Soy Beef Bulgogi on KBBQGuide (kbbqguide.com) is a contemporary meat re
 
 ## Grilling safety, allergens, and pantry notes for Mushroom-Soy Beef Bulgogi
 
-Use this Mushroom-Soy Beef Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Mushroom-Soy Beef Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

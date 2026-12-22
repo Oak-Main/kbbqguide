@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/oi-muchim-spicy-cucumber-banchan/"
 route: "/recipes/oi-muchim-spicy-cucumber-banchan/"
 article_id: "recipe-oi-muchim-spicy-cucumber-banchan"
 last_updated: "2026-12-14"
-content_sha256: "49613cb07dc230e218d3223b2031e6d54e88da06b0a2f2f904edc9db7907e679"
+content_sha256: "4f2e579695d1d19712caa56615fffd8a0cae38a761d3193ca812c307a60e2343"
 description: "Oi Muchim Spicy Cucumber Banchan. No ferment, no cook, one law: salt first, dress second. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -84,4 +84,4 @@ Oi Muchim Spicy Cucumber Banchan on KBBQGuide (kbbqguide.com) is a heritage banc
 
 ## Grilling safety, allergens, and pantry notes for Oi Muchim Spicy Cucumber Banchan
 
-Use this Oi Muchim Spicy Cucumber Banchan recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Oi Muchim Spicy Cucumber Banchan recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/watercress-apple-yuja-salad/"
 route: "/recipes/watercress-apple-yuja-salad/"
 article_id: "recipe-watercress-apple-yuja-salad"
 last_updated: "2026-12-14"
-content_sha256: "1d0c217ce4ae9fa61559e8ac2c3bc5f6e061027df205bdf8008757950f6d2d2a"
+content_sha256: "040369564120aa2388a78a854d3d69000cf79649cb2aabbc1982ab4ce395e14b"
 description: "Watercress-Apple Yuja Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Contemporary
@@ -86,4 +86,4 @@ Watercress-Apple Yuja Salad on KBBQGuide (kbbqguide.com) is a contemporary fresh
 
 ## Grilling safety, allergens, and pantry notes for Watercress-Apple Yuja Salad
 
-Use this Watercress-Apple Yuja Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Watercress-Apple Yuja Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

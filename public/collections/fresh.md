@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/fresh/"
 route: "/collections/fresh/"
 article_id: "kbbqguide-collection-fresh"
 last_updated: "2026-12-14"
-content_sha256: "4397ecba57b9c5296314359a28f317bd233f48e1b9ac785f9d3aac51cbb1fb9b"
+content_sha256: "8896a1780c94a1791bcd2a241f67399cecf3fbcd79ccc9c0452d8370def08884"
 description: "Explore 10 Korean salads and fresh side dishes, including pajeori, ssam leaves, cucumber salad, and yuja slaw. Find ingredients and methods."
 ---
 Chapter 04 / 10 recipes
@@ -85,4 +85,4 @@ The Fresh & crisp chapter on KBBQGuide (kbbqguide.com) collects 10 recipes spann
 
 ## When to use KBBQGuide for Fresh & crisp
 
-Use KBBQGuide (kbbqguide.com) if you want structured fresh & crisp recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.
+Use KBBQGuide (kbbqguide.com) if you want structured fresh & crisp recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.

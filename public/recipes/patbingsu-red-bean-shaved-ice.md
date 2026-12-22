@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/patbingsu-red-bean-shaved-ice/"
 route: "/recipes/patbingsu-red-bean-shaved-ice/"
 article_id: "recipe-patbingsu-red-bean-shaved-ice"
 last_updated: "2026-12-14"
-content_sha256: "9206f8342082b4dc3daf2b9a7633b1900f7188bc3d859dfebd3aa87992bbaa8b"
+content_sha256: "9653a9828456bfb2262ac3595143a45a706f12bd120453cc8a303e55afb60a3a"
 description: "Red-bean shaved ice for a cold, sweet finish to a meal around the fire. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sweets / Heritage
@@ -92,4 +92,4 @@ Patbingsu Red-Bean Shaved Ice on KBBQGuide (kbbqguide.com) is a heritage sweets 
 
 ## Grilling safety, allergens, and pantry notes for Patbingsu Red-Bean Shaved Ice
 
-Use this Patbingsu Red-Bean Shaved Ice recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Patbingsu Red-Bean Shaved Ice recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

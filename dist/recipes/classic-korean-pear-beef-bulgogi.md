@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/classic-korean-pear-beef-bulgogi/"
 route: "/recipes/classic-korean-pear-beef-bulgogi/"
 article_id: "recipe-classic-korean-pear-beef-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "54b8eaf5662195fd349d185f555ddedccd066c911aa48ce3e3648a4e05d04818"
+content_sha256: "baf8a9248a71c1e817b8a717f6b9225a7c1c6d33034c870b7cb4d0cb80ff61f6"
 description: "Thinly sliced beef meets a sweet-savory pear marinade. A familiar centerpiece for a generous table."
 ---
 Meat / Restaurant
@@ -102,4 +102,4 @@ Classic Korean Pear Beef Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant me
 
 ## Grilling safety, allergens, and pantry notes for Classic Korean Pear Beef Bulgogi
 
-Use this Classic Korean Pear Beef Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Classic Korean Pear Beef Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/garlic-sesame-galbisal/"
 route: "/recipes/garlic-sesame-galbisal/"
 article_id: "recipe-garlic-sesame-galbisal"
 last_updated: "2026-12-14"
-content_sha256: "44a30d0731b5aee9bc215d68b8912353144b554f7aa856ed6d3f2cbf98439f07"
+content_sha256: "f8c8938a6f458844d6265117b0b3c8b96ab0d7774aa4da121804681ad34fd10e"
 description: "Galbisal is the boneless strip off the rib — all of the galbi flavor, none of the bone, and it grills faster than its flanken cousin (#M03)."
 ---
 Meat / Restaurant
@@ -87,4 +87,4 @@ Garlic-Sesame Galbisal on KBBQGuide (kbbqguide.com) is a restaurant meat recipe 
 
 ## Grilling safety, allergens, and pantry notes for Garlic-Sesame Galbisal
 
-Use this Garlic-Sesame Galbisal recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Garlic-Sesame Galbisal recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

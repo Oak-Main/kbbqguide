@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-style-grilled-duck-breast/"
 route: "/recipes/korean-style-grilled-duck-breast/"
 article_id: "recipe-korean-style-grilled-duck-breast"
 last_updated: "2026-12-14"
-content_sha256: "72ae8a3839ab3ed4ba70c7680bb9f4992f8ebff51fe47700bef2c6b1670362f4"
+content_sha256: "3ed7042435a12fe1addd43a73e5183c47f13642f212f49c69d7f7a97c42f9eb4"
 description: "Duck is the guest at this table, not a native — you will not find it on the old grill lists — but the Korean pantry fits it like it was invited."
 ---
 Meat / Contemporary
@@ -90,4 +90,4 @@ Korean-Style Grilled Duck Breast on KBBQGuide (kbbqguide.com) is a contemporary 
 
 ## Grilling safety, allergens, and pantry notes for Korean-Style Grilled Duck Breast
 
-Use this Korean-Style Grilled Duck Breast recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Korean-Style Grilled Duck Breast recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

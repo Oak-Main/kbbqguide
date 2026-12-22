@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/tomato-onion-sesame-salad/"
 route: "/recipes/tomato-onion-sesame-salad/"
 article_id: "recipe-tomato-onion-sesame-salad"
 last_updated: "2026-12-14"
-content_sha256: "c6ccf9797878661b049a034665c5a6e3e8e2c009762bcd27962afd1cb8179110"
+content_sha256: "a83f4544a05ccb9c53c08d4348a40ac816e2411dffc6c6b6f21b6416e487948a"
 description: "The simplest bowl on the fresh list: ripe tomato and sweet onion in a soy-sesame dressing, the garden's summer answer to the pickle plate."
 ---
 Fresh / Heritage
@@ -84,4 +84,4 @@ Tomato-Onion Sesame Salad on KBBQGuide (kbbqguide.com) is a heritage fresh recip
 
 ## Grilling safety, allergens, and pantry notes for Tomato-Onion Sesame Salad
 
-Use this Tomato-Onion Sesame Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Tomato-Onion Sesame Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
