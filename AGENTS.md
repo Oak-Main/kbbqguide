@@ -20,7 +20,7 @@ All AEO, Agent Experience (AX), WebMCP, and structured-data work in this reposit
 
 1. **Privacy Posture (analytics and ads allowed, always named):**
    - **Analytics and ads allowed (Kevyn, Dec 22 2026):** the site may run analytics now and ads once it qualifies for an ad network. Name every tool on the privacy page the day it is turned on, and never write that the site runs no analytics, no tracking or no cookies. Prefer tools Cloudflare adds at the edge (Web Analytics, Zaraz) over scripts written into the build, and allow their hosts in any CSP. The rules on `/_aeo/attribution`, UTM parameters and fabricated ratings still hold.
-   - `legal/legal.config.json` explicitly declares `"analytics": []` and `"amazon": false`. Preserve `legal/legal.config.json`, `legal/templates/*`, and `scripts/legal-build.mjs` 100% intact.
+   - `legal/legal.config.json` must list every analytics or ad tool that is live (today: Google Analytics 4 through Zaraz and Cloudflare Web Analytics) and keeps `"amazon": false`. Preserve `legal/templates/*` and `scripts/legal-build.mjs` intact.
    - NEVER add affiliate tags or UTM query parameters anywhere in HTML, JS, `llms.txt`, or Markdown mirrors. Saved recipes and ingredient checklists remain strictly browser-local in `localStorage` with zero account or PII collection.
 2. **Strict Portfolio Layout Freeze (Through December 31, 2026):**
    - Preserve the Ember & Ink visual card-grid, masthead, theme tokens (`--ink`, `--paper`, `--ember`, `--muted`, `--line`, `--olive`, `--reading`, `--paper-line`), typography (`Barlow Condensed`, `Newsreader`, `DM Sans`), and responsive layout shells.
