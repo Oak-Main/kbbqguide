@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-gochujang-galbi/"
 route: "/recipes/spicy-gochujang-galbi/"
 article_id: "recipe-spicy-gochujang-galbi"
 last_updated: "2026-12-14"
-content_sha256: "73650bbd1ef99ef0b04658b39b74f1761e11a3127207f582100914d81b3d0cb3"
+content_sha256: "bd01b6682909d59317d6fb3bd57d4fbe15e247c5ae1a9afac579cd63de32348e"
 description: "Spicy Gochujang Galbi. Plain language first, per this site's standing rule: gochujang-marinated beef is not \"bulgogi with gochujang.\""
 ---
 Meat / Restaurant
@@ -90,4 +90,4 @@ Spicy Gochujang Galbi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (
 
 ## Grilling safety, allergens, and pantry notes for Spicy Gochujang Galbi
 
-Use this Spicy Gochujang Galbi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Spicy Gochujang Galbi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

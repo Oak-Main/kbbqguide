@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/myeolchi-bokkeum-stir-fried-anchov
 route: "/recipes/myeolchi-bokkeum-stir-fried-anchovies/"
 article_id: "recipe-myeolchi-bokkeum-stir-fried-anchovies"
 last_updated: "2026-12-14"
-content_sha256: "a8e7c4f77e167e8ec3cb2ad2bd9c3309b9d0ffe92bdc6a799a7859002a9e1169"
+content_sha256: "94b5d7a034ee48df3ffa753827cc2053017876a8a922173c46c2508b263d039a"
 description: "Dried baby anchovies, toasted in a pan with garlic, soy, and sweetness until they turn from stiff to crisp-chewy, glazed and sesame-dusted."
 ---
 Banchan / Heritage
@@ -87,4 +87,4 @@ Myeolchi Bokkeum Stir-Fried Anchovies on KBBQGuide (kbbqguide.com) is a heritage
 
 ## Grilling safety, allergens, and pantry notes for Myeolchi Bokkeum Stir-Fried Anchovies
 
-Use this Myeolchi Bokkeum Stir-Fried Anchovies recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Myeolchi Bokkeum Stir-Fried Anchovies recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

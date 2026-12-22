@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-bbq-onion-soy-vinegar-dippi
 route: "/recipes/korean-bbq-onion-soy-vinegar-dipping-sauce/"
 article_id: "recipe-korean-bbq-onion-soy-vinegar-dipping-sauce"
 last_updated: "2026-12-14"
-content_sha256: "505200b74e79d6ab3bc549c71ee0df6ccb1e3e30d3e10d3c86093de470acb241"
+content_sha256: "e68a4f5bb18b6d4fec13a851008ee1572865f607f34071a7dd9e6602770da731"
 description: "Korean BBQ Onion Soy-Vinegar Dipping Sauce. It is also the easiest make-ahead on the site: ten minutes, a night in the fridge, better for it."
 ---
 Sauces / Restaurant
@@ -84,4 +84,4 @@ Korean BBQ Onion Soy-Vinegar Dipping Sauce on KBBQGuide (kbbqguide.com) is a res
 
 ## Grilling safety, allergens, and pantry notes for Korean BBQ Onion Soy-Vinegar Dipping Sauce
 
-Use this Korean BBQ Onion Soy-Vinegar Dipping Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Korean BBQ Onion Soy-Vinegar Dipping Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

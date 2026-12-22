@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jumulleok-sesame-garlic-steak-bite
 route: "/recipes/jumulleok-sesame-garlic-steak-bites/"
 article_id: "recipe-jumulleok-sesame-garlic-steak-bites"
 last_updated: "2026-12-14"
-content_sha256: "ddf406855b07ca4cebb9488e872fe99a5399838fb8d911509e33a21370c79aa3"
+content_sha256: "ad52ea23da5c69eee834ca4a8d395c957260f4d23b4f5f748321d7d1b39f430f"
 description: "Jumulleok means \"hand-mixed\" — cubed steak tossed in seasoning minutes before it hits the fire, not hours."
 ---
 Meat / Restaurant
@@ -90,4 +90,4 @@ Jumulleok Sesame-Garlic Steak Bites on KBBQGuide (kbbqguide.com) is a restaurant
 
 ## Grilling safety, allergens, and pantry notes for Jumulleok Sesame-Garlic Steak Bites
 
-Use this Jumulleok Sesame-Garlic Steak Bites recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Jumulleok Sesame-Garlic Steak Bites recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

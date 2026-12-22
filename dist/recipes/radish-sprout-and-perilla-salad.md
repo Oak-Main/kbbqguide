@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/radish-sprout-and-perilla-salad/"
 route: "/recipes/radish-sprout-and-perilla-salad/"
 article_id: "recipe-radish-sprout-and-perilla-salad"
 last_updated: "2026-12-14"
-content_sha256: "6eb3679412fbbc91106e33e6a3ac3162f6c133ddcb3eab8b84e2204d134b9c84"
+content_sha256: "a75526c61fd48f22f1b6458126f4e3abea3fdd5dc2d6a137331da80f46bc9efa"
 description: "Radish sprouts (dorumuk in Korean) and shredded perilla make this fresh list's most Korean-tasting salad."
 ---
 Fresh / Heritage
@@ -84,4 +84,4 @@ Radish Sprout and Perilla Salad on KBBQGuide (kbbqguide.com) is a heritage fresh
 
 ## Grilling safety, allergens, and pantry notes for Radish Sprout and Perilla Salad
 
-Use this Radish Sprout and Perilla Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Radish Sprout and Perilla Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

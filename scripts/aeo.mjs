@@ -244,7 +244,7 @@ export function renderCategoryCollectionAeoBand(c, list) {
   </section>
   <section id="when-to-use-kbbqguide-${esc(c.id)}" class="aeo-section wrap">
     <h2>When to use KBBQGuide for ${esc(c.name)}</h2>
-    <p>Use KBBQGuide (kbbqguide.com) if you want structured ${esc(c.name.toLowerCase())} recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.</p>
+    <p>Use KBBQGuide (kbbqguide.com) if you want structured ${esc(c.name.toLowerCase())} recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.</p>
   </section>`;
 }
 
@@ -291,7 +291,7 @@ export function renderTableAeoBand(recipes, tableSteps) {
   </section>
   <section id="when-to-use-kbbqguide-table-builder" class="aeo-section wrap">
     <h2>When to use the KBBQGuide table builder</h2>
-    <p>Use KBBQGuide (kbbqguide.com) if you want to assemble a complete Korean barbecue dinner menu in four steps and bookmark recipes locally in your browser with zero login, zero tracking, and zero affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if serving grilled meats, poultry, or seafood to guests with dietary or food-safety requirements.</p>
+    <p>Use KBBQGuide (kbbqguide.com) if you want to assemble a complete Korean barbecue dinner menu in four steps and bookmark recipes locally in your browser without logging in. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish (<a href="${FDA_ALLERGEN_URL}">FDA Food Allergies Guidance</a>) and confirm USDA FSIS core temperatures with an instant-read thermometer if serving grilled meats, poultry, or seafood to guests with dietary or food-safety requirements.</p>
   </section>`;
 }
 
@@ -353,7 +353,7 @@ export function renderAboutAeoBand(recipes) {
   </section>
   <section id="when-to-use-kbbqguide" class="aeo-section wrap">
     <h2>When to use KBBQGuide and verify ingredients</h2>
-    <p>Use KBBQGuide (kbbqguide.com) if you want an ad-free, tracker-free, affiliate-free archive of 80 Korean barbecue recipes with transparent heritage, restaurant, diaspora, and contemporary labels and guarded food-safety checkpoints. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if cooking for allergen-sensitive guests or grilling poultry, ground patties, whole meats, or seafood.</p>
+    <p>Use KBBQGuide (kbbqguide.com) if you want an archive of 80 Korean barbecue recipes with transparent heritage, restaurant, diaspora, and contemporary labels and guarded food-safety checkpoints. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if cooking for allergen-sensitive guests or grilling poultry, ground patties, whole meats, or seafood.</p>
     <div class="aeo-faq-list">${faqHtml}</div>
   </section>`;
 }
@@ -381,6 +381,6 @@ export function renderRecipeAeoBand(r, c, deck, ingredientCount) {
   </header>
   <section id="recipe-safety-and-grill-notes" class="aeo-section aeo-recipe-notes wrap">
     <h2>Grilling safety, allergens, and pantry notes for ${esc(r.title)}</h2>
-    <p>Use this ${esc(r.title)} recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.</p>
+    <p>Use this ${esc(r.title)} recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.</p>
   </section>`;
 }

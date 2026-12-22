@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doraji-muchim-spicy-bellflower-roo
 route: "/recipes/doraji-muchim-spicy-bellflower-root/"
 article_id: "recipe-doraji-muchim-spicy-bellflower-root"
 last_updated: "2026-12-14"
-content_sha256: "0b216fc65c4e6ce36e20d2d2f2d05dc8aa35a7c428fb17d0d5632f8a1451963c"
+content_sha256: "ae02b6b194fbe9a05f17b6533d1bf67a71e0551523526d2dc062311466d81742"
 description: "Doraji — bellflower root, the white twisted ribbons of the doraji plant — is the banchan that tastes like the mountain apothecary."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Doraji Muchim Spicy Bellflower Root on KBBQGuide (kbbqguide.com) is a heritage b
 
 ## Grilling safety, allergens, and pantry notes for Doraji Muchim Spicy Bellflower Root
 
-Use this Doraji Muchim Spicy Bellflower Root recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Doraji Muchim Spicy Bellflower Root recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

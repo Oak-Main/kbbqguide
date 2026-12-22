@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochugaru-yuja-cabbage-slaw/"
 route: "/recipes/gochugaru-yuja-cabbage-slaw/"
 article_id: "recipe-gochugaru-yuja-cabbage-slaw"
 last_updated: "2026-12-14"
-content_sha256: "45d525fd4366afe2b38548829e7dcaffb144233d39c8d22e5589b15d5ec67450"
+content_sha256: "bbeaaa9bddeb033ad2293a57689495cd27d5ecb6a6615328ba1966e502f74c1c"
 description: "Gochugaru-Yuja Cabbage Slaw. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Contemporary
@@ -84,4 +84,4 @@ Gochugaru-Yuja Cabbage Slaw on KBBQGuide (kbbqguide.com) is a contemporary fresh
 
 ## Grilling safety, allergens, and pantry notes for Gochugaru-Yuja Cabbage Slaw
 
-Use this Gochugaru-Yuja Cabbage Slaw recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gochugaru-Yuja Cabbage Slaw recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

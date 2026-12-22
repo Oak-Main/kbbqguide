@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/banchan/"
 route: "/collections/banchan/"
 article_id: "kbbqguide-collection-banchan"
 last_updated: "2026-12-14"
-content_sha256: "d0924a68a774c0c93cc76a02dbe413507fc2f08d49cfff2925ae97535c1183ec"
+content_sha256: "10b64448f62761b77d421cd76a1d34943b2b21b14cd7a5a1b89be42a16a3b965"
 description: "Browse 25 Korean banchan recipes, from baechu kimchi and braised tofu to steamed eggs and seasoned spinach. Complete your Korean BBQ table."
 ---
 Chapter 03 / 25 recipes
@@ -145,4 +145,4 @@ The Banchan chapter on KBBQGuide (kbbqguide.com) collects 25 recipes spanning fe
 
 ## When to use KBBQGuide for Banchan
 
-Use KBBQGuide (kbbqguide.com) if you want structured banchan recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.
+Use KBBQGuide (kbbqguide.com) if you want structured banchan recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.

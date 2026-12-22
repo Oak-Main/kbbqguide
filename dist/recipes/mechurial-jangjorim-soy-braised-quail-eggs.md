@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/mechurial-jangjorim-soy-braised-qu
 route: "/recipes/mechurial-jangjorim-soy-braised-quail-eggs/"
 article_id: "recipe-mechurial-jangjorim-soy-braised-quail-eggs"
 last_updated: "2026-12-14"
-content_sha256: "7c77ecc71362582a5bf710d07ae3c8fbd726d22f8f8f4a41e45990a547e16f42"
+content_sha256: "2e48d9b6a9bb12bc66c9bfd4ae0d42f6723c67a7073aab8157478d09710458a4"
 description: "Mechurial Jangjorim Soy-Braised Quail Eggs. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Mechurial Jangjorim Soy-Braised Quail Eggs on KBBQGuide (kbbqguide.com) is a her
 
 ## Grilling safety, allergens, and pantry notes for Mechurial Jangjorim Soy-Braised Quail Eggs
 
-Use this Mechurial Jangjorim Soy-Braised Quail Eggs recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Mechurial Jangjorim Soy-Braised Quail Eggs recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

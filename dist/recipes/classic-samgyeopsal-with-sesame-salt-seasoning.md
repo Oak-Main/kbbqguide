@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/classic-samgyeopsal-with-sesame-sa
 route: "/recipes/classic-samgyeopsal-with-sesame-salt-seasoning/"
 article_id: "recipe-classic-samgyeopsal-with-sesame-salt-seasoning"
 last_updated: "2026-12-14"
-content_sha256: "66290d104369c588108620079b73d2b5178427b355a87abe2a2540c35a29c96c"
+content_sha256: "944897910eff17d3dd3a6a5fc9f04368848b4eb3e53a5701c60984e31c8041ce"
 description: "Pork belly, sesame-salt seasoning, and the pleasure of building each bite at the table. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -105,4 +105,4 @@ Classic Samgyeopsal with Sesame-Salt Seasoning on KBBQGuide (kbbqguide.com) is a
 
 ## Grilling safety, allergens, and pantry notes for Classic Samgyeopsal with Sesame-Salt Seasoning
 
-Use this Classic Samgyeopsal with Sesame-Salt Seasoning recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Classic Samgyeopsal with Sesame-Salt Seasoning recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

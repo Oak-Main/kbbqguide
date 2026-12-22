@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/injeolmi-toast-with-ice-cream/"
 route: "/recipes/injeolmi-toast-with-ice-cream/"
 article_id: "recipe-injeolmi-toast-with-ice-cream"
 last_updated: "2026-12-14"
-content_sha256: "7bc33baea1dc3c3324c326bafaa1e99249732f00b01789e25bfd226519e6a825"
+content_sha256: "9381306e7a3ef1e398e884508948aed4c84926c0c59e077f498718aa65af6c0c"
 description: "Injeolmi Toast with Ice Cream. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sweets / Contemporary
@@ -85,4 +85,4 @@ Injeolmi Toast with Ice Cream on KBBQGuide (kbbqguide.com) is a contemporary swe
 
 ## Grilling safety, allergens, and pantry notes for Injeolmi Toast with Ice Cream
 
-Use this Injeolmi Toast with Ice Cream recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Injeolmi Toast with Ice Cream recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

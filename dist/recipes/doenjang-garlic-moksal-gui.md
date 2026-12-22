@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doenjang-garlic-moksal-gui/"
 route: "/recipes/doenjang-garlic-moksal-gui/"
 article_id: "recipe-doenjang-garlic-moksal-gui"
 last_updated: "2026-12-14"
-content_sha256: "b91247a03949814bfec41e9862cf56ae1a0f45ddfa7625d9aa2ec4e676c0aa66"
+content_sha256: "54cf5c91d8db49d9ac0c135fb3890624168c306cccf0e44a7b18f3aacf832c27"
 description: "Moksal — pork collar, the shoulder's marble — is the connoisseur's cut of the tabletop. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -90,4 +90,4 @@ Doenjang-Garlic Moksal Gui on KBBQGuide (kbbqguide.com) is a restaurant meat rec
 
 ## Grilling safety, allergens, and pantry notes for Doenjang-Garlic Moksal Gui
 
-Use this Doenjang-Garlic Moksal Gui recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Doenjang-Garlic Moksal Gui recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

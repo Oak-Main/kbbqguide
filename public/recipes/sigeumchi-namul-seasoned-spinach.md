@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/sigeumchi-namul-seasoned-spinach/"
 route: "/recipes/sigeumchi-namul-seasoned-spinach/"
 article_id: "recipe-sigeumchi-namul-seasoned-spinach"
 last_updated: "2026-12-14"
-content_sha256: "32c3bac026b8ed9138a703f045c25c0a4af12449ce1fb488fab77796211db497"
+content_sha256: "1c76462b1e82676dad36c10904d90e439fbaf3178014801712475d57c8d7fef4"
 description: "Spinach namul is the fastest bowl in the whole banchan tradition: blanch, squeeze, dress. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Sigeumchi Namul Seasoned Spinach on KBBQGuide (kbbqguide.com) is a heritage banc
 
 ## Grilling safety, allergens, and pantry notes for Sigeumchi Namul Seasoned Spinach
 
-Use this Sigeumchi Namul Seasoned Spinach recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Sigeumchi Namul Seasoned Spinach recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

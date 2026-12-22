@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/musaengchae-spicy-radish-salad/"
 route: "/recipes/musaengchae-spicy-radish-salad/"
 article_id: "recipe-musaengchae-spicy-radish-salad"
 last_updated: "2026-12-14"
-content_sha256: "ee8a614e0bb6188472160bd62483c3448455242ac0e8256b59077814cfc1dc8b"
+content_sha256: "edadf44fbfbe5555cc42a698cb0e5dd75eae713c61ffca18ff945e9e72af4849"
 description: "Musaengchae Spicy Radish Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -84,4 +84,4 @@ Musaengchae Spicy Radish Salad on KBBQGuide (kbbqguide.com) is a heritage bancha
 
 ## Grilling safety, allergens, and pantry notes for Musaengchae Spicy Radish Salad
 
-Use this Musaengchae Spicy Radish Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Musaengchae Spicy Radish Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

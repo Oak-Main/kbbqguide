@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/sauces/"
 route: "/collections/sauces/"
 article_id: "kbbqguide-collection-sauces"
 last_updated: "2026-12-14"
-content_sha256: "e1c4547bea38e07e367d7d4f9ba5635c4a26b7b56e996aa1957a1841523e5991"
+content_sha256: "0d45d4dd02462f32cce2e2b250fd45ffa23d29d42ac859dda37f17ca7030fec9"
 description: "Make 5 Korean BBQ dipping sauces, including ssamjang, sesame-oil salt dip, cho-gochujang, and scallion-soy sauce. Find ingredients and methods."
 ---
 Chapter 05 / 5 recipes
@@ -62,4 +62,4 @@ The Sauces & dips chapter on KBBQGuide (kbbqguide.com) collects 5 recipes spanni
 
 ## When to use KBBQGuide for Sauces & dips
 
-Use KBBQGuide (kbbqguide.com) if you want structured sauces & dips recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.
+Use KBBQGuide (kbbqguide.com) if you want structured sauces & dips recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.

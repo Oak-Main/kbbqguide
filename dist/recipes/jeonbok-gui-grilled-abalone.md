@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/jeonbok-gui-grilled-abalone/"
 route: "/recipes/jeonbok-gui-grilled-abalone/"
 article_id: "recipe-jeonbok-gui-grilled-abalone"
 last_updated: "2026-12-14"
-content_sha256: "cdb2bdc800b688a8480e023d55b2c270cd684a684bdab29bc3471b20dd3967fb"
+content_sha256: "9860e2f0018884060001b888c0d99943fdd5d8a705dd955427c71d7f5a99c4bc"
 description: "Jeonbok Gui Grilled Abalone. The whole record is that window, plus the ceremony of serving eight shells, still sizzling, to a table that goes quiet."
 ---
 Seafood / Restaurant
@@ -90,4 +90,4 @@ Jeonbok Gui Grilled Abalone on KBBQGuide (kbbqguide.com) is a restaurant seafood
 
 ## Grilling safety, allergens, and pantry notes for Jeonbok Gui Grilled Abalone
 
-Use this Jeonbok Gui Grilled Abalone recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Jeonbok Gui Grilled Abalone recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

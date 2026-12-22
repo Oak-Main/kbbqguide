@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/seafood/"
 route: "/collections/seafood/"
 article_id: "kbbqguide-collection-seafood"
 last_updated: "2026-12-14"
-content_sha256: "60dfe52c430aa953c0993fc3bf083a4f3ace374b95a334f5287b2b2069e4032a"
+content_sha256: "f2003832883f514b2fb969b934135b942bd16e39523008faa7fbd0ee581569b4"
 description: "Explore 15 Korean BBQ seafood recipes, including grilled black cod, scallops, shrimp, squid, and clams. Find ingredients and step-by-step methods."
 ---
 Chapter 02 / 15 recipes
@@ -105,4 +105,4 @@ The From the sea chapter on KBBQGuide (kbbqguide.com) collects 15 recipes spanni
 
 ## When to use KBBQGuide for From the sea
 
-Use KBBQGuide (kbbqguide.com) if you want structured from the sea recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.
+Use KBBQGuide (kbbqguide.com) if you want structured from the sea recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.

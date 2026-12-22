@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/hobak-bokkeum-stir-fried-zucchini/
 route: "/recipes/hobak-bokkeum-stir-fried-zucchini/"
 article_id: "recipe-hobak-bokkeum-stir-fried-zucchini"
 last_updated: "2026-12-14"
-content_sha256: "89042a3824fafa0fda2738339bdf66a204dfc9bea228447269aea556d0ffe2c3"
+content_sha256: "1e6d21ed418d128116e0d717e7f148364594f1f977cb02d0423ba41448c28b20"
 description: "Hobak bokkeum is the banchan that proves the category's quiet point. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Banchan / Heritage
@@ -85,4 +85,4 @@ Hobak Bokkeum Stir-Fried Zucchini on KBBQGuide (kbbqguide.com) is a heritage ban
 
 ## Grilling safety, allergens, and pantry notes for Hobak Bokkeum Stir-Fried Zucchini
 
-Use this Hobak Bokkeum Stir-Fried Zucchini recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Hobak Bokkeum Stir-Fried Zucchini recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

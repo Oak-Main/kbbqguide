@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gosari-namul-seasoned-fernbrake/"
 route: "/recipes/gosari-namul-seasoned-fernbrake/"
 article_id: "recipe-gosari-namul-seasoned-fernbrake"
 last_updated: "2026-12-14"
-content_sha256: "3d2e72daeb397a2019f876b002b845e8bfc6b72cce715ff2e91e58d7046d6b20"
+content_sha256: "f2d05db7aef86365f41b09dec55e3b8649aadb5e619c12dfc4a08c786d5f2097"
 description: "Gosari — fernbrake, the curled fiddleheads of the bracken fern — is the banchan that connects the Korean table to its mountains."
 ---
 Banchan / Heritage
@@ -86,4 +86,4 @@ Gosari Namul Seasoned Fernbrake on KBBQGuide (kbbqguide.com) is a heritage banch
 
 ## Grilling safety, allergens, and pantry notes for Gosari Namul Seasoned Fernbrake
 
-Use this Gosari Namul Seasoned Fernbrake recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gosari Namul Seasoned Fernbrake recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

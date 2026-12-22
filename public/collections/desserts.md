@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/collections/desserts/"
 route: "/collections/desserts/"
 article_id: "kbbqguide-collection-desserts"
 last_updated: "2026-12-14"
-content_sha256: "5d5d609fd8a660e3b9d26a6b957e4af5a69d13e986cc1baf19f0653a6e260086"
+content_sha256: "1860917386b9c6dc1dc3229124d3ef49bdb5a7881d32b6a37429aa313fd25941"
 description: "Explore 5 Korean desserts and sweet drinks: hotteok, patbingsu, sikhye, yakgwa, and injeolmi toast. Find ingredients and step-by-step methods."
 ---
 Chapter 06 / 5 recipes
@@ -62,4 +62,4 @@ The Something sweet chapter on KBBQGuide (kbbqguide.com) collects 5 recipes span
 
 ## When to use KBBQGuide for Something sweet
 
-Use KBBQGuide (kbbqguide.com) if you want structured something sweet recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters, local saving, and zero tracking or affiliate clutter. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.
+Use KBBQGuide (kbbqguide.com) if you want structured something sweet recipes that fit cleanly into a balanced Korean barbecue menu with client-side tradition filters and local saving. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish ( FDA Food Allergies Guidance ) and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw meats, poultry, or seafood for your table.

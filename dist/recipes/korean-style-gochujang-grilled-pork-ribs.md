@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/korean-style-gochujang-grilled-por
 route: "/recipes/korean-style-gochujang-grilled-pork-ribs/"
 article_id: "recipe-korean-style-gochujang-grilled-pork-ribs"
 last_updated: "2026-12-14"
-content_sha256: "59b4d11a00015f747f228616681ba3962f9b1cf6496afb154ce178428514c67d"
+content_sha256: "5ec4b3039ef0998ed92d70fea87de8fc3fbbe120d29993427a4e0e8623bc544f"
 description: "Korean-Style Gochujang Grilled Pork Ribs. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Contemporary
@@ -88,4 +88,4 @@ Korean-Style Gochujang Grilled Pork Ribs on KBBQGuide (kbbqguide.com) is a conte
 
 ## Grilling safety, allergens, and pantry notes for Korean-Style Gochujang Grilled Pork Ribs
 
-Use this Korean-Style Gochujang Grilled Pork Ribs recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Korean-Style Gochujang Grilled Pork Ribs recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

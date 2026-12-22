@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/classic-ssamjang/"
 route: "/recipes/classic-ssamjang/"
 article_id: "recipe-classic-ssamjang"
 last_updated: "2026-12-14"
-content_sha256: "9448af63def93db6f847b3b21ed0de9fc6ae4e4bd28ce1cd04d9833b486dd8ec"
+content_sha256: "659b2a090da422a96ef1845be2a3636cacc2e7912c8a1a03fff2bec950fd9e81"
 description: "The savory fermented-paste dip that belongs within reach of every lettuce wrap. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sauces / Heritage
@@ -87,4 +87,4 @@ Classic Ssamjang on KBBQGuide (kbbqguide.com) is a heritage sauces recipe (Korea
 
 ## Grilling safety, allergens, and pantry notes for Classic Ssamjang
 
-Use this Classic Ssamjang recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Classic Ssamjang recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

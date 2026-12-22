@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/pajeori-korean-scallion-salad/"
 route: "/recipes/pajeori-korean-scallion-salad/"
 article_id: "recipe-pajeori-korean-scallion-salad"
 last_updated: "2026-12-14"
-content_sha256: "190776afafa420b6136568fff9e310c7ed7030cf847226f3befe93466aeb82e4"
+content_sha256: "84f43d4bfda7b4bea2c517bb0d7932095ad8a985d7769e4348625fe0b7472680"
 description: "Fine strands of seasoned scallion bring a bright counterpoint to the richness of grilled meat. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Heritage
@@ -84,4 +84,4 @@ Pajeori Korean Scallion Salad on KBBQGuide (kbbqguide.com) is a heritage fresh r
 
 ## Grilling safety, allergens, and pantry notes for Pajeori Korean Scallion Salad
 
-Use this Pajeori Korean Scallion Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Pajeori Korean Scallion Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/garlic-scallion-chicken-skewers/"
 route: "/recipes/garlic-scallion-chicken-skewers/"
 article_id: "recipe-garlic-scallion-chicken-skewers"
 last_updated: "2026-12-14"
-content_sha256: "febc74fff8485f3f3880b258a866b5746effeb076bef2fbedd2c3d0d02fbd6da"
+content_sha256: "29fcfc6dd5db3ef66ad1e35b67b590912717955a0d5d0628a02917e18b35a39e"
 description: "Garlic-Scallion Chicken Skewers. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -92,4 +92,4 @@ Garlic-Scallion Chicken Skewers on KBBQGuide (kbbqguide.com) is a restaurant mea
 
 ## Grilling safety, allergens, and pantry notes for Garlic-Scallion Chicken Skewers
 
-Use this Garlic-Scallion Chicken Skewers recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Garlic-Scallion Chicken Skewers recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

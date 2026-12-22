@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/godeungeo-gui-grilled-mackerel/"
 route: "/recipes/godeungeo-gui-grilled-mackerel/"
 article_id: "recipe-godeungeo-gui-grilled-mackerel"
 last_updated: "2026-12-14"
-content_sha256: "7c83144f867892dcac79c8ffe06bc5918c47875dc7247f82cf30cd57e890d9d3"
+content_sha256: "91bcb1f4a35a52d153ff48f634a491b63e4b0973982244f13bb0d48a723a0a05"
 description: "Godeungeo gui — salted mackerel, grilled whole or in cross-cut steaks until the skin crisps and the fat renders — is the fish record of the Korean home table."
 ---
 Seafood / Restaurant
@@ -105,4 +105,4 @@ Godeungeo Gui Grilled Mackerel on KBBQGuide (kbbqguide.com) is a restaurant seaf
 
 ## Grilling safety, allergens, and pantry notes for Godeungeo Gui Grilled Mackerel
 
-Use this Godeungeo Gui Grilled Mackerel recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Godeungeo Gui Grilled Mackerel recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

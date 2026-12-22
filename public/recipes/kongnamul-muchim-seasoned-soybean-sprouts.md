@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/kongnamul-muchim-seasoned-soybean-
 route: "/recipes/kongnamul-muchim-seasoned-soybean-sprouts/"
 article_id: "recipe-kongnamul-muchim-seasoned-soybean-sprouts"
 last_updated: "2026-12-14"
-content_sha256: "b45dc80359c61e99f66784d784c8fd05504e21068a4357e0867b0e2ead769827"
+content_sha256: "d6586242429a6b504eebd193772fdbda387293afe3554c286332c5cc18a13f08"
 description: "Soybean sprouts are the banchan that appears at nearly every Korean meal, including the grill table's — crunchy, nutty, cheap, and ready in fifteen minutes."
 ---
 Banchan / Heritage
@@ -89,4 +89,4 @@ Kongnamul Muchim Seasoned Soybean Sprouts on KBBQGuide (kbbqguide.com) is a heri
 
 ## Grilling safety, allergens, and pantry notes for Kongnamul Muchim Seasoned Soybean Sprouts
 
-Use this Kongnamul Muchim Seasoned Soybean Sprouts recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Kongnamul Muchim Seasoned Soybean Sprouts recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

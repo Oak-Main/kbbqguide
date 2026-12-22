@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gochujang-glazed-grilled-salmon/"
 route: "/recipes/gochujang-glazed-grilled-salmon/"
 article_id: "recipe-gochujang-glazed-grilled-salmon"
 last_updated: "2026-12-14"
-content_sha256: "156560d47079fd7d130f5d244d1a9300b962a558019819b0e3ccd4b7a291f0ab"
+content_sha256: "cc794a7c83469c87326fd511382bc5aeeea4af2634a5f57006dfac7ed70c7065"
 description: "Gochujang-Glazed Grilled Salmon. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -90,4 +90,4 @@ Gochujang-Glazed Grilled Salmon on KBBQGuide (kbbqguide.com) is a contemporary s
 
 ## Grilling safety, allergens, and pantry notes for Gochujang-Glazed Grilled Salmon
 
-Use this Gochujang-Glazed Grilled Salmon recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gochujang-Glazed Grilled Salmon recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/sikhye-sweet-rice-punch/"
 route: "/recipes/sikhye-sweet-rice-punch/"
 article_id: "recipe-sikhye-sweet-rice-punch"
 last_updated: "2026-12-14"
-content_sha256: "027f091c6b4956230cc182ced29d1383cb81273c4b61fdd2d371dfcb6ff279d8"
+content_sha256: "47116201a73fa2384724a4ba826fb36d9b95ca1eeb76e09617b4a5f811b590b0"
 description: "A sweet rice drink to close the meal, with time and malt at the heart of the preparation. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Sweets / Heritage
@@ -85,4 +85,4 @@ Sikhye Sweet Rice Punch on KBBQGuide (kbbqguide.com) is a heritage sweets recipe
 
 ## Grilling safety, allergens, and pantry notes for Sikhye Sweet Rice Punch
 
-Use this Sikhye Sweet Rice Punch recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Sikhye Sweet Rice Punch recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

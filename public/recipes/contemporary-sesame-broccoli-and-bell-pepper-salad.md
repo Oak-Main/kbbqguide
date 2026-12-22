@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/contemporary-sesame-broccoli-and-b
 route: "/recipes/contemporary-sesame-broccoli-and-bell-pepper-salad/"
 article_id: "recipe-contemporary-sesame-broccoli-and-bell-pepper-salad"
 last_updated: "2026-12-14"
-content_sha256: "d712565ae27214080634d8a3fb82f318f36b12ea0d38f35b45a9fde7bcf6d4ad"
+content_sha256: "fdcfd01885c2c9d44064e50cfda512c5474852bf55fbfa71cc80051b7b259a4b"
 description: "Contemporary Sesame Broccoli and Bell Pepper Salad. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Fresh / Contemporary
@@ -84,4 +84,4 @@ Contemporary Sesame Broccoli and Bell Pepper Salad on KBBQGuide (kbbqguide.com) 
 
 ## Grilling safety, allergens, and pantry notes for Contemporary Sesame Broccoli and Bell Pepper Salad
 
-Use this Contemporary Sesame Broccoli and Bell Pepper Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Contemporary Sesame Broccoli and Bell Pepper Salad recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/contemporary-doenjang-gochujang-la
 route: "/recipes/contemporary-doenjang-gochujang-lamb-shoulder/"
 article_id: "recipe-contemporary-doenjang-gochujang-lamb-shoulder"
 last_updated: "2026-12-14"
-content_sha256: "61280216333e7cb6f8134f7ec653d94304c6cf813adbec9330830e84d8f94dfb"
+content_sha256: "02d11a92e39cca0aa6417b18157ea3fee7aef673bd817d72f2b14d718766a4c9"
 description: "Lamb is the newest voice at this grill — absent from the old lists, fully at home in the modern pantry — and it asks for the two pastes at once."
 ---
 Meat / Contemporary
@@ -88,4 +88,4 @@ Contemporary Doenjang-Gochujang Lamb Shoulder on KBBQGuide (kbbqguide.com) is a 
 
 ## Grilling safety, allergens, and pantry notes for Contemporary Doenjang-Gochujang Lamb Shoulder
 
-Use this Contemporary Doenjang-Gochujang Lamb Shoulder recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Contemporary Doenjang-Gochujang Lamb Shoulder recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

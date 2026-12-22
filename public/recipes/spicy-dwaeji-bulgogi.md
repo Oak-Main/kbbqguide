@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/spicy-dwaeji-bulgogi/"
 route: "/recipes/spicy-dwaeji-bulgogi/"
 article_id: "recipe-spicy-dwaeji-bulgogi"
 last_updated: "2026-12-14"
-content_sha256: "d3b64ec0fbd37e449eac35a94fe7e0757a88ed0fb045e9dea51ee7ed6ae3821d"
+content_sha256: "b385ba9ad6ed544046caee921d7d24a00e998c9b424a3bc0075cf1c88e646d57"
 description: "Dwaeji bulgogi is pork's answer to the bulgogi (#M01) idea, dressed in the yangnyeom lane's red paste."
 ---
 Meat / Restaurant
@@ -103,4 +103,4 @@ Spicy Dwaeji Bulgogi on KBBQGuide (kbbqguide.com) is a restaurant meat recipe (K
 
 ## Grilling safety, allergens, and pantry notes for Spicy Dwaeji Bulgogi
 
-Use this Spicy Dwaeji Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Spicy Dwaeji Bulgogi recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

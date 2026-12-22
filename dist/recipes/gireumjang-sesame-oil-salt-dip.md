@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip/"
 route: "/recipes/gireumjang-sesame-oil-salt-dip/"
 article_id: "recipe-gireumjang-sesame-oil-salt-dip"
 last_updated: "2026-12-14"
-content_sha256: "673afe260eca335a644f86bb6cf4733fa1284e860f3c51b8c97ab5bbab027d99"
+content_sha256: "91f430211b60298521a063b7f88ffe8cb1c02542d63b33461f689639705a5d77"
 description: "Gireumjang is three ingredients and a warning that it looks like nothing: toasted sesame oil, coarse salt, and black pepper."
 ---
 Sauces / Heritage
@@ -86,4 +86,4 @@ Gireumjang Sesame-Oil Salt Dip on KBBQGuide (kbbqguide.com) is a heritage sauces
 
 ## Grilling safety, allergens, and pantry notes for Gireumjang Sesame-Oil Salt Dip
 
-Use this Gireumjang Sesame-Oil Salt Dip recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Gireumjang Sesame-Oil Salt Dip recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/garlic-scallion-grilled-mussels/"
 route: "/recipes/garlic-scallion-grilled-mussels/"
 article_id: "recipe-garlic-scallion-grilled-mussels"
 last_updated: "2026-12-14"
-content_sha256: "618665ad3c560a3f708165c7d410a519d1eb4e774df2543527b960cf8c1c9527"
+content_sha256: "ea2dea62560ab03163055aa62015b2dad156f7638cf6baf22303e6e4f766ead9"
 description: "Garlic-Scallion Grilled Mussels. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Restaurant
@@ -91,4 +91,4 @@ Garlic-Scallion Grilled Mussels on KBBQGuide (kbbqguide.com) is a restaurant sea
 
 ## Grilling safety, allergens, and pantry notes for Garlic-Scallion Grilled Mussels
 
-Use this Garlic-Scallion Grilled Mussels recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Garlic-Scallion Grilled Mussels recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

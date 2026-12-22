@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doenjang-glazed-grilled-black-cod/
 route: "/recipes/doenjang-glazed-grilled-black-cod/"
 article_id: "recipe-doenjang-glazed-grilled-black-cod"
 last_updated: "2026-12-14"
-content_sha256: "6d7d86a8d4467c1deca32da4450536eba9130b7afa1f680f1602d28089e08f3f"
+content_sha256: "5df4b62e435a1ed9654de526e9b4482a323c93c5d9db26a911cd3c491721f017"
 description: "Rich black cod and the savory depth of doenjang, brought together over the grill. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -105,4 +105,4 @@ Doenjang-Glazed Grilled Black Cod on KBBQGuide (kbbqguide.com) is a contemporary
 
 ## Grilling safety, allergens, and pantry notes for Doenjang-Glazed Grilled Black Cod
 
-Use this Doenjang-Glazed Grilled Black Cod recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Doenjang-Glazed Grilled Black Cod recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

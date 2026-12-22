@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/yangnyeom-ganjang-scallion-soy-dip
 route: "/recipes/yangnyeom-ganjang-scallion-soy-dipping-sauce/"
 article_id: "recipe-yangnyeom-ganjang-scallion-soy-dipping-sauce"
 last_updated: "2026-12-14"
-content_sha256: "74e57b23d2a71b4df2b05fee789382a1d443a42a7ba5eebaebcf99354645b4c6"
+content_sha256: "a87ace57f4b454b889b25123e6819ce4aa90b83c5af099720da18a6271e60ee6"
 description: "Yangnyeom ganjang — seasoned soy — is the scallion-forward soy dip that the fast records run on."
 ---
 Sauces / Heritage
@@ -84,4 +84,4 @@ Yangnyeom Ganjang Scallion-Soy Dipping Sauce on KBBQGuide (kbbqguide.com) is a h
 
 ## Grilling safety, allergens, and pantry notes for Yangnyeom Ganjang Scallion-Soy Dipping Sauce
 
-Use this Yangnyeom Ganjang Scallion-Soy Dipping Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Yangnyeom Ganjang Scallion-Soy Dipping Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

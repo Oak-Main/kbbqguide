@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/maneul-jangajji-soy-pickled-garlic
 route: "/recipes/maneul-jangajji-soy-pickled-garlic/"
 article_id: "recipe-maneul-jangajji-soy-pickled-garlic"
 last_updated: "2026-12-14"
-content_sha256: "9a662d779b702e7aca735cfe786076a16ff8413dbd03d26353c00516afd1989d"
+content_sha256: "b90682d9ca43bc782aab4a960ac26052f4b72e25e6d885254a7123c29415f25e"
 description: "Whole garlic cloves, peeled and sunk into a soy-vinegar brine, wait a week and turn into something the raw clove never promised."
 ---
 Banchan / Heritage
@@ -87,4 +87,4 @@ Maneul Jangajji Soy-Pickled Garlic on KBBQGuide (kbbqguide.com) is a heritage ba
 
 ## Grilling safety, allergens, and pantry notes for Maneul Jangajji Soy-Pickled Garlic
 
-Use this Maneul Jangajji Soy-Pickled Garlic recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Maneul Jangajji Soy-Pickled Garlic recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

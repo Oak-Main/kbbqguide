@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/doenjang-butter-grilled-scallops/"
 route: "/recipes/doenjang-butter-grilled-scallops/"
 article_id: "recipe-doenjang-butter-grilled-scallops"
 last_updated: "2026-12-14"
-content_sha256: "4a46b4e3c0dceac37fa883506d295830475068e288ebee2f9c399aa864bc1384"
+content_sha256: "2ffc0a95c5bb0cd6e98228198d98df28025057ec75dabd03afea987bb3fe25dd"
 description: "Grilled scallops with a contemporary pairing of butter and fermented soybean paste. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Seafood / Contemporary
@@ -90,4 +90,4 @@ Doenjang-Butter Grilled Scallops on KBBQGuide (kbbqguide.com) is a contemporary 
 
 ## Grilling safety, allergens, and pantry notes for Doenjang-Butter Grilled Scallops
 
-Use this Doenjang-Butter Grilled Scallops recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Doenjang-Butter Grilled Scallops recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.

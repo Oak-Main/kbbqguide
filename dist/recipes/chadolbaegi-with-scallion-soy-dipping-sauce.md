@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/chadolbaegi-with-scallion-soy-dipp
 route: "/recipes/chadolbaegi-with-scallion-soy-dipping-sauce/"
 article_id: "recipe-chadolbaegi-with-scallion-soy-dipping-sauce"
 last_updated: "2026-12-14"
-content_sha256: "970d9607d11b4d982975739e0be264775a44acb94b77d9baa2045534066890a1"
+content_sha256: "9111cb914382bf2981e207dc04cc9ae8236810f770a9a680518ba7d5e4fdb428"
 description: "Chadolbaegi — paper-thin frozen beef brisket shavings — is the tabletop grill's speed round. Find the ingredients, step-by-step method, and cooking notes."
 ---
 Meat / Restaurant
@@ -88,4 +88,4 @@ Chadolbaegi with Scallion-Soy Dipping Sauce on KBBQGuide (kbbqguide.com) is a re
 
 ## Grilling safety, allergens, and pantry notes for Chadolbaegi with Scallion-Soy Dipping Sauce
 
-Use this Chadolbaegi with Scallion-Soy Dipping Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist with zero tracking or affiliate links. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
+Use this Chadolbaegi with Scallion-Soy Dipping Sauce recipe on KBBQGuide (kbbqguide.com) if you want preserved ingredient measurements, step-by-step checkpoints, troubleshooting guidance, and a browser-local checklist. Check packaged sauce allergen labels for soy, wheat, sesame, or shellfish and confirm USDA FSIS core temperatures with an instant-read thermometer if preparing raw proteins—verifying 145°F (63°C) plus a 3-minute rest for whole cuts, 160°F (71°C) for ground patties, 165°F (74°C) for chicken or duck, and 145°F (63°C) for finfish.
