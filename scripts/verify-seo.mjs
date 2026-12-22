@@ -54,4 +54,9 @@ const xml=load(await read('dist/sitemap.xml'),{xmlMode:true});
 assert.equal(xml('url').length,canonicals.size);
 assert.equal(xml('image\\:image').length,recipes.length);
 for(const el of xml('url>loc').toArray())assert(canonicals.has(xml(el).text()));
+// Addresses from the previous site (/recipes/<collection>/<slug>/) are still in Google's index: keep them forwarding.
+const {redirects}=JSON.parse(await read('vercel.json'));
+const oldRecipe=redirects.find(r=>r.destination==='/recipes/:slug/'),oldCollection=redirects.find(r=>r.destination==='/collections/:category/');
+for(const item of await readdir(path.join(root,'dist/collections'),{withFileTypes:true}))if(item.isDirectory())for(const rule of [oldRecipe,oldCollection])assert(rule.source.match(/\(([^)]+)\)/)[1].split('|').includes(item.name),`Old ${item.name} addresses are not redirected`);
+for(const rule of redirects)assert.equal(rule.statusCode,301);
 console.log(`PASS SEO: ${canonicals.size} unique indexable pages; ${recipeCount} Recipe schemas; ${collections} collection lists; ${variants} AVIF variants from unchanged masters; ${references} image references; breadcrumbs, step anchors, previews, font preloads and image sitemap.`);
