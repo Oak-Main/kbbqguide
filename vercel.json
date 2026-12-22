@@ -2,6 +2,23 @@
   "outputDirectory": "dist",
   "buildCommand": "pnpm build",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/recipes/:category(banchan|desserts|fresh|grilled-meat|sauces|seafood)/:slug{/}?",
+      "destination": "/recipes/:slug/",
+      "statusCode": 301
+    },
+    {
+      "source": "/recipes/:category(banchan|desserts|fresh|grilled-meat|sauces|seafood){/}?",
+      "destination": "/collections/:category/",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy{/}?",
+      "destination": "/privacy/",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/images/optimized/(.*)",
