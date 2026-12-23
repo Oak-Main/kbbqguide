@@ -1,2 +1,8 @@
 allowBuilds:
   sharp: true
+
+# Patched versions of packages with published advisories (pnpm audit, 2026-12-22).
+# Remove a line once the parent package asks for the patched version itself.
+overrides:
+  'semver@>=7.0.0 <7.8.6': 7.8.6
+  'undici@>=7.0.0 <7.30.1': 7.30.1
