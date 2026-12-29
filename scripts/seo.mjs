@@ -176,7 +176,7 @@ export async function enhanceSite({root, recipes, images, editorial, domain, bra
     const org = {'@type':'Organization','@id':`${domain}/#organization`,name:'Oak and Main Developers LLC',alternateName:gochujang?'Gochujang — The Seoul Table':'KBBQGuide — Ember & Ink',url:`${domain}/`,email:'admin@oakandmain.dev'};
     const website = {'@type':'WebSite','@id':`${domain}/#website`,url:`${domain}/`,name:brand,alternateName:gochujang?'Gochujang — The Seoul Table':'KBBQGuide — Ember & Ink',inLanguage:'en',publisher:{'@id':org['@id']}};
     const graph = [org, website];
-    const page = {'@type':recipe?'WebPage':route==='/about/'?'AboutPage':isCollection?'CollectionPage':'WebPage','@id':`${canonical}#webpage`,url:canonical,name:title,description,inLanguage:'en',dateModified:AEO_LAST_UPDATED,isPartOf:{'@id':website['@id']}};
+    const page = {'@type':recipe?'WebPage':route==='/about/'?'AboutPage':isCollection?'CollectionPage':'WebPage','@id':`${canonical}#webpage`,url:canonical,name:title,description,inLanguage:'en',dateModified:recipe?.schema.dateModified ?? AEO_LAST_UPDATED,isPartOf:{'@id':website['@id']}};
     if (!notFound) graph.push(page);
     if (recipe) {
       const node = $('script[type="application/ld+json"]').first();

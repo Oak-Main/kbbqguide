@@ -44,6 +44,32 @@ for(const file of htmlFiles){const $=load(await readFile(file,'utf8'));check($('
 check((await read('dist/sitemap.xml')).match(/<url>/g)?.length===93,'Sitemap route count mismatch');
 check(ingredients===759,'Original ingredient count changed');
 check(blocks===659,'Original content block count changed');
+{
+ const slug='la-style-galbi';
+ const input=recipes.find(r=>r.slug===slug);
+ const amended=addThermometerLines(input);
+ for(const mutate of [
+  recipe=>{recipe.blocks.find(b=>b.name==='step' && b.step==='2').html='changed';},
+  recipe=>{recipe.schema.recipeInstructions[0].text='changed';},
+ ]){
+  const altered=structuredClone(input);mutate(altered);
+  assert.throws(()=>addThermometerLines(altered),/Galbi safety source changed/);
+ }
+ const page=load(await read('dist/recipes/'+slug+'/index.html'));
+ const schema=JSON.parse(page('script[type="application/ld+json"]').first().text());
+ const steps=schema.recipeInstructions.map(s=>s.text);
+ assert.equal(steps.length,3);
+ steps.forEach((s,i)=>assert.equal(page('[data-content-block="step-'+(i+1)+'"] div').first().text().trim(),s));
+ for(const text of [page('.recipe-page').text(),await read('dist/recipes/'+slug+'.md'),steps.join(' ')]){
+  assert.match(text,/from the side/i);
+  assert.match(text,/145°F \(63°C\)/);
+  assert.match(text,/rest for at least 3 minutes/i);
+  assert.doesNotMatch(text,/hold your hand|test piece eaten|sliver of pink|no raw red|90 seconds on the cool side|bone-end is still red/i);
+ }
+ const prep=page('[data-content-block="before-you-cook"]').text();
+ assert.match(prep,/English-cut/);assert.match(prep,/Discard the marinade/);
+ assert.equal(schema.dateModified,amended.schema.dateModified);
+}
 const alteredDuck=structuredClone(recipes.find(r=>r.slug==='korean-style-grilled-duck-breast'));
 alteredDuck.blocks.find(b=>b.name==='step' && b.step==='2').html='Changed source';
 assert.throws(()=>correctDuckRecipe(alteredDuck), /Duck correction source changed/, 'Duck correction must fail closed on changed source');

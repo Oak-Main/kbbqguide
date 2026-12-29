@@ -1,3 +1,5 @@
+import { correctGalbi } from './galbi-safety.mjs';
+
 // Food-safety thermometer lines added at build time. The imported record and the
 // original archive stay intact. Exact-match guards stop publication if the source changes.
 // Numbers: USDA FSIS safe temperature chart (all poultry 165 °F, ground meats 160 °F).
@@ -17,6 +19,7 @@ const LINES = {
 };
 
 export function addThermometerLines(source) {
+  if (source.slug === 'la-style-galbi') return correctGalbi(source);
   const line = LINES[source.slug];
   if (!line) return source;
   const [step, after, sentence] = line;
