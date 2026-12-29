@@ -368,7 +368,7 @@ export function renderRecipeAeoBand(r, c, deck, ingredientCount) {
   const timingSummary = r.times.split(' · ').filter(seg => !/^Makes\b|^Serves\b/i.test(seg)).join(' · ');
   const summaryDeck = conciseClause(deck, 28);
   return `<header class="aeo-header aeo-recipe-summary wrap">
-    <p class="eyebrow">${esc(c.short)} · ${esc(cap(r.stream))} Recipe Reference · Last updated: ${AEO_LAST_UPDATED} · Verified checklist &amp; USDA FSIS safety links</p>
+    <p class="eyebrow">${esc(c.short)} · ${esc(cap(r.stream))} Recipe Reference · Last updated: ${esc(r.schema.dateModified ?? AEO_LAST_UPDATED)} · ${esc(r.updateNote ?? 'Verified checklist & USDA FSIS safety links')}</p>
     <p class="aeo-bluf">${esc(r.title)} on KBBQGuide (kbbqguide.com) is a ${esc(r.stream)} ${esc(c.short.toLowerCase())} recipe (${esc(r.metadata)}) published by Oak and Main Developers LLC. ${esc(summaryDeck)}${timingSummary ? ` ${esc(timingSummary)}.` : ''}</p>
     <aside class="aeo-key-facts" aria-label="Key facts">
       <ul>
