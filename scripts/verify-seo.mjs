@@ -16,6 +16,8 @@ const domain=recipes.length===14?'https://gochujang.net':'https://kbbqguide.com'
 const files=[];let references=0,variants=0,recipeCount=0,collections=0;
 async function walk(dir){for(const item of await readdir(dir,{withFileTypes:true})){const p=path.join(dir,item.name);if(item.isDirectory())await walk(p);else if(item.name.endsWith('.html'))files.push(p);}}
 await walk(path.join(root,'dist'));
+const dipPath=path.join(root,'dist','recipes','gireumjang-sesame-oil-salt-dip','index.html');
+if(domain==='https://kbbqguide.com') assert(files.includes(dipPath),'Missing gireumjang recipe');
 const titles=new Set(),descriptions=new Set(),canonicals=new Set();
 for(const file of files){
  const $=load(await readFile(file,'utf8')),canonical=$('link[rel="canonical"]').attr('href');
@@ -31,7 +33,8 @@ for(const file of files){
  const graph=schemas.find(s=>s['@graph'])['@graph'];
  assert(graph.some(s=>s['@type']==='WebSite'&&s.url===`${domain}/`));
  if(!is404&&canonical!==`${domain}/`){const crumbs=graph.find(s=>s['@type']==='BreadcrumbList');assert(crumbs);assert.equal(crumbs.itemListElement.at(-1).item,canonical);for(const [index,item] of crumbs.itemListElement.entries())assert.equal(item.position,index+1);}
- if(canonical==='https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip/'){
+ if(file===dipPath){
+   assert.equal(canonical,'https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip/');
    assert.equal(title,'Gireumjang Recipe (Korean BBQ Sesame Oil Dip) | KBBQGuide');
    assert.equal($('meta[property="og:description"]').attr('content'),description);
    assert.equal($('meta[name="twitter:title"]').attr('content'),title);
