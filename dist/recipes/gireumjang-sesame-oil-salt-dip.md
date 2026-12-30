@@ -5,7 +5,7 @@ route: "/recipes/gireumjang-sesame-oil-salt-dip/"
 article_id: "recipe-gireumjang-sesame-oil-salt-dip"
 last_updated: "2026-12-14"
 content_sha256: "91f430211b60298521a063b7f88ffe8cb1c02542d63b33461f689639705a5d77"
-description: "Gireumjang is three ingredients and a warning that it looks like nothing: toasted sesame oil, coarse salt, and black pepper."
+description: "Make gireumjang, a Korean BBQ dipping sauce, in 5 minutes with toasted sesame oil, coarse salt and black pepper. Get the ratios for one shared bowl."
 ---
 Sauces / Heritage
 
