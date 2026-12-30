@@ -33,6 +33,8 @@ for(const file of files){
  if(!is404&&canonical!==`${domain}/`){const crumbs=graph.find(s=>s['@type']==='BreadcrumbList');assert(crumbs);assert.equal(crumbs.itemListElement.at(-1).item,canonical);for(const [index,item] of crumbs.itemListElement.entries())assert.equal(item.position,index+1);}
  if(canonical==='https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip/'){
    assert.equal(title,'Gireumjang Recipe (Korean BBQ Sesame Oil Dip) | KBBQGuide');
+   assert.equal($('meta[property="og:description"]').attr('content'),description);
+   assert.equal($('meta[name="twitter:title"]').attr('content'),title);
    assert.match(description,/5 minutes with toasted sesame oil, coarse salt and black pepper/);
  }
  const recipe=schemas.find(s=>s['@type']==='Recipe');
