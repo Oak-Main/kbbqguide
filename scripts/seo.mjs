@@ -91,6 +91,10 @@ export async function enhanceSite({root, recipes, images, editorial, domain, bra
       title = `${shortTitle}${/\brecipe\b/i.test(shortTitle) ? '' : ' Recipe'} | ${brand}`;
       if (gochujang && recipe.slug === 'baechu-kimchi') title = 'Modern Baechu Kimchi with Gochujang Recipe | Gochujang';
       if (description.length < 95) description += ' Find the ingredients, step-by-step method, and cooking notes.';
+      if (!gochujang && recipe.slug === 'gireumjang-sesame-oil-salt-dip') {
+        title = 'Gireumjang Recipe (Korean BBQ Sesame Oil Dip) | KBBQGuide';
+        description = 'Make gireumjang, a Korean BBQ dipping sauce, in 5 minutes with toasted sesame oil, coarse salt and black pepper. Get the ratios for one shared bowl.';
+      }
     } else if (!gochujang && route.startsWith('/collections/')) {
       // Search previews describe the real chapter inventory while the visible
       // editorial deck keeps the site's voice.

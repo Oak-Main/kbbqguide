@@ -31,6 +31,10 @@ for(const file of files){
  const graph=schemas.find(s=>s['@graph'])['@graph'];
  assert(graph.some(s=>s['@type']==='WebSite'&&s.url===`${domain}/`));
  if(!is404&&canonical!==`${domain}/`){const crumbs=graph.find(s=>s['@type']==='BreadcrumbList');assert(crumbs);assert.equal(crumbs.itemListElement.at(-1).item,canonical);for(const [index,item] of crumbs.itemListElement.entries())assert.equal(item.position,index+1);}
+ if(canonical==='https://kbbqguide.com/recipes/gireumjang-sesame-oil-salt-dip/'){
+   assert.equal(title,'Gireumjang Recipe (Korean BBQ Sesame Oil Dip) | KBBQGuide');
+   assert.match(description,/5 minutes with toasted sesame oil, coarse salt and black pepper/);
+ }
  const recipe=schemas.find(s=>s['@type']==='Recipe');
  if(recipe){recipeCount++;const slug=$('[data-recipe-slug]').attr('data-recipe-slug');assert.deepEqual(recipe.image,[domain+images[slug].jpg]);assert.equal($('.recipe-hero img').attr('src'),images[slug].src);for(const [index,step] of recipe.recipeInstructions.entries()){assert.equal(step.url,`${canonical}#step-${index+1}`);assert.equal($(`#step-${index+1}`).length,1);}}
  if($('[data-collection]').length){collections++;const list=graph.find(s=>s['@type']==='ItemList');assert.equal(list.numberOfItems,$('[data-recipe]').length);assert.equal(list.itemListElement.length,list.numberOfItems);for(const item of list.itemListElement)assert(recipes.some(r=>item.url===`${domain}/recipes/${r.slug}/`));}
