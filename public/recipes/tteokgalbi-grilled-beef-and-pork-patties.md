@@ -4,7 +4,7 @@ canonical_url: "https://kbbqguide.com/recipes/tteokgalbi-grilled-beef-and-pork-p
 route: "/recipes/tteokgalbi-grilled-beef-and-pork-patties/"
 article_id: "recipe-tteokgalbi-grilled-beef-and-pork-patties"
 last_updated: "2026-12-30"
-content_sha256: "5e8db7e3ec66506b030a4036e4b20d052160343c86c21fbd8cb0d9e58ff2843e"
+content_sha256: "d43211f3a2ad33e8e3456d27f3973b114af33f4cae8a7050cf5936cba1cc569c"
 description: "Tteokgalbi is what happened when Korean cooks took the galbi flavor set and put it through the grinder."
 ---
 Meat / Restaurant
@@ -46,14 +46,14 @@ Set yourself up
 - Knead it like dough — that is the technique. Combine both meats with the squeezed pear, grated onion, garlic, and the liquid seasonings in a big bowl, and knead with your hands 5 full minutes, until the mix turns sticky and paste-like. The stickiness is myosin working; it is what lets a ground patty hold together on a grill grate without a casing of breading or egg. Under-kneaded mix falls apart at the flip — there is no fix at the grill, only the bowl.
 - Rest the mix 2 hours, refrigerated. The flavors marry and the pear's enzyme work relaxes everything. Overnight is acceptable; beyond that the texture goes from tender to mushy.
 - Shape cold, thick, and oval. With wet hands, divide into 8 portions (about 110 g each) and shape into thick ovals, 2 cm at the center. If you are using rib bones, press each portion firmly around the stripped bone lengthwise so the meat grips it.
-- While the grill heats: whisk the glaze in a small bowl and set it at the grill boss's station with a brush.
+- While the grill heats: whisk the glaze in a clean bowl. Reserve any serving glaze separately before you start cooking.
 - Contains soy and sesame. Check soy sauce and ssamjang labels for wheat and other allergens, and kimchi labels for fish or shellfish.
 
 ## LET’S make it.
 
 1. 01 Grill over medium, not rocket-hot. Charcoal at gray-edge with the grate a hand higher than for bulgogi shavings, or a pan at a solid medium (surface around 190 °C). The patty is thick and sweetened; a rocket fire blackens the glaze before the center cooks. Lay the patties with a finger's width between them, bone-end down if boned. Checkpoint — the first side is undisturbed for 5 minutes: the underside should be browned and release cleanly when lifted. A patty that sticks is a patty that isn't ready — the grate tells you when to flip, not the clock.
 2. 02 Flip once, then press. Turn each patty and press it once with a spatula to give the second side a broad seared face. Leave it alone after that so the juices stay inside. After about 4 minutes, slide a thin-tip food thermometer in from the side to the center of each patty, clear of bone or skewer. Clean the probe between checks. Color and cooking time cannot tell you when ground meat is safe.
-3. 03 Glaze both faces and check the center. Brush on a thin layer of glaze for the last minute or so on each side. If it darkens too quickly, move the patties to a cooler part of the grill. Discard glaze touched by the basting brush. Check each patty again with a clean food thermometer. Cook until the center reaches at least 160 °F (71 °C) before removing it from the heat. Move cooked patties to a clean platter with clean tongs.
+3. 03 Glaze both faces and check the center. Before basting, set aside any serving glaze in a clean bowl. Use a separate portion for cooking. Spoon a little over each side without touching the meat with the spoon. Discard the entire basting portion. If the glaze darkens too fast, move the patties to indirect heat or lower the heat under the pan. Check each patty again with a clean food thermometer. Cook until the center reaches at least 160 °F (71 °C) before removing it from the heat. Move cooked patties to a clean platter with clean tongs.
 4. 04 Pull the bones at the table — the ceremony. For bone-in patties, the bone slides free with a twist and a pull, leaving a clean trough; the bones stack on a side plate and the trough fills with a little ssamjang ( #SA01 ) from the table's bowl. That is the old restaurant move, and children of every age take the bone duty seriously. Checkpoint — eating test, in a ssam: leaf, ssamjang swipe, a chunk of patty torn or scissors-cut from the oval, fold, one bite. The texture should be the record's signature — softer and chewier than any burger, juicier than bulgogi, the glaze's edge against the ssamjang's depth. If the center is dense and dry, the press was repeated or the mix overworked at shaping; if it falls apart, the knead was short. Chef’s Note — the beef-pork split is not economy, it is engineering: beef short rib meat carries the galbi flavor and firmness, pork shoulder carries the fat that keeps a ground patty juicy through 16 minutes of grill. All-beef tteokgalbi is a fine patty that eats drier; all-pork is a meatball wearing the name. 500/300 is the ratio this record is built on, and the coarse grind matters as much — a fine paste-grind turns the same mix into a hot dog's texture. Ask the butcher for coarse, once, and the rest of the recipe is easy.
 
 ## Doneness & Quality Checkpoints
@@ -82,7 +82,7 @@ Quantities live in the recipe card .
 | Patties fall apart at the flip | Under-kneaded mix or flipped early | 5 full minutes' knead; flip only on clean release |
 | Dense, dry center | Over-pressed or fine grind | Press once; coarse grind next batch |
 | Glaze black, not glossy | Glaze on too early or fire too hot | Final 2 minutes only; raise the grate |
-| Center below 160 °F (71 °C) | Glaze browns before the meat cooks through | Move to indirect heat, keep cooking and recheck the center with a clean thermometer. |
+| Center below 160 °F (71 °C) | Glaze browns before the meat cooks through | Move to indirect heat or lower the heat under the pan, keep cooking and recheck the center with a clean thermometer. |
 | Stuck to the grate | Sugared side down too long on a cool grate | Medium fire, patience on side one |
 
 ## Storage, Make-Ahead & Variations
