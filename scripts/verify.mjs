@@ -86,7 +86,23 @@ for (const slug of ['doenjang-glazed-grilled-black-cod','gochujang-glazed-grille
  check(text.includes('145 °F (63 °C)') && schema.recipeInstructions[1].text.includes('145 °F (63 °C)'),`${slug}: measured target missing`);
  check(!/50 °C|55 °C|58 °C|57–60 °C|translucent-glossy center|fully safe at the flake stage/i.test(text+' '+JSON.stringify(schema)),`${slug}: unsafe target remains`);
  check(!schema.cookTime && !schema.totalTime && text.includes('Cook: Varies'),`${slug}: untested duration remains`);
- if(slug.includes('lamb'))check(schema.recipeInstructions[2].text.includes('3 minutes'),`${slug}: three-minute rest missing`);
+ if (slug.includes('lamb')) {
+  const steps=schema.recipeInstructions;
+  for (const name of ['before-you-cook','storage-variations']) {
+   const drift=structuredClone(source);
+   drift.blocks.find(b=>b.name===name).html='changed';
+   assert.throws(()=>correctSeafoodLamb(drift), /Safety overlay source changed/);
+  }
+  check(text.includes('before adding raw lamb') && text.includes('two clean bowls') && text.includes('Discard the marinade that touched raw lamb'), 'Lamb: separate clean sauce before marinating');
+  for (const item of ['brushing bowl','Discard any sauce left','at least 3 minutes','untouched sauce with a clean spoon']) {
+   check(text.includes(item) && steps.some(s=>s.text.includes(item)), 'Lamb: missing from page or structured instructions '+item);
+  }
+  const storage=page('[data-content-block="storage-variations"]').text();
+  for (const item of ['shallow containers','within 2 hours','1 hour above 90 °F','40 °F (4 °C) or below','within 3 days','reheat the lamb to 165 °F (74 °C)','fresh sauce']) {
+   check(storage.includes(item), 'Lamb: missing storage instruction '+item);
+  }
+  check(!/last reserved marinade|mushroom caps in the reserved marinade/i.test(text), 'Lamb: ambiguous sauce reuse');
+ }
 }
 const zeroCook=structuredClone(recipes.find(r=>r.slug==='pajeori-korean-scallion-salad'));
 zeroCook.times=zeroCook.times.replace('Cook: 0 minutes','Cook: 5 minutes');

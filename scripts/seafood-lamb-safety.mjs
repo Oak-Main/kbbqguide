@@ -22,10 +22,19 @@ export function correctSeafoodLamb(source) {
    ['storage-variations',null,"glaze in the last 3 minutes", "glaze in thin coats and cook to 145 °F (63 °C)"],
   ]
  },
+ // https://ask.fsis.usda.gov/article/Can-you-reuse-meat-marinade
+ // https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling
+ // https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
  'contemporary-doenjang-gochujang-lamb-shoulder': {
+  dateModified: '2026-12-31',
+  updateNote: 'Separated brushing and serving sauces and clarified leftover storage and reheating',
   replacements: [
-   ['step','2',"2–3 minutes a side for medium-rare to medium (lamb's just-pink center at 57–60 °C is where the juiciness lives; well-done lamb shoulder is a lost cause at any heat), a stroke of the reserved marinade on the hot slices as they come off.","cook each strip until a food thermometer in the thickest part reads at least 145 °F (63 °C), then brush the hot strips with the marinade reserved before contact with raw lamb. Cooking time varies with thickness and heat."],
+   ['before-you-cook',null, "Marinate 8–24 hours, refrigerated.</strong> Lamb shoulder is a thick, working muscle; the long window is not optional, and the pear's enzyme work is doing half the tenderizing. Reserve a third of the marinade before the meat goes in as the finishing brush.", "Divide the marinade before adding raw lamb.</strong> Set aside one third and split it between two clean bowls, one for brushing and one for serving. Cover and refrigerate both at 40 °F (4 °C) or below. Marinate the lamb in the remaining two thirds in the refrigerator for 8–24 hours. Discard the marinade that touched raw lamb."],
+   ['step','2',"2–3 minutes a side for medium-rare to medium (lamb's just-pink center at 57–60 °C is where the juiciness lives; well-done lamb shoulder is a lost cause at any heat), a stroke of the reserved marinade on the hot slices as they come off.","cook each strip until a food thermometer in the thickest part reads at least 145 °F (63 °C). Use clean tongs and a clean brush. Brush only from the brushing bowl set aside before the raw lamb went in. Discard any sauce left in that bowl after the final batch. Cooking time varies with thickness and heat."],
    ['step','2',"a test strip cut at the grill station: crust, then just-pink juicy center", "a test strip at the grill station: a browned crust"],
+   ['step','3', "Rest the batches 3 minutes on a warm platter as they come off, sesame over, and the platter goes to the table's center", "Rest each batch for at least 3 minutes on a clean, warm platter. Serve the untouched sauce with a clean spoon. Scatter sesame over the lamb and take the platter to the table's center"],
+   ['storage-variations',null, "Marinated shoulder keeps 24 hours, freezes 1 month. Cooked, 3 days — leftover slices into a gimbap-style roll or a rice bowl with the last reserved marinade warmed as sauce.", "Refrigerate cooked lamb in shallow containers within 2 hours, or 1 hour above 90 °F (32 °C). Keep at 40 °F (4 °C) or below and use within 3 days. Tuck chilled slices into a gimbap-style roll or reheat the lamb to 165 °F (74 °C) in the center for a rice bowl. Check with a food thermometer and serve with fresh sauce."],
+   ['storage-variations',null, "mushroom caps in the reserved marinade grill alongside for the table's vegetarians.", "for mushroom caps, use a fresh batch of marinade and separate utensils."],
   ]
  }
  };
@@ -36,7 +45,15 @@ export function correctSeafoodLamb(source) {
   const b=r.blocks.find(b=>b.name===name && (!step||b.step===step));
   if(!b) throw new Error(`Safety overlay block missing: ${source.slug}/${name}/${step}`);
   b.html=once(b.html,old,updated);
+  if (config.updateNote) {
+   b.originalText=b.html.replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
+   if (step) r.originalInstructions[Number(step)-1]=once(r.originalInstructions[Number(step)-1],old,updated);
+  }
   if(name==='step' && !(source.slug==='doenjang-glazed-grilled-black-cod' && step==='3')) r.schema.recipeInstructions[Number(step)-1].text=once(r.schema.recipeInstructions[Number(step)-1].text,old,updated);
+ }
+ if (config.updateNote) {
+  r.schema.dateModified=config.dateModified;
+  r.updateNote=config.updateNote;
  }
  // Previous estimates describe an unverified lower-temperature endpoint.
  r.times=r.times.replace(/Cook: [^·]+· Total: [^·]+/, 'Cook: Varies; check temperature · Total: Varies ');
