@@ -1,3 +1,4 @@
+import { correctTteokgalbi } from './tteokgalbi-safety.mjs';
 import { correctGalbi } from './galbi-safety.mjs';
 
 // Food-safety thermometer lines added at build time. The imported record and the
@@ -13,13 +14,11 @@ const LINES = {
   'spicy-gochujang-grilled-chicken-thighs': ['2',
     'move the piece to the cool corner for 30 seconds, back to finish.',
     'Cook until a food thermometer in the thickest part of each thigh reads at least 165 °F (74 °C).'],
-  'tteokgalbi-grilled-beef-and-pork-patties': ['2',
-    'Press once; re-pressing squeezes out juice.',
-    'Cook until a food thermometer in the center of each patty reads at least 160 °F (71 °C).'],
 };
 
 export function addThermometerLines(source) {
   if (source.slug === 'la-style-galbi') return correctGalbi(source);
+  if (source.slug === 'tteokgalbi-grilled-beef-and-pork-patties') return correctTteokgalbi(source);
   const line = LINES[source.slug];
   if (!line) return source;
   const [step, after, sentence] = line;
